@@ -1,0 +1,49 @@
+{
+  "brand": {
+    "name": "Markanız",
+    "tagline": "Sloganınız burada",
+    "url": "markaniz.com"
+  },
+  "palette": {
+    "background": "#000000",
+    "foreground": "#F5F5F7",
+    "muted": "#8E8E93",
+    "clinical": "#BFE3FF",
+    "warm": "#9BE7C4",
+    "warmDeep": "#3FB8A0"
+  },
+  "hook": [
+    { "text": "Bakım", "tone": "strong" },
+    { "text": "sadece", "tone": "soft" },
+    { "text": "klinikte", "tone": "strong" },
+    { "text": "mi?", "tone": "strong" }
+  ],
+  "reveal": {
+    "lead": "Artık",
+    "headline": "kapınızda."
+  },
+  "services": [
+    {
+      "lead": "Evde",
+      "title": "fizik tedavi",
+      "icon": "bandage",
+      "accent": "#9BE7C4"
+    },
+    { "lead": "Evde", "title": "serum", "icon": "ivDrip", "accent": "#7DC8FF" },
+    {
+      "lead": "Evde",
+      "title": "tahlil",
+      "icon": "testTube",
+      "accent": "#C9A7FF"
+    }
+  ],
+  "comfort": [
+    { "text": "Siz", "tone": "soft" },
+    { "text": "dinlenin,", "tone": "strong" },
+    { "text": "biz", "tone": "soft" },
+    { "text": "gelelim.", "tone": "strong" }
+  ],
+  "soundtrack": { "enabled": true, "volume": 0.9 },
+  "motionBlur": { "enabled": true, "samples": 16, "shutterAngle": 180 },
+  "showSafeArea": false
+}
