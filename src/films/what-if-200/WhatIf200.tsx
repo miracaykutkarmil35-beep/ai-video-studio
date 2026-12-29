@@ -142,8 +142,12 @@ export const WhatIf200: React.FC<WhatIf200Props> = ({
     CLAMP,
   );
 
+  // The music only makes room when there is a narrator to make room for.
   const duck = (audioFrame: number) =>
-    music.volume * (1 - (1 - music.duck) * narrating(audioFrame / fps));
+    music.volume *
+    (voiceover.enabled
+      ? 1 - (1 - music.duck) * narrating(audioFrame / fps)
+      : 1);
   const safeBottom = height - REELS_SAFE.bottom;
 
   return (

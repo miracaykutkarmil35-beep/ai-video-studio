@@ -35,7 +35,7 @@
     "dev": "remotion studio",
     "render": "remotion render GeropitalReel out/geropital-reel.mp4",
     "render:draft": "remotion render GeropitalReel out/geropital-reel-draft.mp4 --scale=0.5 --crf=24 --props='{\"motionBlur\":{\"enabled\":false,\"samples\":1,\"shutterAngle\":180}}'",
-    "render:what-if-200": "remotion render YaSoyleOlsaydi01 out/ya-soyle-olsaydi-01.mp4",
+    "render:what-if-200": "remotion render YaSoyleOlsaydi01 out/ya-soyle-olsaydi-01.mp4 --crf=23",
     "cover:what-if-200": "remotion still YaSoyleOlsaydi01Kapak out/ya-soyle-olsaydi-01-kapak.png",
     "qc": "node scripts/qc-frames.mjs",
     "soundtrack": "node scripts/generate-soundtrack.mjs",

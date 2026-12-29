@@ -243,7 +243,8 @@ s.pad({
   wet: 0.7,
 });
 for (const [k, at] of [21.75, 23.85, 25.95].entries()) {
-  s.impact({ at, gain: 0.5 + k * 0.06, tail: 0.4, seed: 23 + k });
+  // Kept moderate: every one of these lands under the narrator.
+  s.impact({ at, gain: 0.36 + k * 0.03, tail: 0.4, seed: 23 + k });
   s.pluck({ at, notes: ["A3", "E4"], gain: 0.09, decay: 1.4 });
 }
 for (let at = 21.25; at < 27.9; at += 0.5) {

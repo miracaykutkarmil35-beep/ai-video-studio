@@ -169,7 +169,7 @@ export const RemotionRoot: React.FC = () => {
               ask: ["Sen 200 yıl", "yaşamak ister miydin?"],
             },
             voiceover: { enabled: true, volume: 1 },
-            music: { enabled: true, volume: 0.7, duck: 0.5 },
+            music: { enabled: true, volume: 0.72, duck: 0.42 },
             captions: true,
             motionBlur: { enabled: true, samples: 8, shutterAngle: 180 },
             showSafeArea: false,
