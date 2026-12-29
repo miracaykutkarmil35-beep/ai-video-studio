@@ -1,0 +1,948 @@
+{
+  "voice": "piper:tr_TR-fahrettin-medium",
+  "durationSeconds": 60.0,
+  "lines": [
+    {
+      "id": "n01",
+      "startMs": 350,
+      "endMs": 2630,
+      "verified": true,
+      "heard": "Ya dünyanın da satürn gibi halkaları olsaydı?"
+    },
+    {
+      "id": "n02",
+      "startMs": 4000,
+      "endMs": 7000,
+      "verified": true,
+      "heard": "Satürn'ün halkaları neredeyse tümüyle subuzundan oluşur."
+    },
+    {
+      "id": "n03",
+      "startMs": 8200,
+      "endMs": 13190,
+      "verified": true,
+      "heard": "100.000lerce kilometreye yayılırlar. Ama çoğu yerde kalınlıkları yalnızca 10 metre kadardır."
+    },
+    {
+      "id": "n04",
+      "startMs": 15500,
+      "endMs": 17690,
+      "verified": true,
+      "heard": "Peki böyle bir halka dünyada nasıl oluşurdu?"
+    },
+    {
+      "id": "n05",
+      "startMs": 18400,
+      "endMs": 21630,
+      "verified": true,
+      "heard": "Her gezegenin çevresinde Roche Sınırı denen bir bölge vardır."
+    },
+    {
+      "id": "n06",
+      "startMs": 22200,
+      "endMs": 25900,
+      "verified": true,
+      "heard": "Bu sınırın içine giren büyük bir cisim, gelgit kuvvetleriyle parçalanır."
+    },
+    {
+      "id": "n07",
+      "startMs": 26600,
+      "endMs": 28660,
+      "verified": true,
+      "heard": "Parçalar zamanla bir halkaya dönüşebilir."
+    },
+    {
+      "id": "n08",
+      "startMs": 30600,
+      "endMs": 32220,
+      "verified": true,
+      "heard": "O zaman gökyüzümüz değişirdi."
+    },
+    {
+      "id": "n09",
+      "startMs": 33000,
+      "endMs": 36270,
+      "verified": true,
+      "heard": "İstanbul'dan bakınca güney ufkunda dev bir kemer yükselirdi."
+    },
+    {
+      "id": "n10",
+      "startMs": 37000,
+      "endMs": 40510,
+      "verified": true,
+      "heard": "Gece olunca güneş ışığını yansıtıp gökyüzünü aydınlatırdı."
+    },
+    {
+      "id": "n11",
+      "startMs": 41400,
+      "endMs": 44190,
+      "verified": true,
+      "heard": "Kışın ise gölgesi kuzey yarım kürenin üzerine düşerdi."
+    },
+    {
+      "id": "n12a",
+      "startMs": 45200,
+      "endMs": 46330,
+      "verified": true,
+      "heard": "şaşırtıcı olan şu"
+    },
+    {
+      "id": "n12b",
+      "startMs": 46530,
+      "endMs": 53310,
+      "verified": true,
+      "heard": "2020 4 yılında yayınlanan bir araştırmaya göre, dünyanın 466 milyon yıl önce gerçekten bir halkası olmuş olabilir."
+    },
+    {
+      "id": "n13",
+      "startMs": 53510,
+      "endMs": 57000,
+      "verified": true,
+      "heard": "Kanıt o döneme ait 21 kraterin hepsi ekvatora yakın oluşmuş."
+    },
+    {
+      "id": "n14",
+      "startMs": 57200,
+      "endMs": 59530,
+      "verified": true,
+      "heard": "Sen o gökyüzünün altında yaşamak ister miydin?"
+    }
+  ],
+  "pages": [
+    {
+      "lineId": "n01",
+      "text": "Ya Dünya'nın da",
+      "startMs": 350,
+      "endMs": 1006,
+      "words": [
+        {
+          "text": "Ya",
+          "startMs": 350,
+          "endMs": 471
+        },
+        {
+          "text": "Dünya'nın",
+          "startMs": 471,
+          "endMs": 884
+        },
+        {
+          "text": "da",
+          "startMs": 884,
+          "endMs": 1006
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "Satürn gibi halkaları olsaydı?",
+      "startMs": 1006,
+      "endMs": 2630,
+      "words": [
+        {
+          "text": "Satürn",
+          "startMs": 1006,
+          "endMs": 1336
+        },
+        {
+          "text": "gibi",
+          "startMs": 1336,
+          "endMs": 1611
+        },
+        {
+          "text": "halkaları",
+          "startMs": 1611,
+          "endMs": 2190
+        },
+        {
+          "text": "olsaydı?",
+          "startMs": 2190,
+          "endMs": 2630
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "Satürn'ün halkaları",
+      "startMs": 4000,
+      "endMs": 5018,
+      "words": [
+        {
+          "text": "Satürn'ün",
+          "startMs": 4000,
+          "endMs": 4455
+        },
+        {
+          "text": "halkaları",
+          "startMs": 4455,
+          "endMs": 5018
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "neredeyse tümüyle su buzundan oluşur.",
+      "startMs": 5018,
+      "endMs": 7000,
+      "words": [
+        {
+          "text": "neredeyse",
+          "startMs": 5018,
+          "endMs": 5580
+        },
+        {
+          "text": "tümüyle",
+          "startMs": 5580,
+          "endMs": 6009
+        },
+        {
+          "text": "su",
+          "startMs": 6009,
+          "endMs": 6143
+        },
+        {
+          "text": "buzundan",
+          "startMs": 6143,
+          "endMs": 6598
+        },
+        {
+          "text": "oluşur.",
+          "startMs": 6598,
+          "endMs": 7000
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "Yüz binlerce kilometreye yayılırlar,",
+      "startMs": 8200,
+      "endMs": 10110,
+      "words": [
+        {
+          "text": "Yüz",
+          "startMs": 8200,
+          "endMs": 8361
+        },
+        {
+          "text": "binlerce",
+          "startMs": 8361,
+          "endMs": 8819
+        },
+        {
+          "text": "kilometreye",
+          "startMs": 8819,
+          "endMs": 9518
+        },
+        {
+          "text": "yayılırlar,",
+          "startMs": 9518,
+          "endMs": 10110
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "ama çoğu yerde kalınlıkları",
+      "startMs": 10370,
+      "endMs": 11608,
+      "words": [
+        {
+          "text": "ama",
+          "startMs": 10370,
+          "endMs": 10566
+        },
+        {
+          "text": "çoğu",
+          "startMs": 10566,
+          "endMs": 10783
+        },
+        {
+          "text": "yerde",
+          "startMs": 10783,
+          "endMs": 11022
+        },
+        {
+          "text": "kalınlıkları",
+          "startMs": 11022,
+          "endMs": 11608
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "yalnızca on metre kadardır.",
+      "startMs": 11608,
+      "endMs": 13190,
+      "words": [
+        {
+          "text": "yalnızca",
+          "startMs": 11608,
+          "endMs": 12146
+        },
+        {
+          "text": "on",
+          "startMs": 12146,
+          "endMs": 12304
+        },
+        {
+          "text": "metre",
+          "startMs": 12304,
+          "endMs": 12652
+        },
+        {
+          "text": "kadardır.",
+          "startMs": 12652,
+          "endMs": 13190
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Peki böyle bir halka",
+      "startMs": 15500,
+      "endMs": 16419,
+      "words": [
+        {
+          "text": "Peki",
+          "startMs": 15500,
+          "endMs": 15742
+        },
+        {
+          "text": "böyle",
+          "startMs": 15742,
+          "endMs": 16008
+        },
+        {
+          "text": "bir",
+          "startMs": 16008,
+          "endMs": 16153
+        },
+        {
+          "text": "halka",
+          "startMs": 16153,
+          "endMs": 16419
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Dünya'da nasıl oluşurdu?",
+      "startMs": 16419,
+      "endMs": 17690,
+      "words": [
+        {
+          "text": "Dünya'da",
+          "startMs": 16419,
+          "endMs": 16852
+        },
+        {
+          "text": "nasıl",
+          "startMs": 16852,
+          "endMs": 17149
+        },
+        {
+          "text": "oluşurdu?",
+          "startMs": 17149,
+          "endMs": 17690
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Her gezegenin çevresinde",
+      "startMs": 18400,
+      "endMs": 19896,
+      "words": [
+        {
+          "text": "Her",
+          "startMs": 18400,
+          "endMs": 18583
+        },
+        {
+          "text": "gezegenin",
+          "startMs": 18583,
+          "endMs": 19224
+        },
+        {
+          "text": "çevresinde",
+          "startMs": 19224,
+          "endMs": 19896
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Roche sınırı denen bir bölge vardır.",
+      "startMs": 19896,
+      "endMs": 21630,
+      "words": [
+        {
+          "text": "Roche",
+          "startMs": 19896,
+          "endMs": 20185
+        },
+        {
+          "text": "sınırı",
+          "startMs": 20185,
+          "endMs": 20579
+        },
+        {
+          "text": "denen",
+          "startMs": 20579,
+          "endMs": 20868
+        },
+        {
+          "text": "bir",
+          "startMs": 20868,
+          "endMs": 21026
+        },
+        {
+          "text": "bölge",
+          "startMs": 21026,
+          "endMs": 21315
+        },
+        {
+          "text": "vardır.",
+          "startMs": 21315,
+          "endMs": 21630
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "Bu sınırın içine giren büyük bir cisim,",
+      "startMs": 22200,
+      "endMs": 23960,
+      "words": [
+        {
+          "text": "Bu",
+          "startMs": 22200,
+          "endMs": 22319
+        },
+        {
+          "text": "sınırın",
+          "startMs": 22319,
+          "endMs": 22699
+        },
+        {
+          "text": "içine",
+          "startMs": 22699,
+          "endMs": 23032
+        },
+        {
+          "text": "giren",
+          "startMs": 23032,
+          "endMs": 23294
+        },
+        {
+          "text": "büyük",
+          "startMs": 23294,
+          "endMs": 23556
+        },
+        {
+          "text": "bir",
+          "startMs": 23556,
+          "endMs": 23698
+        },
+        {
+          "text": "cisim,",
+          "startMs": 23698,
+          "endMs": 23960
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "gelgit kuvvetleriyle parçalanır.",
+      "startMs": 24170,
+      "endMs": 25900,
+      "words": [
+        {
+          "text": "gelgit",
+          "startMs": 24170,
+          "endMs": 24505
+        },
+        {
+          "text": "kuvvetleriyle",
+          "startMs": 24505,
+          "endMs": 25286
+        },
+        {
+          "text": "parçalanır.",
+          "startMs": 25286,
+          "endMs": 25900
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Parçalar zamanla",
+      "startMs": 26600,
+      "endMs": 27439,
+      "words": [
+        {
+          "text": "Parçalar",
+          "startMs": 26600,
+          "endMs": 27032
+        },
+        {
+          "text": "zamanla",
+          "startMs": 27032,
+          "endMs": 27439
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "bir halkaya dönüşebilir.",
+      "startMs": 27439,
+      "endMs": 28660,
+      "words": [
+        {
+          "text": "bir",
+          "startMs": 27439,
+          "endMs": 27592
+        },
+        {
+          "text": "halkaya",
+          "startMs": 27592,
+          "endMs": 27999
+        },
+        {
+          "text": "dönüşebilir.",
+          "startMs": 27999,
+          "endMs": 28660
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "O zaman gökyüzümüz değişirdi.",
+      "startMs": 30600,
+      "endMs": 32220,
+      "words": [
+        {
+          "text": "O",
+          "startMs": 30600,
+          "endMs": 30712
+        },
+        {
+          "text": "zaman",
+          "startMs": 30712,
+          "endMs": 31019
+        },
+        {
+          "text": "gökyüzümüz",
+          "startMs": 31019,
+          "endMs": 31633
+        },
+        {
+          "text": "değişirdi.",
+          "startMs": 31633,
+          "endMs": 32220
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "İstanbul'dan bakınca güney ufkunda",
+      "startMs": 33000,
+      "endMs": 34884,
+      "words": [
+        {
+          "text": "İstanbul'dan",
+          "startMs": 33000,
+          "endMs": 33657
+        },
+        {
+          "text": "bakınca",
+          "startMs": 33657,
+          "endMs": 34113
+        },
+        {
+          "text": "güney",
+          "startMs": 34113,
+          "endMs": 34428
+        },
+        {
+          "text": "ufkunda",
+          "startMs": 34428,
+          "endMs": 34884
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "dev bir kemer yükselirdi.",
+      "startMs": 34884,
+      "endMs": 36270,
+      "words": [
+        {
+          "text": "dev",
+          "startMs": 34884,
+          "endMs": 35069
+        },
+        {
+          "text": "bir",
+          "startMs": 35069,
+          "endMs": 35254
+        },
+        {
+          "text": "kemer",
+          "startMs": 35254,
+          "endMs": 35593
+        },
+        {
+          "text": "yükselirdi.",
+          "startMs": 35593,
+          "endMs": 36270
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "Gece olunca Güneş ışığını yansıtıp",
+      "startMs": 37000,
+      "endMs": 39000,
+      "words": [
+        {
+          "text": "Gece",
+          "startMs": 37000,
+          "endMs": 37278
+        },
+        {
+          "text": "olunca",
+          "startMs": 37278,
+          "endMs": 37694
+        },
+        {
+          "text": "Güneş",
+          "startMs": 37694,
+          "endMs": 38000
+        },
+        {
+          "text": "ışığını",
+          "startMs": 38000,
+          "endMs": 38528
+        },
+        {
+          "text": "yansıtıp",
+          "startMs": 38528,
+          "endMs": 39000
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "gökyüzünü aydınlatırdı.",
+      "startMs": 39200,
+      "endMs": 40510,
+      "words": [
+        {
+          "text": "gökyüzünü",
+          "startMs": 39200,
+          "endMs": 39773
+        },
+        {
+          "text": "aydınlatırdı.",
+          "startMs": 39773,
+          "endMs": 40510
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "Kışın ise gölgesi",
+      "startMs": 41400,
+      "endMs": 42441,
+      "words": [
+        {
+          "text": "Kışın",
+          "startMs": 41400,
+          "endMs": 41718
+        },
+        {
+          "text": "ise",
+          "startMs": 41718,
+          "endMs": 41979
+        },
+        {
+          "text": "gölgesi",
+          "startMs": 41979,
+          "endMs": 42441
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "kuzey yarımkürenin üzerine düşerdi.",
+      "startMs": 42441,
+      "endMs": 44190,
+      "words": [
+        {
+          "text": "kuzey",
+          "startMs": 42441,
+          "endMs": 42705
+        },
+        {
+          "text": "yarımkürenin",
+          "startMs": 42705,
+          "endMs": 43352
+        },
+        {
+          "text": "üzerine",
+          "startMs": 43352,
+          "endMs": 43807
+        },
+        {
+          "text": "düşerdi.",
+          "startMs": 43807,
+          "endMs": 44190
+        }
+      ]
+    },
+    {
+      "lineId": "n12a",
+      "text": "Şaşırtıcı olan şu:",
+      "startMs": 45200,
+      "endMs": 46330,
+      "words": [
+        {
+          "text": "Şaşırtıcı",
+          "startMs": 45200,
+          "endMs": 45859
+        },
+        {
+          "text": "olan",
+          "startMs": 45859,
+          "endMs": 46173
+        },
+        {
+          "text": "şu:",
+          "startMs": 46173,
+          "endMs": 46330
+        }
+      ]
+    },
+    {
+      "lineId": "n12b",
+      "text": "2024 yılında yayımlanan bir araştırmaya göre",
+      "startMs": 46530,
+      "endMs": 49192,
+      "words": [
+        {
+          "text": "2024",
+          "startMs": 46530,
+          "endMs": 47307
+        },
+        {
+          "text": "yılında",
+          "startMs": 47307,
+          "endMs": 47684
+        },
+        {
+          "text": "yayımlanan",
+          "startMs": 47684,
+          "endMs": 48203
+        },
+        {
+          "text": "bir",
+          "startMs": 48203,
+          "endMs": 48344
+        },
+        {
+          "text": "araştırmaya",
+          "startMs": 48344,
+          "endMs": 48956
+        },
+        {
+          "text": "göre",
+          "startMs": 48956,
+          "endMs": 49192
+        }
+      ]
+    },
+    {
+      "lineId": "n12b",
+      "text": "Dünya'nın 466 milyon yıl önce",
+      "startMs": 49192,
+      "endMs": 51427,
+      "words": [
+        {
+          "text": "Dünya'nın",
+          "startMs": 49192,
+          "endMs": 49667
+        },
+        {
+          "text": "466",
+          "startMs": 49667,
+          "endMs": 50645
+        },
+        {
+          "text": "milyon",
+          "startMs": 50645,
+          "endMs": 50980
+        },
+        {
+          "text": "yıl",
+          "startMs": 50980,
+          "endMs": 51147
+        },
+        {
+          "text": "önce",
+          "startMs": 51147,
+          "endMs": 51427
+        }
+      ]
+    },
+    {
+      "lineId": "n12b",
+      "text": "gerçekten bir halkası olmuş olabilir.",
+      "startMs": 51427,
+      "endMs": 53310,
+      "words": [
+        {
+          "text": "gerçekten",
+          "startMs": 51427,
+          "endMs": 51904
+        },
+        {
+          "text": "bir",
+          "startMs": 51904,
+          "endMs": 52063
+        },
+        {
+          "text": "halkası",
+          "startMs": 52063,
+          "endMs": 52488
+        },
+        {
+          "text": "olmuş",
+          "startMs": 52488,
+          "endMs": 52779
+        },
+        {
+          "text": "olabilir.",
+          "startMs": 52779,
+          "endMs": 53310
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "Kanıt: o döneme ait 21 kraterin",
+      "startMs": 53510,
+      "endMs": 55455,
+      "words": [
+        {
+          "text": "Kanıt:",
+          "startMs": 53510,
+          "endMs": 53803
+        },
+        {
+          "text": "o",
+          "startMs": 53803,
+          "endMs": 53910
+        },
+        {
+          "text": "döneme",
+          "startMs": 53910,
+          "endMs": 54309
+        },
+        {
+          "text": "ait",
+          "startMs": 54309,
+          "endMs": 54549
+        },
+        {
+          "text": "21",
+          "startMs": 54549,
+          "endMs": 55002
+        },
+        {
+          "text": "kraterin",
+          "startMs": 55002,
+          "endMs": 55455
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "hepsi ekvatora yakın oluşmuş.",
+      "startMs": 55455,
+      "endMs": 57000,
+      "words": [
+        {
+          "text": "hepsi",
+          "startMs": 55455,
+          "endMs": 55748
+        },
+        {
+          "text": "ekvatora",
+          "startMs": 55748,
+          "endMs": 56281
+        },
+        {
+          "text": "yakın",
+          "startMs": 56281,
+          "endMs": 56574
+        },
+        {
+          "text": "oluşmuş.",
+          "startMs": 56574,
+          "endMs": 57000
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "Sen o gökyüzünün altında",
+      "startMs": 57200,
+      "endMs": 58366,
+      "words": [
+        {
+          "text": "Sen",
+          "startMs": 57200,
+          "endMs": 57346
+        },
+        {
+          "text": "o",
+          "startMs": 57346,
+          "endMs": 57443
+        },
+        {
+          "text": "gökyüzünün",
+          "startMs": 57443,
+          "endMs": 57977
+        },
+        {
+          "text": "altında",
+          "startMs": 57977,
+          "endMs": 58366
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "yaşamak ister miydin?",
+      "startMs": 58366,
+      "endMs": 59530,
+      "words": [
+        {
+          "text": "yaşamak",
+          "startMs": 58366,
+          "endMs": 58843
+        },
+        {
+          "text": "ister",
+          "startMs": 58843,
+          "endMs": 59172
+        },
+        {
+          "text": "miydin?",
+          "startMs": 59172,
+          "endMs": 59530
+        }
+      ]
+    }
+  ]
+}

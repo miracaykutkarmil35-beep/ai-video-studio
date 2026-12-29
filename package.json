@@ -8,6 +8,7 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/bundler": "4.0.552",
     "@remotion/captions": "4.0.552",
     "@remotion/cli": "4.0.552",
     "@remotion/fonts": "4.0.552",
@@ -16,6 +17,7 @@
     "@remotion/motion-blur": "4.0.552",
     "@remotion/noise": "4.0.552",
     "@remotion/paths": "4.0.552",
+    "@remotion/renderer": "4.0.552",
     "@remotion/transitions": "4.0.552",
     "@remotion/zod-types": "4.0.552",
     "react": "19.3.1",
@@ -29,6 +31,7 @@
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
+    "tsx": "4.23.18",
     "typescript": "5.9.3"
   },
   "scripts": {
@@ -42,7 +45,15 @@
     "score:what-if-200": "node scripts/generate-what-if-200-score.mjs",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src scripts/studio && tsc",
+    "studio:produce": "tsx scripts/studio/produce.ts",
+    "studio:narrate": "python scripts/studio/narrate.py",
+    "studio:continuity": "tsx scripts/studio/continuity.ts",
+    "studio:qc": "tsx scripts/studio/qc.ts",
+    "studio:frames": "tsx scripts/studio/frames.ts",
+    "studio:slot": "tsx scripts/studio/run-slot.ts",
+    "studio:test": "tsx scripts/studio/test-automation.ts",
+    "panel": "npm --prefix panel run dev"
   },
   "allowScripts": {
     "esbuild": false

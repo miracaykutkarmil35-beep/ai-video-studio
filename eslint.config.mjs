@@ -1,3 +1,4 @@
 import { config } from "@remotion/eslint-config-flat";
 
-export default config;
+// The admin panel is its own package with its own tooling.
+export default [{ ignores: ["panel/**"] }, ...config];

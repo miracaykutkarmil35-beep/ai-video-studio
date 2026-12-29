@@ -8,6 +8,9 @@ import {
 import { whatIf200Schema } from "./films/what-if-200/schema";
 import { FILM_FPS, FILM_SECONDS } from "./films/what-if-200/timeline";
 import { WhatIf200 } from "./films/what-if-200/WhatIf200";
+import episode002 from "../studio/productions/ep-002-dunyanin-halkalari/plan.json";
+import { StudioFilm, studioFilmSchema } from "./studio/film/StudioFilm";
+import { masterFilmPlanSchema } from "./studio/plan/schema";
 
 /**
  * Every film is a template; every brand is a set of props.
@@ -192,6 +195,38 @@ export const RemotionRoot: React.FC = () => {
             ice: "#EAF2FF",
             gold: "#F5C26B",
           }}
+        />
+      </Folder>
+      <Folder name="Studio">
+        {/*
+          The autonomous studio: one composition, any film. The film itself
+          is the Master Film Plan passed as props; size, frame rate and
+          length come from the plan.
+        */}
+        <Composition
+          id="StudioFilm"
+          component={StudioFilm}
+          schema={studioFilmSchema}
+          width={1080}
+          height={1920}
+          fps={30}
+          durationInFrames={1800}
+          defaultProps={{
+            plan: masterFilmPlanSchema.parse(episode002),
+            narration: null,
+            captions: true,
+            clean: false,
+            cover: false,
+            showSafeArea: false,
+          }}
+          calculateMetadata={({ props }) => ({
+            width: props.plan.format.width,
+            height: props.plan.format.height,
+            fps: props.plan.format.fps,
+            durationInFrames: Math.round(
+              props.plan.format.durationSeconds * props.plan.format.fps,
+            ),
+          })}
         />
       </Folder>
     </>

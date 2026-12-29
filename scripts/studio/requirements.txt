@@ -1,0 +1,5 @@
+# Narration: Piper (Turkish voice "fahrettin", CC0) and Whisper read-back
+# through sherpa-onnx. CPU only, no accounts, no API keys.
+piper-tts==1.9.3
+sherpa-onnx==2.0.4
+numpy

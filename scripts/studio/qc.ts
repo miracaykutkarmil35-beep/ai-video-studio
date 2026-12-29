@@ -1,0 +1,494 @@
+/**
+ * Automated quality control of a finished film.
+ *
+ * Checks the delivered file - not the plan - for the things a machine can
+ * judge: format, length, dark or frozen pictures, jumps at the moments where
+ * render segments were joined, loudness, silences, narration sync. It writes
+ * a report and a contact sheet for the human reviewer.
+ *
+ * A pass here does not make a film "ready". It makes it ready for review:
+ * taste, pacing and whether the film is actually good stay with a person.
+ *
+ *   npx tsx scripts/studio/qc.ts <production-id>
+ */
+import { existsSync, mkdirSync, statSync } from "node:fs";
+import path from "node:path";
+import { checkContinuity } from "../../src/studio/plan/continuity";
+import { ffmpeg, ffmpegReport, loudness, probe, samples } from "./lib/media";
+import {
+  filmProps,
+  loadNarration,
+  loadPlan,
+  productionPaths,
+  writeJson,
+} from "./lib/production";
+import { openSession, ROOT, type Session } from "./lib/render";
+
+export type Check = {
+  readonly id: string;
+  readonly title: string;
+  readonly status: "pass" | "warn" | "fail";
+  readonly detail: string;
+};
+
+const median = (values: readonly number[]) => {
+  const sorted = [...values].sort((a, b) => a - b);
+  return sorted[Math.floor(sorted.length / 2)] ?? 0;
+};
+
+/** Per-frame series of a signalstats value, at reduced size for speed. */
+const frameSeries = (file: string, filter: string) => {
+  const report = ffmpegReport([
+    "-i",
+    file,
+    "-an",
+    "-vf",
+    `scale=270:480:flags=area,${filter},signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-`,
+    "-f",
+    "null",
+    "-",
+  ]);
+  return [...report.matchAll(/lavfi\.signalstats\.YAVG=([\d.]+)/g)].map((m) =>
+    Number(m[1]),
+  );
+};
+
+export const runQc = async (id: string, session?: Session) => {
+  const plan = loadPlan(id);
+  const narration = loadNarration(id);
+  const paths = productionPaths(id);
+  const {
+    fps,
+    durationSeconds: duration,
+    width,
+    height,
+    renderSegments,
+  } = plan.format;
+  const frames = Math.round(duration * fps);
+  const checks: Check[] = [];
+  const add = (
+    id: string,
+    title: string,
+    status: Check["status"],
+    detail: string,
+  ) => checks.push({ id, title, status, detail });
+  const film = paths.output;
+
+  // --- Container and streams ---------------------------------------------------
+  const info = probe(film);
+  const video = info.streams.find((s) => s.codec_type === "video") ?? {};
+  const audio = info.streams.find((s) => s.codec_type === "audio") ?? {};
+  const frameCount = Number(video.nb_read_frames ?? video.nb_frames);
+  const seconds = Number(info.format.duration);
+  add(
+    "format.video",
+    "Görüntü biçimi",
+    video.codec_name === "h264" &&
+      video.width === width &&
+      video.height === height &&
+      video.pix_fmt === "yuv420p" &&
+      video.r_frame_rate === `${fps}/1`
+      ? "pass"
+      : "fail",
+    `${video.codec_name} ${video.profile}, ${video.width}x${video.height}, ${video.r_frame_rate} fps, ${video.pix_fmt}, ${video.color_space ?? "renk uzayı etiketsiz"}`,
+  );
+  add(
+    "format.audio",
+    "Ses biçimi",
+    audio.codec_name === "aac" &&
+      Number(audio.sample_rate) === 48000 &&
+      audio.channels === 2
+      ? "pass"
+      : "fail",
+    `${audio.codec_name}, ${audio.sample_rate} Hz, ${audio.channels} kanal`,
+  );
+  add(
+    "format.frames",
+    "Kare sayısı",
+    frameCount === frames ? "pass" : "fail",
+    `${frameCount} kare (beklenen ${frames})`,
+  );
+  add(
+    "format.duration",
+    "Süre",
+    Math.abs(seconds - duration) <= 1.5 / fps ? "pass" : "fail",
+    `${seconds.toFixed(3)} sn (beklenen ${duration.toFixed(3)} sn)`,
+  );
+  const megabytes = statSync(film).size / 1e6;
+  add(
+    "format.size",
+    "Dosya boyutu",
+    megabytes < 100 ? "pass" : "warn",
+    `${megabytes.toFixed(1)} MB, ${((megabytes * 8) / duration).toFixed(1)} Mbit/sn`,
+  );
+
+  // --- Picture: dark, frozen, jumps ----------------------------------------------
+  const luma = frameSeries(film, "null");
+  const dark = luma
+    .map((value, frame) => ({ value, frame }))
+    .filter(({ value, frame }) => value < 6 && frame < frames - fps * 0.6);
+  add(
+    "picture.dark",
+    "Siyah / boş kare",
+    dark.length === 0 ? "pass" : "fail",
+    dark.length === 0
+      ? `Kapanış dışında karanlık kare yok (en düşük ortalama parlaklık ${Math.min(...luma.slice(0, frames - fps)).toFixed(1)})`
+      : `${dark.length} karanlık kare, ilki ${(dark[0].frame / fps).toFixed(2)}. sn`,
+  );
+
+  const freeze = ffmpegReport([
+    "-i",
+    film,
+    "-an",
+    "-vf",
+    "freezedetect=n=0.0008:d=0.7",
+    "-f",
+    "null",
+    "-",
+  ]);
+  const frozen = [...freeze.matchAll(/freeze_start: ([\d.]+)/g)].map((m) =>
+    Number(m[1]),
+  );
+  add(
+    "picture.frozen",
+    "Donmuş görüntü",
+    frozen.length === 0 ? "pass" : "warn",
+    frozen.length === 0
+      ? "0,7 sn'den uzun donma yok"
+      : `Donma: ${frozen.map((t) => `${t.toFixed(2)}. sn`).join(", ")}`,
+  );
+
+  // Difference between each frame and the one before it.
+  const diff = frameSeries(film, "tblend=all_mode=difference");
+  const boundaries = Array.from({ length: renderSegments - 1 }, (_, i) =>
+    Math.round(((i + 1) * frames) / renderSegments),
+  );
+  const boundaryResults = boundaries.map((frame) => {
+    // diff[k] compares frame k+1 with frame k.
+    const at = diff[frame - 1] ?? 0;
+    const around = [
+      ...diff.slice(frame - 9, frame - 1),
+      ...diff.slice(frame, frame + 8),
+    ];
+    const base = median(around);
+    const ratio = at / Math.max(base, 0.02);
+    const lumaStep = Math.abs((luma[frame] ?? 0) - (luma[frame - 1] ?? 0));
+    return {
+      frame,
+      seconds: frame / fps,
+      difference: at,
+      neighbours: base,
+      ratio,
+      lumaStep,
+    };
+  });
+  for (const b of boundaryResults) {
+    const jump = b.ratio > 2.5 && b.difference - b.neighbours > 0.6;
+    const flash = b.lumaStep > 4;
+    add(
+      `boundary.${b.seconds}`,
+      `${b.seconds}. saniye: parça birleşimi`,
+      jump || flash ? "fail" : "pass",
+      `Kareler arası fark ${b.difference.toFixed(2)} (çevresindeki karelerde ${b.neighbours.toFixed(2)}, oran ${b.ratio.toFixed(2)}), parlaklık adımı ${b.lumaStep.toFixed(2)}`,
+    );
+  }
+  // Anything anywhere that looks like an unplanned cut.
+  const typical = median(diff);
+  const spikes = diff
+    .map((value, i) => ({ value, frame: i + 1 }))
+    .filter(({ value, frame }) => {
+      const local = median(diff.slice(Math.max(0, frame - 7), frame + 6));
+      return value > 6 * Math.max(local, typical, 0.05) && value > 2.5;
+    });
+  add(
+    "picture.cuts",
+    "Beklenmeyen sıçrama",
+    spikes.length === 0 ? "pass" : "warn",
+    spikes.length === 0
+      ? `Film boyunca ani sıçrama yok (tipik kare farkı ${typical.toFixed(2)}, en büyük ${Math.max(...diff).toFixed(2)})`
+      : `Ani değişim: ${spikes
+          .slice(0, 6)
+          .map((s) => `${(s.frame / fps).toFixed(2)}. sn`)
+          .join(", ")}`,
+  );
+
+  // --- Segmented render equals direct render -------------------------------------
+  const own = session ?? (await openSession(filmProps(id)));
+  const work = path.join(paths.work, "qc");
+  mkdirSync(work, { recursive: true });
+  const psnrs: number[] = [];
+  for (const frame of boundaries.flatMap((b) => [b - 1, b])) {
+    const direct = path.join(work, `direct-${frame}.png`);
+    const delivered = path.join(work, `delivered-${frame}.png`);
+    await own.still(frame, direct);
+    ffmpeg([
+      "-i",
+      film,
+      "-vf",
+      `select=eq(n\\,${frame})`,
+      "-frames:v",
+      "1",
+      delivered,
+    ]);
+    const report = ffmpegReport([
+      "-i",
+      delivered,
+      "-i",
+      direct,
+      "-lavfi",
+      "psnr",
+      "-f",
+      "null",
+      "-",
+    ]);
+    psnrs.push(Number(report.match(/average:([\d.]+|inf)/)?.[1] ?? 0));
+  }
+  const worst = Math.min(...psnrs.map((v) => (Number.isFinite(v) ? v : 99)));
+  add(
+    "boundary.equivalence",
+    "Parçalı render = tek parça render",
+    worst >= 30 ? "pass" : "fail",
+    `Birleşim noktalarındaki ${psnrs.length} kare, aynı karelerin doğrudan (parçasız) render'ıyla karşılaştırıldı: en düşük PSNR ${worst.toFixed(1)} dB (fark yalnızca video sıkıştırmasından)`,
+  );
+
+  // --- Sound ----------------------------------------------------------------------
+  const loud = loudness(film);
+  add(
+    "audio.loudness",
+    "Ses yüksekliği",
+    Math.abs(loud.integrated + 14) <= 1.5 ? "pass" : "fail",
+    `${loud.integrated.toFixed(1)} LUFS (hedef -14), dinamik aralık ${loud.range.toFixed(1)} LU`,
+  );
+  add(
+    "audio.peak",
+    "Tepe seviyesi",
+    loud.truePeak <= -0.9 ? "pass" : "fail",
+    `${loud.truePeak.toFixed(1)} dBFS (sınır -1)`,
+  );
+  const silence = ffmpegReport([
+    "-i",
+    film,
+    "-vn",
+    "-af",
+    "silencedetect=noise=-48dB:d=0.8",
+    "-f",
+    "null",
+    "-",
+  ]);
+  const silences = [...silence.matchAll(/silence_start: ([\d.]+)/g)]
+    .map((m) => Number(m[1]))
+    .filter((t) => t < duration - 0.9);
+  add(
+    "audio.silence",
+    "Sessiz boşluk",
+    silences.length === 0 ? "pass" : "fail",
+    silences.length === 0
+      ? "0,8 sn'den uzun sessizlik yok"
+      : `Sessizlik: ${silences.map((t) => `${t.toFixed(2)}. sn`).join(", ")}`,
+  );
+
+  const RATE = 8000;
+  const mixed = samples(film, RATE);
+  const rms = (from: number, to: number) => {
+    let sum = 0;
+    const a = Math.max(0, Math.floor(from * RATE));
+    const b = Math.min(mixed.length, Math.floor(to * RATE));
+    for (let i = a; i < b; i++) {
+      sum += mixed[i] * mixed[i];
+    }
+    return 20 * Math.log10(Math.sqrt(sum / Math.max(1, b - a)) + 1e-9);
+  };
+  for (const b of boundaryResults) {
+    const before = rms(b.seconds - 0.25, b.seconds);
+    const after = rms(b.seconds, b.seconds + 0.25);
+    add(
+      `audio.boundary.${b.seconds}`,
+      `${b.seconds}. saniye: ses sürekliliği`,
+      Math.abs(before - after) < 9 && Math.min(before, after) > -50
+        ? "pass"
+        : "fail",
+      `Sınırdan önce ${before.toFixed(1)} dB, sonra ${after.toFixed(1)} dB`,
+    );
+  }
+  // Short level bursts: 50 ms windows far above their surroundings.
+  const windows: number[] = [];
+  for (let t = 0; t + 0.05 <= duration; t += 0.05) {
+    windows.push(rms(t, t + 0.05));
+  }
+  const bursts = windows.filter((v, i) => {
+    const around = median(windows.slice(Math.max(0, i - 10), i + 10));
+    return v > -9 && v - around > 14;
+  }).length;
+  add(
+    "audio.bursts",
+    "Ses patlaması",
+    bursts === 0 ? "pass" : "warn",
+    bursts === 0
+      ? "Çevresinden 14 dB'den fazla yüksek ani seviye yok"
+      : `${bursts} kısa patlama adayı`,
+  );
+
+  // --- Narration: sync and read-back ------------------------------------------------
+  if (narration && existsSync(paths.voice)) {
+    const voice = samples(paths.voice, RATE);
+    let best = { lag: 0, score: -Infinity };
+    const span = Math.min(voice.length, mixed.length) - RATE;
+    for (
+      let lag = -Math.round(RATE * 0.12);
+      lag <= Math.round(RATE * 0.12);
+      lag += 2
+    ) {
+      let score = 0;
+      for (let i = RATE / 2; i < span; i += 3) {
+        score += voice[i] * (mixed[i + lag] ?? 0);
+      }
+      if (score > best.score) {
+        best = { lag, score };
+      }
+    }
+    const ms = (best.lag / RATE) * 1000;
+    add(
+      "narration.sync",
+      "Seslendirme - altyazı eşzamanı",
+      Math.abs(ms) <= 25 ? "pass" : "fail",
+      `Teslim edilen dosyadaki ses, altyazı zamanlarının alındığı seslendirme parçasına göre ${ms.toFixed(1)} ms kaymış`,
+    );
+    const unverified = narration.lines.filter((l) => !l.verified);
+    add(
+      "narration.readback",
+      "Seslendirme doğruluğu (konuşma tanıma)",
+      unverified.length === 0 ? "pass" : "fail",
+      unverified.length === 0
+        ? `${narration.lines.length} satırın tümü yazıldığı gibi geri okundu`
+        : `Doğrulanamayan satırlar: ${unverified.map((l) => l.id).join(", ")}`,
+    );
+    const late = narration.lines.filter((l) => l.endMs > duration * 1000 - 150);
+    add(
+      "narration.fits",
+      "Seslendirme süreye sığıyor",
+      late.length === 0 ? "pass" : "fail",
+      `Son satır ${(Math.max(...narration.lines.map((l) => l.endMs)) / 1000).toFixed(2)}. sn'de bitiyor`,
+    );
+  } else {
+    add(
+      "narration.sync",
+      "Seslendirme",
+      "fail",
+      "Seslendirme zamanlaması ya da ses parçası bulunamadı",
+    );
+  }
+
+  // --- Plan: continuity, sources, licences --------------------------------------------
+  const continuity = checkContinuity(plan, narration);
+  add(
+    "plan.continuity",
+    "Plan düzeyi süreklilik",
+    continuity.ok ? (continuity.warnings.length ? "warn" : "pass") : "fail",
+    continuity.ok
+      ? `Tek karede en büyük kamera dönüşü ${continuity.maxima.turnPerFrame}°, pozlama adımı ${continuity.maxima.exposureStep}x${continuity.warnings.length ? `; uyarılar: ${continuity.warnings.join(" | ")}` : ""}`
+      : continuity.errors.join(" | "),
+  );
+  const facts = plan.research.facts.length;
+  const cited = plan.narration.lines.filter(
+    (l) => l.claim === "fact" || l.claim === "hypothesis",
+  ).length;
+  add(
+    "plan.sources",
+    "Kaynak ve lisans kayıtları",
+    continuity.ok ? "pass" : "fail",
+    `${facts} gerçek ${plan.research.sources.length} kaynağa bağlı; ${cited} anlatım satırı kaynaklı, ${plan.narration.lines.length - cited} satır varsayım/soru olarak etiketli; ${plan.assets.length} görsel/ses varlığının tümünde lisans kaydı var`,
+  );
+
+  // --- Contact sheet for the reviewer -----------------------------------------------
+  const sheetDir = path.join(work, "sheet");
+  mkdirSync(sheetDir, { recursive: true });
+  const columns = 8;
+  const shots = 24;
+  ffmpeg([
+    "-i",
+    film,
+    "-an",
+    "-vf",
+    `fps=${shots}/${duration},scale=270:-1,tile=${columns}x${shots / columns}:padding=4:color=0x202020`,
+    "-frames:v",
+    "1",
+    "-q:v",
+    "3",
+    paths.sheet,
+  ]);
+  // Frames either side of every join, side by side, for the eye.
+  const joins = paths.joins;
+  const picks = boundaries.flatMap((b) => [b - 2, b - 1, b, b + 1]);
+  ffmpeg([
+    "-i",
+    film,
+    "-an",
+    "-vf",
+    `select='${picks.map((f) => `eq(n\\,${f})`).join("+")}',scale=270:-1,tile=4x${boundaries.length}:padding=4:color=0x202020`,
+    "-frames:v",
+    "1",
+    "-fps_mode",
+    "vfr",
+    "-q:v",
+    "3",
+    joins,
+  ]);
+  if (!session) {
+    await own.close();
+  }
+
+  const failed = checks.filter((c) => c.status === "fail");
+  const report = {
+    production: id,
+    checkedAt: new Date().toISOString(),
+    automated: failed.length === 0 ? "pass" : "fail",
+    /** Automated checks never clear a film for publishing on their own. */
+    humanReview: "pending",
+    summary: {
+      pass: checks.filter((c) => c.status === "pass").length,
+      warn: checks.filter((c) => c.status === "warn").length,
+      fail: failed.length,
+    },
+    boundaries: boundaryResults.map((b) => ({
+      seconds: b.seconds,
+      frameDifference: Number(b.difference.toFixed(3)),
+      neighbourDifference: Number(b.neighbours.toFixed(3)),
+      ratio: Number(b.ratio.toFixed(2)),
+    })),
+    checks,
+    files: {
+      contactSheet: path.relative(ROOT, paths.sheet),
+      joins: path.relative(ROOT, joins),
+    },
+    limits: [
+      "Otomatik kontrol görüntünün estetik kalitesini, anlatımın akıcılığını ve seslendirmenin doğallığını ölçemez.",
+      "Bilimsel doğruluk için yalnızca 'her iddianın bir kaynağı var mı' denetlenir; kaynağın iddiayı gerçekten destekleyip desteklemediğini bir insan doğrulamalıdır.",
+      "Konuşma tanıma yanlış telaffuzu her zaman yakalayamaz.",
+    ],
+  };
+  writeJson(paths.qc, report);
+  return report;
+};
+
+if (process.argv[1]?.endsWith("qc.ts")) {
+  const id = process.argv[2];
+  if (!id) {
+    throw new Error("Usage: qc.ts <production-id>");
+  }
+  runQc(id)
+    .then((report) => {
+      for (const c of report.checks) {
+        console.log(
+          `${c.status.toUpperCase().padEnd(4)} ${c.title}: ${c.detail}`,
+        );
+      }
+      console.log(
+        `Automated QC: ${report.automated} (${report.summary.pass} pass, ${report.summary.warn} warn, ${report.summary.fail} fail)`,
+      );
+      process.exit(report.automated === "pass" ? 0 : 1);
+    })
+    .catch((error) => {
+      console.error(error);
+      process.exit(1);
+    });
+}

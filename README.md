@@ -8,10 +8,17 @@ servisi kullanılmaz.
 
 ## Filmler
 
-| Film                                                     | Kompozisyon        | Biçim                    |
-| -------------------------------------------------------- | ------------------ | ------------------------ |
-| Geropital — _“Sağlığın adresi değişiyor.”_               | `GeropitalReel`    | 1080×1920, 30 fps, 25 sn |
-| Ya Şöyle Olsaydı? · Bölüm 01 — _200 yıl yaşayabilseydi?_ | `YaSoyleOlsaydi01` | 1080×1920, 60 fps, 35 sn |
+| Film                                                          | Kompozisyon        | Biçim                    |
+| ------------------------------------------------------------- | ------------------ | ------------------------ |
+| Geropital — _“Sağlığın adresi değişiyor.”_                    | `GeropitalReel`    | 1080×1920, 30 fps, 25 sn |
+| Ya Şöyle Olsaydı? · Bölüm 01 — _200 yıl yaşayabilseydi?_      | `YaSoyleOlsaydi01` | 1080×1920, 60 fps, 35 sn |
+| Ya Şöyle Olsaydı? · Bölüm 02 — _Dünya'nın halkaları olsaydı?_ | `StudioFilm`       | 1080×1920, 30 fps, 60 sn |
+
+> **Otonom stüdyo.** Bölüm 02, tek bir film planından 60 saniyelik film
+> üreten, denetleyen ve incelemeye sunan yeni üretim hattının ilk filmidir:
+> konu havuzu, zamanlanmış üretim, kalite kontrol ve mobil yönetim paneli
+> dahil. Mimari, ücretsiz servis sınırları, kurulum ve **neyin test edildiği /
+> neyin henüz çalışmadığı** için: [`docs/STUDIO.md`](docs/STUDIO.md).
 
 **İlk film:** Geropital Evde Sağlık ve Bakım Merkezi — _“Sağlığın adresi
 değişiyor.”_ Instagram Reels, 1080×1920, 30 fps, 25 sn, H.264 + AAC.
@@ -34,6 +41,19 @@ altyazı.
 | [`renders/ya-soyle-olsaydi-01-kapak.png`](renders/ya-soyle-olsaydi-01-kapak.png)                   | Reels kapak görseli (ayrı kompozisyon)    |
 | [`renders/ya-soyle-olsaydi-01-qc.jpg`](renders/ya-soyle-olsaydi-01-qc.jpg)                         | Güvenli alan işaretli kalite kontrol föyü |
 | [`voiceover/ya-soyle-olsaydi-01.txt`](voiceover/ya-soyle-olsaydi-01.txt)                           | Seslendirme metni ve zamanları            |
+
+**Üçüncü film:** “Ya Şöyle Olsaydı?” · Bölüm 02 — _Dünya'nın da Satürn gibi
+halkaları olsaydı?_ Tek kesintisiz çekim, 60 sn, 1080×1920, 30 fps, H.264 +
+AAC. Dört kare aralığı olarak render edilip yeniden kodlanmadan birleştirildi.
+**İnceleme bekliyor** — onaylanana kadar günlük otomatik üretim kapalıdır.
+
+| Dosya                                                                                            | Açıklama                                               |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------ |
+| [`renders/ya-soyle-olsaydi-02.mp4`](renders/ya-soyle-olsaydi-02.mp4)                             | 60 sn'lik film (seslendirme + müzik)                   |
+| [`renders/ya-soyle-olsaydi-02-kapak.png`](renders/ya-soyle-olsaydi-02-kapak.png)                 | Reels kapak görseli                                    |
+| [`renders/ya-soyle-olsaydi-02-kareler.jpg`](renders/ya-soyle-olsaydi-02-kareler.jpg)             | Filmden eşit aralıklı 24 kare                          |
+| [`renders/ya-soyle-olsaydi-02-birlesimler.jpg`](renders/ya-soyle-olsaydi-02-birlesimler.jpg)     | 15/30/45. saniye birleşimlerinin iki yanındaki kareler |
+| [`studio/productions/ep-002-dunyanin-halkalari/`](studio/productions/ep-002-dunyanin-halkalari/) | Film planı, kaynaklar, süreklilik ve kalite raporları  |
 
 ## Hızlı başlangıç
 

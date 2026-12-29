@@ -1,0 +1,10 @@
+{
+  "engine": "piper",
+  "voice": "tr_TR-fahrettin-medium",
+  "licence": "CC0 1.0 (kamu malı) - ticari kullanım serbest",
+  "pace": 1.0,
+  "sentenceSilence": 0.12,
+  "maxTakes": 10,
+  "minGapSeconds": 0.2,
+  "verification": "Her satır Whisper (small) ile geri okunur; yazılanla eşleşmeyen çekim kullanılmaz."
+}
