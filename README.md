@@ -2,9 +2,16 @@
 
 Kodla üretilen, ajans kalitesinde hareketli grafik reklam filmleri için
 [Remotion](https://www.remotion.dev) tabanlı, markadan bağımsız video üretim
-altyapısı. Her şey — tipografi, ikonlar, ışık, parçacıklar, kamera, hareket
-bulanıklığı ve müzik — kodla üretilir; hiçbir ücretli API, stok görsel veya
-görsel üretim servisi kullanılmaz.
+altyapısı. Tipografi, ikonlar, ışık, parçacıklar, kamera, hareket bulanıklığı
+ve müzik kodla üretilir; hiçbir ücretli API, abonelik veya görsel üretim
+servisi kullanılmaz.
+
+## Filmler
+
+| Film                                                     | Kompozisyon        | Biçim                    |
+| -------------------------------------------------------- | ------------------ | ------------------------ |
+| Geropital — _“Sağlığın adresi değişiyor.”_               | `GeropitalReel`    | 1080×1920, 30 fps, 25 sn |
+| Ya Şöyle Olsaydı? · Bölüm 01 — _200 yıl yaşayabilseydi?_ | `YaSoyleOlsaydi01` | 1080×1920, 60 fps, 35 sn |
 
 **İlk film:** Geropital Evde Sağlık ve Bakım Merkezi — _“Sağlığın adresi
 değişiyor.”_ Instagram Reels, 1080×1920, 30 fps, 25 sn, H.264 + AAC.
@@ -14,6 +21,19 @@ değişiyor.”_ Instagram Reels, 1080×1920, 30 fps, 25 sn, H.264 + AAC.
 | [`renders/geropital-reel.mp4`](renders/geropital-reel.mp4)             | Nihai master (sesli)                      |
 | [`renders/geropital-reel-cover.jpg`](renders/geropital-reel-cover.jpg) | Kapak karesi                              |
 | [`renders/geropital-reel-qc.jpg`](renders/geropital-reel-qc.jpg)       | Güvenli alan işaretli kalite kontrol föyü |
+
+**İkinci film:** “Ya Şöyle Olsaydı?” serisi, Bölüm 01 — _İnsanlar 200 yıl
+yaşayabilseydi?_ Belgesel fragmanı tadında, varsayımsal bir senaryo.
+Instagram Reels, 1080×1920, 60 fps, 35 sn, H.264 + AAC, Türkçe seslendirme ve
+altyazı.
+
+| Dosya                                                                                              | Açıklama                                  |
+| -------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| [`renders/ya-soyle-olsaydi-01.mp4`](renders/ya-soyle-olsaydi-01.mp4)                               | Nihai master (seslendirme + müzik)        |
+| [`renders/ya-soyle-olsaydi-01-seslendirmesiz.mp4`](renders/ya-soyle-olsaydi-01-seslendirmesiz.mp4) | Aynı görüntü, yalnızca müzik ve efektler  |
+| [`renders/ya-soyle-olsaydi-01-kapak.png`](renders/ya-soyle-olsaydi-01-kapak.png)                   | Reels kapak görseli (ayrı kompozisyon)    |
+| [`renders/ya-soyle-olsaydi-01-qc.jpg`](renders/ya-soyle-olsaydi-01-qc.jpg)                         | Güvenli alan işaretli kalite kontrol föyü |
+| [`voiceover/ya-soyle-olsaydi-01.txt`](voiceover/ya-soyle-olsaydi-01.txt)                           | Seslendirme metni ve zamanları            |
 
 ## Hızlı başlangıç
 
@@ -25,6 +45,11 @@ npm run render:draft # yarı çözünürlük, bulanıklıksız hızlı taslak
 npm run qc           # güvenli alan işaretli kontrol föyü → out/qc/
 npm run soundtrack   # müziği yeniden sentezle → public/audio/
 npm run lint         # eslint + tsc
+
+# Ya Şöyle Olsaydı? · Bölüm 01
+npm run render:what-if-200  # out/ya-soyle-olsaydi-01.mp4
+npm run cover:what-if-200   # out/ya-soyle-olsaydi-01-kapak.png
+npm run score:what-if-200   # müziği yeniden sentezle
 ```
 
 Gereksinimler: Node 20+ (22 önerilir). FFmpeg ayrıca kurulmaz, Remotion kendi
@@ -80,17 +105,28 @@ src/
       Dust.tsx                Prosedürel parçacıklar (seed'li, deterministik)
       Grain.tsx               Film greni + vinyet
       SafeAreaGuides.tsx      Kalite kontrol katmanı
-    transitions/              zoomThrough, softDissolve (TransitionSeries sunumları)
+      DepthParallax.tsx       Derinlik dilimli 2.5D paralaks + netlik kaydırma
+      LightRays.tsx           Hacimsel ışık huzmeleri
+      Captions.tsx            Kelime kelime vurgulanan altyazı
+    transitions/              zoomThrough, softDissolve, tiltUp, irisOpen, pullBack
   films/home-health-reel/     “Evde sağlık” reklam filmi şablonu
     schema.ts                 Props şeması (zod)
     timeline.ts               Sahne süreleri, 120 BPM ızgarası
     pulse.ts / PulseLine.tsx  Nabız çizgisi → ev morfu (SVG path)
     scenes/                   Hook, PulseHome, Services, Comfort, Outro
     icons/                    Çizilerek beliren SVG ikonlar (stetoskop, serum, tüp, bant)
+  films/what-if-200/          “Ya Şöyle Olsaydı? · Bölüm 01” belgesel fragmanı
+    schema.ts, timeline.ts    Props şeması, saniye cinsinden kurgu
+    scenes/                   Hook, Lifespan, Careers, Family, Questions, Finale
+    Cover.tsx                 Reels kapağı (<Still>)
+    *.generated.ts            Derinlik katmanları ve anlatım zamanları (betik çıktısı)
   Root.tsx                    Kompozisyon kayıtları ve varsayılan props
 brands/                       Marka başına props dosyaları
 scripts/
   generate-soundtrack.mjs     Özgün müzik/efekt sentezi (WAV)
+  generate-what-if-200-score.mjs, lib/synth.mjs   İkinci filmin müziği
+  build-depth-layers.py       Fotoğraf → derinlik dilimleri (WebP)
+  generate-voiceover.py       Yerel Türkçe seslendirme + altyazı zamanları
   qc-frames.mjs               Kalite kontrol föyü
 public/fonts, public/audio    Yerel varlıklar
 .agents/skills, .claude/skills  Resmî Remotion Agent Skills
@@ -110,6 +146,58 @@ Tek fikir: **soğuk, klinik bir çizgi sıcak bir eve dönüşür.**
 
 Gerçek logo dosyası olmadığı için marka adı sade tipografiyle gösterilir;
 logo uydurulmamıştır. Renk paleti bir varsayımdır ve props'tan değiştirilir.
+
+## Ya Şöyle Olsaydı? · Bölüm 01: yaratıcı kurgu
+
+Tek fikir: **bir sayı bir ömrün ölçeğini değiştirir.** Film bir tahmin değil,
+bir düşünce deneyidir; ekranda baştan sona “VARSAYIMSAL SENARYO” etiketi
+durur, sorunlar bölümünde etiket “OLASI SORULAR · KESİN DEĞİL” olur ve
+grafikler bilerek ölçeksiz ve rakamsız çizilir.
+
+| Süre     | Sahne                                                                                                                  | Hareket dili                                              |
+| -------- | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| 0–4 sn   | Yörüngeden Dünya. Bas vuruşuyla dev “200” iner, küçülüp cümledeki yerine oturur: “Ya insanlar 200 yıl yaşayabilseydi?” | Yörünge kayması, yay fiziği, sayıdan metne dönüşüm        |
+| 4–9 sn   | Ömür bir çizgi. Kamera yıllar boyunca koşar, 80'de durur, geri çekilince 80'in 200'ün yarısı bile olmadığı görünür     | Sanal kamera (yatay koşu + geri çekilme), sayaç, parçacık |
+| 9–15 sn  | Geleceğin şehri. Kamera yükselirken netlik terastan ufka kayar; bir ömür çubuğu beş kariyerle dolar                    | 2.5D paralaks, netlik kaydırma, çizilen SVG ikonlar       |
+| 15–21 sn | Beş kuşak aynı odada. Fotoğraf netlikten çıkar, üstünde her kuşakta ikiye katlanan soy ağacı büyür                     | Yavaş geri çekilme, sıcak ışık, dallanan SVG ağaç         |
+| 21–28 sn | Hava kararır, yeniden Dünya. Üç açık soru art arda düşer: nüfus ve konut, doğal kaynaklar, emeklilik                   | Yörüngede yavaş dönüş, üç farklı ölçeksiz grafik          |
+| 28–35 sn | Uzun bir ömür görmüş bir yüz ve asıl soru; sonra siyah, izleyiciye soru ve seri imzası                                 | Dikey kayma, ağırlığı açılan tipografi, sade kapanış      |
+
+Geçişlerin her biri farklıdır: yukarı eğilme, 200 noktasından açılan iris,
+ışık sızıntılı yumuşak geçiş, geri çekilme, siyaha dalış.
+
+**Görseller.** `assets/what-if-200/` içindeki beş fotoğraf proje sahibinin
+sağladığı referans görsellerdir. `scripts/build-depth-layers.py` her birinden
+derinlik haritası çıkarır (Depth Anything V2 Small, Apache-2.0), görüntüyü
+yumuşak kenarlı derinlik dilimlerine ayırır, arkada kalan boşlukları doldurur
+ve her dilimin önceden bulanıklaştırılmış bir kopyasını üretir. `DepthParallax`
+bu dilimleri farklı hızlarda hareket ettirir ve netlik kaydırır; fotoğraflar
+slayt gibi değil, içinde kamera gezen sahneler gibi durur.
+
+**Seslendirme.** `scripts/generate-voiceover.py` metni açık kaynaklı
+[Piper](https://github.com/OHF-Voice/piper1-gpl) ile yerelde seslendirir
+(`tr_TR-fahrettin-medium`, CC0). Sentez rastgelelik içerdiği için her satır,
+Whisper ile geri yazıya dökülüp metinle kelimesi kelimesine eşleşene kadar
+yeniden denenir; altyazı zamanları da aynı çıktıdan üretilir
+(`narration.generated.ts`). Ücretli servis kullanılmaz. Ses bir konuşma
+sentezidir; insan anlatıcı tercih edilirse `voiceover/` altındaki metin ve
+seslendirmesiz sürüm bunun için hazırdır.
+
+**Müzik.** `scripts/generate-what-if-200-score.mjs` sahne sahne yazılmış
+özgün bir film müziği sentezler (`scripts/lib/synth.mjs`); vuruşlar,
+çanlar ve geçiş sesleri görüntüdeki olaylarla aynı saniyelere yazılmıştır.
+Anlatıcı konuşurken müzik otomatik olarak kısılır.
+
+```bash
+# Python araçları (yalnızca görsel katmanlarını veya sesi yeniden üretmek için)
+python -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
+.venv/bin/python scripts/build-depth-layers.py what-if-200
+.venv/bin/python scripts/generate-voiceover.py
+
+# Seslendirmesiz ya da altyazısız sürüm
+npx remotion render YaSoyleOlsaydi01 out/sessiz-anlatici.mp4 \
+  --props='{"voiceover":{"enabled":false,"volume":0},"captions":false}'
+```
 
 ## Kalite notları
 
@@ -143,3 +231,7 @@ logo uydurulmamıştır. Renk paleti bir varsayımdır ve props'tan değiştiril
 - **Inter** yazı tipi: SIL Open Font License 1.1
   (`public/fonts/Inter-LICENSE.txt`).
 - Müzik ve tüm grafikler bu depoda kodla üretilmiştir.
+- **Ya Şöyle Olsaydı? · Bölüm 01:** fotoğraflar proje sahibinin sağladığı
+  görsellerdir. Seslendirme sesi `tr_TR-fahrettin-medium` CC0'dır. Derinlik
+  modeli Depth Anything V2 Small (Apache-2.0) ve Piper aracı (GPL-3.0)
+  yalnızca üretim sırasında kullanılır; depoya ve videoya dahil değildir.

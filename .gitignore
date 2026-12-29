@@ -5,3 +5,8 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Local model downloads and Python environments
+.cache
+.venv
+__pycache__

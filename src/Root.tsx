@@ -1,6 +1,13 @@
-import { Composition, Folder } from "remotion";
+import { Composition, Folder, Still } from "remotion";
 import { HomeHealthReel } from "./films/home-health-reel/HomeHealthReel";
 import { homeHealthReelSchema } from "./films/home-health-reel/schema";
+import {
+  WhatIf200Cover,
+  whatIf200CoverSchema,
+} from "./films/what-if-200/Cover";
+import { whatIf200Schema } from "./films/what-if-200/schema";
+import { FILM_FPS, FILM_SECONDS } from "./films/what-if-200/timeline";
+import { WhatIf200 } from "./films/what-if-200/WhatIf200";
 
 /**
  * Every film is a template; every brand is a set of props.
@@ -79,6 +86,111 @@ export const RemotionRoot: React.FC = () => {
             soundtrack: { enabled: true, volume: 0.9 },
             motionBlur: { enabled: true, samples: 16, shutterAngle: 180 },
             showSafeArea: false,
+          }}
+        />
+      </Folder>
+      <Folder name="YaSoyleOlsaydi">
+        <Composition
+          id="YaSoyleOlsaydi01"
+          component={WhatIf200}
+          schema={whatIf200Schema}
+          width={1080}
+          height={1920}
+          fps={FILM_FPS}
+          durationInFrames={FILM_FPS * FILM_SECONDS}
+          defaultProps={{
+            series: {
+              title: "YA ŞÖYLE OLSAYDI?",
+              episode: "BÖLÜM 01",
+              disclaimer: "VARSAYIMSAL SENARYO",
+              questionsDisclaimer: "OLASI SORULAR · KESİN DEĞİL",
+            },
+            palette: {
+              night: "#050B1A",
+              ice: "#EAF2FF",
+              muted: "#8FA3BF",
+              gold: "#F5C26B",
+              goldDeep: "#E08A3C",
+              blue: "#5FA8FF",
+            },
+            hook: {
+              number: "200",
+              before: "Ya insanlar",
+              unit: "yıl",
+              after: "yaşayabilseydi?",
+            },
+            lifespan: {
+              lead: "80 yaş,",
+              lines: ["hayatın yarısı", "bile olmazdı."],
+              unitLabel: "YAŞ",
+              halfLabel: "YARISI",
+            },
+            careers: {
+              lead: "Bir ömre",
+              lines: ["kaç farklı kariyer", "sığardı?"],
+              spanLabel: "BİR ÖMÜR",
+              totalLabel: "200 YIL",
+              items: [
+                { label: "Öğretmen", icon: "book" },
+                { label: "Mimar", icon: "compass" },
+                { label: "Sanatçı", icon: "brush" },
+                { label: "Bilim insanı", icon: "flask" },
+                { label: "Kaşif", icon: "rocket" },
+              ],
+            },
+            family: {
+              lead: "Belki de torunlarımızın",
+              headline: "torunlarını tanırdık.",
+              generations: [
+                ["BİZ"],
+                ["ÇOCUKLAR"],
+                ["TORUNLAR"],
+                ["TORUNLARIN", "ÇOCUKLARI"],
+                ["TORUNLARIN", "TORUNLARI"],
+              ],
+            },
+            questions: {
+              population: {
+                label: "NÜFUS · KONUT",
+                text: "Daha fazla insan?",
+              },
+              resources: {
+                label: "DOĞAL KAYNAKLAR",
+                text: "Daha az kaynak?",
+              },
+              retirement: {
+                label: "EMEKLİLİK",
+                text: "Emeklilik kaç yaşında?",
+              },
+            },
+            finale: {
+              lead: "Peki, daha uzun yaşamak…",
+              question: "Daha iyi yaşamak mı demek?",
+              ask: ["Sen 200 yıl", "yaşamak ister miydin?"],
+            },
+            voiceover: { enabled: true, volume: 1 },
+            music: { enabled: true, volume: 0.7, duck: 0.5 },
+            captions: true,
+            motionBlur: { enabled: true, samples: 8, shutterAngle: 180 },
+            showSafeArea: false,
+          }}
+        />
+        <Still
+          id="YaSoyleOlsaydi01Kapak"
+          component={WhatIf200Cover}
+          schema={whatIf200CoverSchema}
+          width={1080}
+          height={1920}
+          defaultProps={{
+            series: "YA ŞÖYLE OLSAYDI?",
+            episode: "BÖLÜM 01",
+            before: "Ya insanlar",
+            number: "200",
+            after: "yıl yaşayabilseydi?",
+            disclaimer: "VARSAYIMSAL SENARYO",
+            night: "#050B1A",
+            ice: "#EAF2FF",
+            gold: "#F5C26B",
           }}
         />
       </Folder>

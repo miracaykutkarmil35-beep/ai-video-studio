@@ -1,0 +1,6 @@
+numpy
+pillow
+opencv-python-headless
+onnxruntime
+piper-tts
+sherpa-onnx

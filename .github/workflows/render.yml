@@ -13,6 +13,10 @@ on:
         description: "Optional props file for another brand, e.g. brands/example-brand.json"
         required: false
         default: ""
+      cover:
+        description: "Optional cover still composition, e.g. YaSoyleOlsaydi01Kapak (default: frame 700 of the film)"
+        required: false
+        default: ""
       release:
         description: "Also publish the MP4 as a GitHub Release (direct download link)"
         type: boolean
@@ -70,10 +74,15 @@ jobs:
         env:
           COMPOSITION: ${{ inputs.composition }}
           PROPS: ${{ inputs.props }}
+          COVER: ${{ inputs.cover }}
         run: |
-          args=("$COMPOSITION" "out/$COMPOSITION-cover.png" "--frame=700")
-          if [ -n "$PROPS" ]; then
-            args+=("--props=$PROPS")
+          if [ -n "$COVER" ]; then
+            args=("$COVER" "out/$COMPOSITION-cover.png")
+          else
+            args=("$COMPOSITION" "out/$COMPOSITION-cover.png" "--frame=700")
+            if [ -n "$PROPS" ]; then
+              args+=("--props=$PROPS")
+            fi
           fi
           npx remotion still "${args[@]}"
 
