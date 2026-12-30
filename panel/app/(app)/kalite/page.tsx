@@ -78,6 +78,30 @@ const Quality = async ({
               loading="lazy"
             />
           </Section>
+          {qc.humanChecklist ? (
+            <Section
+              title="Yayın öncesi on iki ölçüt"
+              note="Makinenin ölçebildiği kısım yazılıdır; geri kalanına puan verilmez, sizin izlemeniz beklenir. Film siz onaylamadan 'hazır' sayılmaz."
+            >
+              <div className="card checklist">
+                {qc.humanChecklist.map((c) => (
+                  <Row
+                    key={c.id}
+                    title={c.title}
+                    sub={
+                      <>
+                        {c.automated
+                          ? `Otomatik: ${c.automated}. `
+                          : "Otomatik ölçüm yok. "}
+                        {c.human}
+                      </>
+                    }
+                    value={<span className="verdict">sizde</span>}
+                  />
+                ))}
+              </div>
+            </Section>
+          ) : null}
           <Section title="Otomatik kontrolün göremedikleri">
             <div className="card">
               {qc.limits.map((l) => (

@@ -1,0 +1,119 @@
+{
+  "note": "Stüdyonun kullanabileceği anlatıcı sesleri. 'commercial: false' olan bir ses film üretiminde kullanılamaz; yalnızca örnek olarak dinlenebilir.",
+  "voices": [
+    {
+      "id": "piper-fettah",
+      "engine": "piper",
+      "model": "tr_TR-fettah-medium",
+      "name": "Fettah",
+      "description": "Yerel açık model (Piper). Anahtar ve kota gerektirmez.",
+      "gender": "erkek",
+      "licence": "CC0 1.0 (kamu malı)",
+      "commercial": true
+    },
+    {
+      "id": "piper-fahrettin",
+      "engine": "piper",
+      "model": "tr_TR-fahrettin-medium",
+      "name": "Fahrettin",
+      "description": "Yerel açık model (Piper). İlk iki filmin anlatıcısı.",
+      "gender": "erkek",
+      "licence": "CC0 1.0 (kamu malı)",
+      "commercial": true
+    },
+    {
+      "id": "piper-dfki",
+      "engine": "piper",
+      "model": "tr_TR-dfki-medium",
+      "name": "DFKI",
+      "description": "Yerel açık model (Piper). Yalnızca karşılaştırma için.",
+      "gender": "erkek",
+      "licence": "CC BY-NC-SA 4.0: ticari kullanım yasak",
+      "commercial": false
+    },
+    {
+      "id": "gemini-charon",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Charon",
+      "name": "Charon",
+      "description": "Gemini API · Bilgilendirici, tok. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "erkek",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-algieba",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Algieba",
+      "name": "Algieba",
+      "description": "Gemini API · Yumuşak, akıcı. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "erkek",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-orus",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Orus",
+      "name": "Orus",
+      "description": "Gemini API · Kararlı, net. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "erkek",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-rasalgethi",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Rasalgethi",
+      "name": "Rasalgethi",
+      "description": "Gemini API · Bilgilendirici, olgun. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "erkek",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-sadaltager",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Sadaltager",
+      "name": "Sadaltager",
+      "description": "Gemini API · Bilgili, sakin. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "erkek",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-gacrux",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Gacrux",
+      "name": "Gacrux",
+      "description": "Gemini API · Olgun, sıcak. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "kadın",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    },
+    {
+      "id": "gemini-kore",
+      "engine": "gemini",
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Kore",
+      "name": "Kore",
+      "description": "Gemini API · Net, dengeli. Üslup doğal dille yönlendirilir; film tek parça okunur.",
+      "gender": "kadın",
+      "licence": "Google Gemini API koşulları; ücretsiz katmanda ticari kullanım için açık izin doğrulanmadı",
+      "commercial": true,
+      "requires": "GEMINI_API_KEY"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ servisi kullanılmaz.
 | Geropital — _“Sağlığın adresi değişiyor.”_                    | `GeropitalReel`    | 1080×1920, 30 fps, 25 sn |
 | Ya Şöyle Olsaydı? · Bölüm 01 — _200 yıl yaşayabilseydi?_      | `YaSoyleOlsaydi01` | 1080×1920, 60 fps, 35 sn |
 | Ya Şöyle Olsaydı? · Bölüm 02 — _Dünya'nın halkaları olsaydı?_ | `StudioFilm`       | 1080×1920, 30 fps, 60 sn |
+| Ya Şöyle Olsaydı? · Bölüm 02 — _Manyetik alan yok olsaydı?_   | `StudioFilm`       | 1080×1920, 30 fps, 60 sn |
 
 > **Otonom stüdyo.** Bölüm 02, tek bir film planından 60 saniyelik film
 > üreten, denetleyen ve incelemeye sunan yeni üretim hattının ilk filmidir:
@@ -54,6 +55,26 @@ AAC. Dört kare aralığı olarak render edilip yeniden kodlanmadan birleştiril
 | [`studio/productions/ep-002-dunyanin-halkalari/kareler.jpg`](studio/productions/ep-002-dunyanin-halkalari/kareler.jpg)         | Filmden eşit aralıklı 24 kare                          |
 | [`studio/productions/ep-002-dunyanin-halkalari/birlesimler.jpg`](studio/productions/ep-002-dunyanin-halkalari/birlesimler.jpg) | 15/30/45. saniye birleşimlerinin iki yanındaki kareler |
 | [`studio/productions/ep-002-dunyanin-halkalari/`](studio/productions/ep-002-dunyanin-halkalari/)                               | Film planı, kaynaklar, süreklilik ve kalite raporları  |
+
+**Dördüncü film:** “Ya Şöyle Olsaydı?” · Bölüm 02 — _Dünya'nın manyetik alanı
+24 saatliğine yok olsaydı?_ Yeni kalite standardının (standart 2) test filmi:
+gerçek NASA SDO Güneş görüntüsü, ışın izlemeli Dünya, derinlik haritalı iki
+fotoğraf katmanı ve bilimsel görselleştirme tek zaman çizelgesinde. Önce
+seslendirme kaydedildi, görüntü ölçülen sese yerleştirildi. **İnceleme
+bekliyor.** (Not: iki film de kanal sahibinin verdiği “Bölüm 02” etiketini
+taşıyor; numaralandırma kararı ona ait.)
+
+| Dosya                                                                                                                      | Açıklama                                                |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| [`renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4`](renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4)                       | 60 sn'lik film (seslendirme + müzik)                    |
+| [`studio/productions/ep-002-manyetik-kalkan/kapak.jpg`](studio/productions/ep-002-manyetik-kalkan/kapak.jpg)               | Reels kapak görseli                                     |
+| [`studio/productions/ep-002-manyetik-kalkan/kareler.jpg`](studio/productions/ep-002-manyetik-kalkan/kareler.jpg)           | Filmden eşit aralıklı 24 kare                           |
+| [`studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg`](studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg)   | 15/30/45. saniye birleşimlerinin iki yanındaki kareler  |
+| [`studio/productions/ep-002-manyetik-kalkan/TESLIM.md`](studio/productions/ep-002-manyetik-kalkan/TESLIM.md)               | Açıklama, etiketler, kaynaklar, metin, kalite raporu    |
+| [`docs/ARASTIRMA.md`](docs/ARASTIRMA.md)                                                                                   | Seslendirme ve fotogerçekçi görüntü servisleri araştırması |
+
+Kalıcı üretim kuralları: [`CLAUDE.md`](CLAUDE.md) ve
+[`studio/config/standards.json`](studio/config/standards.json).
 
 ## Hızlı başlangıç
 

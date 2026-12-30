@@ -56,6 +56,10 @@ uniform float uMoonRadius;
 uniform vec3 uTint;
 uniform float uContrast;
 uniform float uSaturation;
+uniform float uAurora;
+uniform float uAuroraSpread;
+uniform vec3 uMagPole;
+uniform float uTime;
 
 const float PI = 3.14159265359;
 const float SUN_INTENSITY = 22.0;
@@ -233,6 +237,54 @@ vec3 atmosphere(vec3 ro, vec3 rd, float tMax, out vec3 transmittance) {
   return SUN_INTENSITY * (sumR * betaR * phaseR + sumM * betaM * phaseM);
 }
 
+// Aurora: light emitted between about 100 and 350 km. With an ordered field
+// the particles are funnelled into ovals around the magnetic poles; without
+// one (uAuroraSpread = 1) there is nothing to funnel them, and what remains
+// is a faint, patchy glow at any latitude. Marched through the thin shell.
+vec3 aurora(vec3 ro, vec3 rd, float tMax) {
+  const float R0 = 1.016;
+  const float R1 = 1.056;
+  vec2 outer = sphere(ro, rd, R1);
+  if (outer.y <= 0.0) return vec3(0.0);
+  float t0 = max(outer.x, 0.0);
+  float t1 = min(outer.y, tMax);
+  if (t1 <= t0) return vec3(0.0);
+  vec3 e1 = normalize(cross(uMagPole, vec3(0.31, 0.2, 0.93)));
+  vec3 e2 = cross(uMagPole, e1);
+  const int STEPS = 18;
+  float ds = (t1 - t0) / float(STEPS);
+  float jitter = hash13(vec3(gl_FragCoord.xy, 7.0));
+  vec3 sum = vec3(0.0);
+  for (int i = 0; i < STEPS; i++) {
+    vec3 p = ro + rd * (t0 + (float(i) + jitter) * ds);
+    float r = length(p);
+    if (r < R0 || r > R1) continue;
+    vec3 n = p / r;
+    float h = (r - R0) / (R1 - R0);
+    float mlat = degrees(asin(clamp(dot(n, uMagPole), -1.0, 1.0)));
+    float mlon = atan(dot(n, e2), dot(n, e1));
+    // Ovals: a band near 67 degrees of magnetic latitude, wavering.
+    float wave = 1.5 * sin(mlon * 3.0 + uTime * 0.13) + 0.8 * sin(mlon * 7.0 - uTime * 0.21);
+    float band = exp(-pow((abs(mlat) - 67.0 - wave) / 2.3, 2.0));
+    float rays = fbm(vec3(mlon * 46.0 + uTime * 0.35, abs(mlat) * 0.9, uTime * 0.12));
+    float oval = band * (0.35 + 1.5 * rays * rays);
+    // Diffuse: broad, slow patches everywhere.
+    float patches = fbm(n * 3.2 + vec3(0.0, uTime * 0.035, uTime * 0.02));
+    float fine = fbm(n * 11.0 - vec3(uTime * 0.05, 0.0, 0.0));
+    float diffuse = smoothstep(0.46, 0.8, patches) * (0.45 + 0.9 * fine) * 0.16;
+    float amount = mix(oval, diffuse, uAuroraSpread);
+    // Green oxygen line low down, red above; the diffuse glow is redder.
+    vec3 low = mix(vec3(0.16, 1.0, 0.42), vec3(0.5, 0.95, 0.5), uAuroraSpread * 0.4);
+    vec3 high = vec3(0.95, 0.16, 0.36);
+    vec3 tone = mix(low, high, smoothstep(0.3, 1.0, h) * (0.75 + 0.25 * uAuroraSpread));
+    float profile = smoothstep(0.0, 0.1, h) * exp(-h * 2.6);
+    // Only seen against the dark: daylight drowns it.
+    float dark = smoothstep(0.12, -0.12, dot(n, uSun));
+    sum += tone * amount * profile * dark * ds;
+  }
+  return sum * uAurora * 150.0;
+}
+
 vec3 aces(vec3 x) {
   return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0);
 }
@@ -344,6 +396,9 @@ void main() {
     transmittance = mix(vec3(1.0), transmittance, uAir);
   }
   col = col * transmittance + scattered;
+  if (uAurora > 0.0) {
+    col += aurora(ro, rd, tPlanet);
+  }
   if (tRing > 0.0 && !ringBehindAir) {
     col = mix(col, ringColor, ringAlpha);
   }

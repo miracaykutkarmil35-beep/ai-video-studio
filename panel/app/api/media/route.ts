@@ -16,8 +16,14 @@ const TYPES: Record<string, string> = {
   ".mp4": "video/mp4",
   ".png": "image/png",
   ".jpg": "image/jpeg",
+  ".m4a": "audio/mp4",
 };
-const ALLOWED = ["out/studio/", "renders/", "studio/productions/"];
+const ALLOWED = [
+  "out/studio/",
+  "renders/",
+  "studio/productions/",
+  "public/studio/voices/",
+];
 
 export const GET = async (request: NextRequest) => {
   const file = request.nextUrl.searchParams.get("file") ?? "";

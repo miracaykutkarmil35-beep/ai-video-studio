@@ -1,7 +1,8 @@
 /**
  * Tests for the scheduling rules: which slot is due, how late runs are
  * handled, that nothing is produced twice and that topics never repeat.
- * Pure functions on in-memory data - no rendering, no files written.
+ * No rendering. The conform test rewrites plan.json of the test film with
+ * the same content; nothing else is written.
  *
  *   npx tsx scripts/studio/test-automation.ts
  */
@@ -16,6 +17,9 @@ import {
   type Runs,
   type Topic,
 } from "./lib/state";
+import { conform } from "./conform";
+import { loadNarration, loadPlan } from "./lib/production";
+import { standardProblems } from "./lib/standards";
 
 const automation: Automation = {
   ...loadAutomation(),
@@ -160,7 +164,11 @@ test("the real pool: 200 unique topics, 25 per category, each produced at most o
   assert.ok([...perCategory.values()].every((n) => n === 25));
   const produced = topics.map((t) => t.productionId).filter(Boolean);
   assert.equal(new Set(produced).size, produced.length);
-  // Picking topics one after another never returns the same one twice.
+  // Picking topics one after another never returns the same one twice, and
+  // ends exactly when the topics the current kit can shoot are used up.
+  const open = topics.filter(
+    (t) => t.status === "available" && t.kit === "world",
+  ).length;
   const seen = new Set<string>();
   let last: string | null = null;
   for (;;) {
@@ -173,6 +181,50 @@ test("the real pool: 200 unique topics, 25 per category, each produced at most o
     next.status = "used";
     last = next.category;
   }
-  assert.equal(seen.size, 49);
+  assert.equal(seen.size, open);
 });
+// --- The standing quality standard ------------------------------------------------
+test("a plan written before the standard is not produced automatically", () => {
+  const problems = standardProblems(loadPlan("ep-002-dunyanin-halkalari"));
+  assert.ok(problems.some((p) => p.includes("standarda göre yazılmış")));
+  assert.ok(problems.some((p) => p.includes("anlatım satırları")));
+});
+
+test("the magnetic-field film meets the standard", () => {
+  assert.deepEqual(standardProblems(loadPlan("ep-002-manyetik-kalkan")), []);
+});
+
+test("an unlabelled plate, a line without a scene and an unlicensed voice are refused", () => {
+  const plan = structuredClone(loadPlan("ep-002-manyetik-kalkan"));
+  plan.overlays = plan.overlays.filter((o) => o.type !== "provenance");
+  plan.narration.lines[0].scene = undefined;
+  plan.narration.voice = "piper-dfki";
+  const problems = standardProblems(plan).join(" ");
+  assert.match(problems, /etiketi olmayan sahne: s2-gunes/);
+  assert.match(problems, /etiketi olmayan sahne: s3-astronot, s3-istanbul/);
+  assert.match(problems, /n01/);
+  assert.match(problems, /lisansı filmde kullanıma izin vermiyor/);
+});
+
+test("the picture is conformed to the measured narration", () => {
+  const { plan } = conform("ep-002-manyetik-kalkan");
+  const narration = loadNarration("ep-002-manyetik-kalkan");
+  assert.ok(narration);
+  const line = (id: string) => narration.lines.find((l) => l.id === id)!;
+  // The field lines start to appear just before the line that names them.
+  const lines = plan.overlays.find((o) => o.type === "fieldLines")!;
+  assert.equal(
+    lines.from,
+    Number((line("n02").startMs / 1000 - 0.4).toFixed(2)),
+  );
+  // The closing title waits for the last word.
+  const end = plan.overlays.find((o) => o.type === "endCard")!;
+  assert.ok(end.from > line("n12").endMs / 1000);
+  // The recorded speech was not stretched and ends before the film does.
+  assert.equal(narration.stats?.timeStretch, 1);
+  assert.ok(
+    narration.stats!.endsAtSeconds <= plan.format.durationSeconds - 1.5,
+  );
+});
+
 console.log(`${passed} tests passed`);

@@ -258,9 +258,9 @@
       "category": "Bilim",
       "priority": 1,
       "kit": "world",
-      "status": "available",
-      "productionId": null,
-      "producedAt": null
+      "status": "review",
+      "productionId": "ep-002-manyetik-kalkan",
+      "producedAt": "2026-12-30T09:19:53.000Z"
     },
     {
       "id": "t-027",

@@ -1,0 +1,88 @@
+{
+  "note": "Görsel üretim ayarları. Yalnızca 'available: true' olan kaynaklar seçilebilir; kalite ayarı render parametrelerine doğrudan karşılık gelir.",
+  "quality": "standart",
+  "qualities": {
+    "taslak": {
+      "label": "Taslak",
+      "scale": 0.5,
+      "crf": 28,
+      "note": "Yarı çözünürlük (540×960). Hızlı önizleme içindir; yayın dosyası üretmez."
+    },
+    "standart": {
+      "label": "Standart",
+      "scale": 1,
+      "crf": 23,
+      "note": "1080×1920, H.264 CRF 23. 60 saniyelik film yaklaşık 35-45 MB."
+    },
+    "yuksek": {
+      "label": "Yüksek",
+      "scale": 1,
+      "crf": 18,
+      "note": "1080×1920, H.264 CRF 18. Daha az sıkıştırma izi, yaklaşık iki kat dosya boyutu."
+    }
+  },
+  "enabled": [
+    "render3d",
+    "nasa-sdo",
+    "plate25d",
+    "visualisation"
+  ],
+  "providers": [
+    {
+      "id": "render3d",
+      "medium": "render3d",
+      "name": "Işın izlemeli 3B Dünya",
+      "available": true,
+      "cost": "0 ₺",
+      "note": "NASA Blue Marble ve Black Marble dokuları, fiziksel atmosfer, kutup ışığı. Bu depoda çalışır."
+    },
+    {
+      "id": "nasa-sdo",
+      "medium": "footage",
+      "name": "Gerçek Güneş görüntüsü (NASA SDO)",
+      "available": true,
+      "cost": "0 ₺",
+      "note": "Uydu pozlamaları açık veri deposundan indirilir, hızlandırılmış çekime dönüştürülür. Kamu malı."
+    },
+    {
+      "id": "plate25d",
+      "medium": "plate25d",
+      "name": "Derinlik haritalı fotoğraf katmanı",
+      "available": true,
+      "cost": "0 ₺",
+      "note": "Sizin yüklediğiniz ya da lisanslı bir fotoğraf, derinlik haritasıyla hareket ettirilir. Gerçek video değildir ve öyle sunulmaz."
+    },
+    {
+      "id": "visualisation",
+      "medium": "visualisation",
+      "name": "Bilimsel görselleştirme katmanları",
+      "available": true,
+      "cost": "0 ₺",
+      "note": "Alan çizgileri, parçacıklar, yörüngeler. Ekranda etiketlenir."
+    },
+    {
+      "id": "nasa-library",
+      "medium": "footage",
+      "name": "NASA görüntü arşivi (ISS, uzay yürüyüşü, gece Dünya'sı)",
+      "available": false,
+      "cost": "0 ₺",
+      "reason": "Bu bulut ortamının ağ izinlerinde nasa.gov adresleri yok. Ortam ayarlarına eklenirse kullanılabilir."
+    },
+    {
+      "id": "stock-video",
+      "medium": "footage",
+      "name": "Lisanslı stok video (Pexels, Pixabay)",
+      "available": false,
+      "cost": "0 ₺",
+      "reason": "Ücretsiz API anahtarı ve ağ izni gerekir; ikisi de tanımlı değil."
+    },
+    {
+      "id": "generative-video",
+      "medium": "footage",
+      "name": "Üretken yapay zekâ videosu (Wan, LTX, Veo)",
+      "available": false,
+      "cost": "yaklaşık 35-480 $/ay",
+      "reason": "Bu ortamda GPU yok; açık modeller çalışmaz. Bulut seçenekleri ücretlidir ve onayınız olmadan etkinleştirilmez."
+    }
+  ]
+}

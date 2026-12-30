@@ -325,16 +325,56 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
               record.id
         }
       >
-        <form action={regenerate}>
-          <input type="hidden" name="id" value={record.id} />
-          <Submit
-            className="btn"
-            disabled={!store.dispatch}
-            busy="Başlatılıyor…"
-          >
-            Yeniden üret
-          </Submit>
-        </form>
+        <div className="stack">
+          <form action={regenerate}>
+            <input type="hidden" name="id" value={record.id} />
+            <Submit
+              className="btn"
+              disabled={!store.dispatch}
+              busy="Başlatılıyor…"
+            >
+              Tümünü yeniden üret (seslendirme dahil)
+            </Submit>
+          </form>
+          <form action={regenerate}>
+            <input type="hidden" name="id" value={record.id} />
+            <input type="hidden" name="keepNarration" value="true" />
+            <div className="field" style={{ padding: 0, border: 0 }}>
+              <label htmlFor="segments">
+                Yalnızca bir bölümün görüntüsü (seslendirme korunur)
+              </label>
+              <select id="segments" name="segments" className="input">
+                {Array.from(
+                  { length: plan?.format.renderSegments ?? 4 },
+                  (_, i) => {
+                    const length =
+                      (plan?.format.durationSeconds ?? 60) /
+                      (plan?.format.renderSegments ?? 4);
+                    return (
+                      <option key={i} value={i + 1}>
+                        {i + 1}. bölüm ({i * length}–{(i + 1) * length} sn)
+                      </option>
+                    );
+                  },
+                )}
+              </select>
+            </div>
+            <Submit
+              className="btn"
+              disabled={!store.dispatch}
+              busy="Başlatılıyor…"
+            >
+              Bu bölümü yeniden çiz
+            </Submit>
+          </form>
+          <p className="note">
+            Bölüm bazında yeniden çizim, önceki üretimin çalışma dosyaları
+            dururken yalnızca o bölümü çizer (yerelde: produce.ts {record.id}{" "}
+            --rerender 3 --keep-narration). GitHub Actions her çalışmada temiz
+            bir makine açtığı için orada tüm film yeniden çizilir ve seslendirme
+            yeniden kaydedilir; bu yol GitHub üzerinde henüz denenmedi.
+          </p>
+        </div>
       </Section>
 
       <Section title="Üretim geçmişi">

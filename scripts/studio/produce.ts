@@ -36,6 +36,9 @@ import {
 import { openSession, ROOT } from "./lib/render";
 import { checkQuotas } from "./lib/quota";
 import { loadAutomation } from "./lib/state";
+import { conform, sourcePath } from "./conform";
+import { handoff } from "./handoff";
+import { standardProblems } from "./lib/standards";
 import { mixFilm } from "./mix";
 import { runQc } from "./qc";
 import { writeScore } from "./score";
@@ -79,13 +82,91 @@ const python = () => {
   return candidates.find((c) => c === "python3" || existsSync(c)) ?? "python3";
 };
 
+const narrate = () =>
+  spawnSync(
+    python(),
+    [
+      path.join(ROOT, "scripts/studio/narrate.py"),
+      id,
+      ...(flag("keep-narration") ? ["--keep", "--keep-all"] : []),
+    ],
+    { encoding: "utf8", maxBuffer: 1 << 28 },
+  );
+
+const narrationProblems = (run: ReturnType<typeof narrate>) => {
+  const output = `${run.stdout}\n${run.stderr}`;
+  const problems = output.split("PROBLEMS:")[1]?.trim();
+  // The narration step explains itself on its last line when it refuses.
+  const last = output.trim().split("\n").pop();
+  return problems ?? last ?? `çıkış kodu ${run.status}`;
+};
+
+/**
+ * A film with an authoring plan (plan.src.json) is narrated first; its
+ * picture is then conformed to the measured narration. Returns the seconds
+ * the narration took, or null when the film has no authoring plan.
+ */
+const conformToVoice = (): number | null => {
+  const source = sourcePath(id);
+  if (!existsSync(source)) {
+    return null;
+  }
+  const paths = productionPaths(id);
+  const stop = (reason: string): never => {
+    const meta = readJson<{
+      topic: { id: string; question: string; category: string };
+      series: { episode: number };
+    }>(source);
+    const at = new Date().toISOString();
+    const record: ProductionRecord = existsSync(paths.record)
+      ? readJson<ProductionRecord>(paths.record)
+      : {
+          id,
+          topicId: meta.topic.id,
+          title: meta.topic.question,
+          category: meta.topic.category,
+          episode: meta.series.episode,
+          status: "failed",
+          createdAt: at,
+          updatedAt: at,
+          history: [],
+        };
+    record.status = "failed";
+    record.updatedAt = at;
+    record.history.push({ at, event: "Üretim durdu", detail: reason });
+    if (!option("scale")) {
+      writeJson(paths.record, record);
+    }
+    throw new Error(reason);
+  };
+  const began = Date.now();
+  const run = narrate();
+  if (run.status !== 0) {
+    stop(`Seslendirme üretilemedi: ${narrationProblems(run)}`);
+  }
+  try {
+    const { cues } = conform(id);
+    console.log(`• Görüntü seslendirmeye göre yerleştirildi: ${cues} zaman`);
+  } catch (error) {
+    stop(`Plan seslendirmeye yerleştirilemedi: ${(error as Error).message}`);
+  }
+  return Number(((Date.now() - began) / 1000).toFixed(1));
+};
+
 const main = async () => {
   const paths = productionPaths(id);
+  const narratedFirst = conformToVoice();
   const plan = loadPlan(id);
   const { fps, durationSeconds: duration } = plan.format;
   const frames = Math.round(duration * fps);
-  const scale = Number(option("scale") ?? "1");
-  const crf = Number(option("crf") ?? "23");
+  // The panel's quality setting supplies the defaults; flags override it.
+  const visual = readJson<{
+    quality: string;
+    qualities: Record<string, { scale: number; crf: number }>;
+  }>(path.join(ROOT, "studio/config/visual.json"));
+  const quality = visual.qualities[visual.quality] ?? { scale: 1, crf: 23 };
+  const scale = Number(option("scale") ?? quality.scale);
+  const crf = Number(option("crf") ?? quality.crf);
   const segments = Number(option("segments") ?? plan.format.renderSegments);
   const draft = scale !== 1;
   mkdirSync(paths.work, { recursive: true });
@@ -138,32 +219,30 @@ const main = async () => {
     draft ? `taslak, ölçek ${scale}` : `${segments} parça, CRF ${crf}`,
   );
 
-  // 1. The plan has to hold together before anything is rendered.
+  // 1. The plan has to hold together before anything is rendered. A plan
+  // written to the current standard also has to meet all of it.
+  if (plan.standard >= 2) {
+    const problems = standardProblems(plan);
+    if (problems.length) {
+      fail(`Plan kalite standardını karşılamıyor: ${problems.join(" ")}`);
+    }
+  }
   const first = checkContinuity(plan, null);
   if (!first.ok) {
     fail(`Plan süreklilik denetiminden geçmedi: ${first.errors.join(" | ")}`);
   }
 
   // 2. Narration: one voice, one pass over the script.
-  await timed("narrationSeconds", () => {
-    const run = spawnSync(
-      python(),
-      [
-        path.join(ROOT, "scripts/studio/narrate.py"),
-        id,
-        ...(flag("keep-narration") ? ["--keep", "--keep-all"] : []),
-      ],
-      { encoding: "utf8", maxBuffer: 1 << 28 },
-    );
-    if (run.status !== 0) {
-      const problems = `${run.stdout}\n${run.stderr}`
-        .split("PROBLEMS:")[1]
-        ?.trim();
-      fail(
-        `Seslendirme üretilemedi${problems ? `: ${problems}` : ` (çıkış kodu ${run.status})`}`,
-      );
-    }
-  });
+  if (narratedFirst === null) {
+    await timed("narrationSeconds", () => {
+      const run = narrate();
+      if (run.status !== 0) {
+        fail(`Seslendirme üretilemedi: ${narrationProblems(run)}`);
+      }
+    });
+  } else {
+    metrics.narrationSeconds = narratedFirst;
+  }
   const narration = loadNarration(id);
   const second = checkContinuity(plan, narration);
   writeJson(paths.continuity, second);
@@ -382,6 +461,7 @@ const main = async () => {
   );
   log("İnceleme bekliyor", "Yayın için kullanıcı onayı gerekli");
   save();
+  handoff(id);
   rmSync(path.join(paths.work, "frames"), { recursive: true, force: true });
   console.log(
     `Film: ${path.relative(ROOT, paths.output)} (${metrics.megabytes} MB, ${metrics.totalSeconds} sn)`,

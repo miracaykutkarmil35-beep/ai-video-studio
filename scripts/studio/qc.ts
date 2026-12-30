@@ -20,8 +20,10 @@ import {
   loadNarration,
   loadPlan,
   productionPaths,
+  readJson,
   writeJson,
 } from "./lib/production";
+import { standardProblems } from "./lib/standards";
 import { openSession, ROOT, type Session } from "./lib/render";
 
 export type Check = {
@@ -424,6 +426,154 @@ export const runQc = async (id: string, session?: Session) => {
     `${facts} gerçek ${plan.research.sources.length} kaynağa bağlı; ${cited} anlatım satırı kaynaklı, ${plan.narration.lines.length - cited} satır varsayım/soru olarak etiketli; ${plan.assets.length} görsel/ses varlığının tümünde lisans kaydı var`,
   );
 
+  // --- Narration: natural pace, length, picture under the right words --------------
+  const stats = narration?.stats;
+  if (narration && stats) {
+    const voiceSettings = readJson<{ postSpeed?: number }>(
+      path.join(ROOT, "studio/config/voice.json"),
+    );
+    const samplesFile = path.join(ROOT, "studio/config/voice-samples.json");
+    const sample = existsSync(samplesFile)
+      ? readJson<{
+          samples: { id: string; syllablesPerSecond?: number }[];
+        }>(samplesFile).samples.find((v) => v.id === narration.voice)
+      : undefined;
+    // The same voice reading a neutral sample text sets what "natural" is.
+    const reference = sample?.syllablesPerSecond;
+    const ratio = reference ? stats.syllablesPerSecond / reference : null;
+    const untouched =
+      stats.timeStretch === 1 && (voiceSettings.postSpeed ?? 1) === 1;
+    add(
+      "voice.pace",
+      "Ses hızlandırılmadı",
+      !untouched
+        ? "fail"
+        : ratio === null
+          ? "warn"
+          : ratio > 1.15
+            ? "fail"
+            : "pass",
+      `${stats.mode === "take" ? "Tek parça okuma" : "Cümle cümle okuma"}; kayıttan sonra hız değiştirme yok. Ölçülen hız ${stats.syllablesPerSecond} birim/sn${reference ? `, aynı sesin örnek metindeki hızı ${reference} (oran ${ratio?.toFixed(2)})` : "; bu ses için örnek ölçümü yok"}`,
+    );
+    add(
+      "voice.length",
+      "Metin uzunluğu ve bitiş",
+      stats.endsAtSeconds <= duration - 1.5 ? "pass" : "warn",
+      `${stats.words} kelime, ${stats.speechSeconds} sn konuşma, ${stats.wordsPerMinute} kelime/dk; son söz ${stats.endsAtSeconds} sn'de biter (film ${duration} sn)`,
+    );
+  }
+  const placed = plan.narration.lines.filter((l) => l.scene);
+  if (narration && placed.length) {
+    const misplaced: string[] = [];
+    for (const line of placed) {
+      const scene = plan.scenes.find((sc) => sc.id === line.scene);
+      const timed = narration.lines.find((l) => l.id === line.id);
+      if (!scene || !timed) {
+        misplaced.push(`${line.id}: sahne "${line.scene}" yok`);
+        continue;
+      }
+      const start = timed.startMs / 1000;
+      const end = timed.endMs / 1000;
+      const inside = Math.max(
+        0,
+        Math.min(end, scene.to) - Math.max(start, scene.from),
+      );
+      if (inside / (end - start) < 0.6) {
+        misplaced.push(
+          `${line.id} (${start.toFixed(1)}-${end.toFixed(1)} sn) sahnesinin (${scene.id}, ${scene.from}-${scene.to} sn) yalnızca %${Math.round((inside / (end - start)) * 100)} kadarında`,
+        );
+      }
+    }
+    add(
+      "sync.scenes",
+      "Söz ve görüntü eşleşmesi",
+      misplaced.length ? "fail" : "pass",
+      misplaced.length
+        ? misplaced.join(" | ")
+        : `${placed.length} anlatım satırının her biri, planda kendisi için yazılan sahnenin üzerinde söyleniyor`,
+    );
+  }
+
+  // --- The standing quality standard ------------------------------------------------
+  if (plan.standard >= 2) {
+    const problems = standardProblems(plan);
+    if (!narration?.stats) {
+      problems.push("Seslendirmenin ölçümleri (hız, süre) kayıtlı değil.");
+    }
+    add(
+      "plan.standard",
+      "Kalite standardı",
+      problems.length ? "fail" : "pass",
+      problems.length
+        ? problems.join(" ")
+        : `Plan ${plan.standard}. standarda göre yazılmış: her satırın sahnesi belli, görüntü türleri izinli ve etiketli, anlatıcı sesi lisanslı`,
+    );
+  }
+
+  // --- Only image sources the owner has switched on --------------------------------
+  const visualFile = path.join(ROOT, "studio/config/visual.json");
+  if (existsSync(visualFile)) {
+    const visual = readJson<{
+      enabled: string[];
+      providers: { id: string; medium: string; available: boolean }[];
+    }>(visualFile);
+    const allowed = new Set(
+      visual.providers
+        .filter((p) => p.available && visual.enabled.includes(p.id))
+        .map((p) => p.medium),
+    );
+    const outside = plan.scenes.filter((sc) => !allowed.has(sc.medium));
+    add(
+      "plan.providers",
+      "Görsel kaynakları",
+      outside.length ? "fail" : "pass",
+      outside.length
+        ? `Kapalı ya da kullanılamayan kaynakla yapılmış sahne: ${outside.map((sc) => `${sc.id} (${sc.medium})`).join(", ")}`
+        : `Her sahne açık bir kaynaktan: ${[...new Set(plan.scenes.map((sc) => sc.medium))].join(", ")}`,
+    );
+  }
+
+  // --- Media: every file on record, every kind of image labelled -------------------
+  const media = plan.overlays.flatMap((o) =>
+    o.type === "clip" ? [o.file] : o.type === "plate" ? [o.image, o.depth] : [],
+  );
+  if (media.length) {
+    const recorded = new Set(plan.assets.flatMap((a) => a.files));
+    const missing = media.filter(
+      (file) =>
+        !recorded.has(`public/${file}`) ||
+        !existsSync(path.join(ROOT, "public", file)),
+    );
+    add(
+      "assets.media",
+      "Görüntü dosyaları kayıtlı",
+      missing.length ? "fail" : "pass",
+      missing.length
+        ? `Lisans kaydı ya da dosyası olmayan: ${missing.join(", ")}`
+        : `${media.length} görüntü dosyasının tümü depoda ve lisans kaydında`,
+    );
+    const unlabelled = plan.scenes
+      .filter((sc) => sc.medium === "footage" || sc.medium === "plate25d")
+      .filter(
+        (sc) =>
+          !plan.overlays.some(
+            (o) =>
+              o.type === "provenance" &&
+              o.kind === (sc.medium === "footage" ? "real" : "generated") &&
+              o.from < sc.to &&
+              o.to > sc.from,
+          ),
+      );
+    add(
+      "assets.labels",
+      "Görüntü türü ekranda belirtiliyor",
+      unlabelled.length ? "fail" : "pass",
+      unlabelled.length
+        ? `Etiketsiz sahne: ${unlabelled.map((sc) => sc.id).join(", ")}`
+        : "Gerçek görüntü ve yapay zekâ görseli kullanan her sahnede ekranda tür etiketi var",
+    );
+  }
+
   // --- Contact sheet for the reviewer -----------------------------------------------
   const sheetDir = path.join(work, "sheet");
   mkdirSync(sheetDir, { recursive: true });
@@ -485,6 +635,11 @@ export const runQc = async (id: string, session?: Session) => {
       contactSheet: path.relative(ROOT, paths.sheet),
       joins: path.relative(ROOT, joins),
     },
+    /**
+     * The quality standard's twelve criteria. Only what a machine measured
+     * is filled in; the rest waits for a person and is never scored here.
+     */
+    humanChecklist: reviewChecklist(checks),
     limits: [
       "Otomatik kontrol görüntünün estetik kalitesini, anlatımın akıcılığını ve seslendirmenin doğallığını ölçemez.",
       "Bilimsel doğruluk için yalnızca 'her iddianın bir kaynağı var mı' denetlenir; kaynağın iddiayı gerçekten destekleyip desteklemediğini bir insan doğrulamalıdır.",
@@ -493,6 +648,97 @@ export const runQc = async (id: string, session?: Session) => {
   };
   writeJson(paths.qc, report);
   return report;
+};
+
+const reviewChecklist = (
+  checks: { id: string; status: string; detail: string }[],
+) => {
+  const measured = (...ids: string[]) => {
+    const found = checks.filter((c) => ids.includes(c.id));
+    return found.length
+      ? found.map((c) => `${c.id}: ${c.status}`).join(", ")
+      : null;
+  };
+  const item = (
+    id: string,
+    title: string,
+    automated: string | null,
+    human: string,
+  ) => ({ id, title, automated, human, verdict: "bekliyor" });
+  return [
+    item(
+      "voice.natural",
+      "Ses doğallığı",
+      null,
+      "Ölçülemez. Anlatıcı robotik mi, güven veriyor mu: dinleyerek karar verin.",
+    ),
+    item(
+      "voice.turkish",
+      "Türkçe telaffuz",
+      measured("narration.readback"),
+      "Konuşma tanıma yanlış vurguyu yakalamaz; özel adları ve terimleri dinleyin.",
+    ),
+    item(
+      "voice.flow",
+      "Anlatım akıcılığı",
+      measured("voice.pace", "voice.length"),
+      "Duraksamalar doğal mı, cümleler birbirine bağlanıyor mu.",
+    ),
+    item(
+      "picture.realism",
+      "Görsel gerçekçilik",
+      measured("assets.labels"),
+      "Ölçülemez. Hangi sahnenin gerçek, hangisinin canlandırma olduğu etiketli; inandırıcılığı siz değerlendirin.",
+    ),
+    item(
+      "picture.motion",
+      "Fiziksel hareket",
+      null,
+      "Derinlik haritalı fotoğraf sahneleri video değildir; hareketin yapay durup durmadığına bakın.",
+    ),
+    item(
+      "picture.characters",
+      "Karakter devamlılığı",
+      null,
+      "Karakter yalnızca tek sahnede yer alıyorsa değerlendirilecek bir şey yoktur.",
+    ),
+    item(
+      "picture.camera",
+      "Kamera kalitesi",
+      measured("plan.continuity"),
+      "Kamera dönüş ve pozlama sınırları ölçülür; kadrajın güzelliği ölçülmez.",
+    ),
+    item(
+      "picture.transitions",
+      "Sahne geçişleri",
+      measured("picture.cuts", "boundary.equivalence", "audio.bursts"),
+      "15, 30 ve 45. saniyeleri izleyin: kesinti, atlama ya da yeniden başlama var mı.",
+    ),
+    item(
+      "sync",
+      "Ses ve görüntü uyumu",
+      measured("sync.scenes", "narration.sync"),
+      "Önemli kelimelerde görüntü değişiyor mu, efektler olaylarla örtüşüyor mu.",
+    ),
+    item(
+      "story",
+      "Hikâye bütünlüğü",
+      null,
+      "Ölçülemez. Film tek bir bütün gibi mi, dört ayrı parça gibi mi.",
+    ),
+    item(
+      "science",
+      "Bilimsel doğruluk",
+      measured("plan.sources"),
+      "Yalnızca her iddianın bir kaynağa bağlı olduğu denetlenir; kaynağın iddiayı desteklediğini bir insan doğrulamalıdır.",
+    ),
+    item(
+      "licences",
+      "Lisans uygunluğu",
+      measured("plan.sources", "assets.media"),
+      "Kayıtlar tamdır; lisans metinlerinin yorumu sizdedir.",
+    ),
+  ];
 };
 
 if (process.argv[1]?.endsWith("qc.ts")) {

@@ -363,3 +363,164 @@ export const Veil: React.FC<{ readonly overlay: Of<"veil"> }> = ({
     />
   );
 };
+
+const PROVENANCE_LABEL = {
+  real: "GERÇEK GÖRÜNTÜ",
+  visualisation: "BİLİMSEL GÖRSELLEŞTİRME",
+  render: "3B CANLANDIRMA",
+  generated: "CANLANDIRMA",
+} as const;
+
+/** What the viewer is looking at: footage, a visualisation, a render. */
+export const Provenance: React.FC<{ readonly overlay: Of<"provenance"> }> = ({
+  overlay,
+}) => {
+  const { t, plan } = useFilm();
+  const { palette } = plan.visualBible;
+  const { enter, exit } = presence(t, overlay.from, overlay.to, 0.5, 0.35);
+  const real = overlay.kind === "real";
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: REELS_SAFE.left,
+        top: 352,
+        opacity: enter * (1 - exit),
+        translate: `${((1 - enter) * -14).toFixed(2)}px 0`,
+        display: "flex",
+        alignItems: "center",
+        gap: 14,
+        fontSize: 22,
+        fontWeight: 620,
+        letterSpacing: "0.14em",
+        color: withAlpha(palette.ice, 0.9),
+        textShadow: SHADOW(palette.night),
+      }}
+    >
+      <div
+        style={{
+          width: 10,
+          height: 10,
+          borderRadius: 5,
+          backgroundColor: real ? palette.accent : palette.cool,
+        }}
+      />
+      <span style={{ color: real ? palette.accent : palette.cool }}>
+        {PROVENANCE_LABEL[overlay.kind]}
+      </span>
+      <span style={{ opacity: 0.85, letterSpacing: "0.06em" }}>
+        {overlay.text}
+      </span>
+    </div>
+  );
+};
+
+/** The closing title, then the series signature in its place. */
+export const EndCard: React.FC<{ readonly overlay: Of<"endCard"> }> = ({
+  overlay,
+}) => {
+  const { t, plan, width } = useFilm();
+  const { palette } = plan.visualBible;
+  const title = presence(t, overlay.from, overlay.signatureAt, 0.9, 0.45);
+  const signature = presence(
+    t,
+    overlay.signatureAt + 0.1,
+    overlay.to + 5,
+    0.8,
+    0.4,
+  );
+  const episode = String(plan.series.episode).padStart(2, "0");
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        width,
+        top: overlay.y,
+        textAlign: "center",
+        color: palette.ice,
+        textShadow: SHADOW(palette.night),
+      }}
+    >
+      <div
+        style={{
+          position: "absolute",
+          left: REELS_SAFE.left,
+          right: REELS_SAFE.right,
+          opacity: title.enter * (1 - title.exit),
+          translate: `0 ${((1 - title.enter) * 26).toFixed(2)}px`,
+          fontSize: 84,
+          fontWeight: 760,
+          lineHeight: 1.12,
+          letterSpacing: "-0.01em",
+        }}
+      >
+        {overlay.lines.map((line) => (
+          <div key={line}>
+            {line.split(" ").map((word, i) => (
+              <span
+                key={`${word}-${i}`}
+                style={{
+                  color:
+                    overlay.emphasis &&
+                    word.replace(/[.,?!]/g, "") === overlay.emphasis
+                      ? palette.accent
+                      : undefined,
+                }}
+              >
+                {i ? " " : ""}
+                {word}
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: REELS_SAFE.left,
+          right: REELS_SAFE.right,
+          opacity: signature.enter,
+          translate: `0 ${((1 - signature.enter) * 20).toFixed(2)}px`,
+        }}
+      >
+        <div
+          style={{
+            fontSize: 62,
+            fontWeight: 780,
+            letterSpacing: "0.1em",
+            color: palette.accent,
+          }}
+        >
+          {plan.series.name.toLocaleUpperCase("tr")}
+        </div>
+        <div
+          style={{
+            margin: "26px auto 0",
+            width:
+              120 *
+              span(
+                t,
+                overlay.signatureAt + 0.2,
+                overlay.signatureAt + 1,
+                EASE.outExpo,
+              ),
+            height: 3,
+            backgroundColor: withAlpha(palette.ice, 0.7),
+          }}
+        />
+        <div
+          style={{
+            marginTop: 26,
+            fontSize: 34,
+            fontWeight: 600,
+            letterSpacing: "0.32em",
+            color: withAlpha(palette.ice, 0.92),
+          }}
+        >
+          BÖLÜM {episode}
+        </div>
+      </div>
+    </div>
+  );
+};

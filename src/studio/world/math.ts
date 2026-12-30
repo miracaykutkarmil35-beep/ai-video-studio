@@ -98,3 +98,9 @@ export const raySphere = (origin: Vec3, dir: Vec3, radius: number) => {
   const near = -b - root;
   return near > 0 ? near : -b + root > 0 ? -b + root : -1;
 };
+
+/**
+ * The geomagnetic north pole (about 80.7 N, 72.7 W): the axis of the dipole
+ * that best fits Earth's field, tilted some 9 degrees from the spin axis.
+ */
+export const MAGNETIC_POLE: Vec3 = fromLatLon(80.7, -72.7);

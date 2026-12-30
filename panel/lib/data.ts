@@ -156,6 +156,14 @@ export type QcReport = {
     detail: string;
   }[];
   files: { contactSheet: string; joins: string };
+  /** The twelve criteria of the quality standard; absent in older reports. */
+  humanChecklist?: {
+    id: string;
+    title: string;
+    automated: string | null;
+    human: string;
+    verdict: string;
+  }[];
   limits: string[];
 };
 
@@ -200,17 +208,72 @@ export const getBrand = () =>
       typography: { family: string; licence: string };
     }
   >(BRAND);
-export const getVoice = () =>
-  must<{
-    engine: string;
-    voice: string;
-    licence: string;
-    pace: number;
-    sentenceSilence: number;
-    maxTakes: number;
-    minGapSeconds: number;
-    verification: string;
-  }>(VOICE);
+export type VoiceSettings = {
+  voice: string;
+  pace: number;
+  style: string;
+  styles: Record<string, { label: string; direction: string }>;
+  sentenceSilence: number;
+  sentencePauseSeconds: number;
+  maxTakes: number;
+  minGapSeconds: number;
+  postSpeed: number;
+  verification: string;
+};
+export type CatalogueVoice = {
+  id: string;
+  engine: string;
+  name: string;
+  description: string;
+  gender: string;
+  licence: string;
+  commercial: boolean;
+  requires?: string;
+};
+export type VoiceSample = {
+  id: string;
+  available: boolean;
+  reason?: string;
+  file?: string;
+  seconds?: number;
+  wordsPerMinute?: number;
+  medianPitchHz?: number;
+  readBackErrors?: number;
+  readBackOf?: number;
+  generatedAt?: string;
+};
+export const VOICES = "studio/config/voices.json";
+export const VISUAL = "studio/config/visual.json";
+export const getVoice = () => must<VoiceSettings>(VOICE);
+export const getVoices = async () =>
+  (await must<{ voices: CatalogueVoice[] }>(VOICES)).voices;
+export const getVoiceSamples = async () =>
+  (await json<{ text: string; note: string; samples: VoiceSample[] }>(
+    "studio/config/voice-samples.json",
+  )) ?? { text: "", note: "", samples: [] };
+export type VisualSettings = {
+  note: string;
+  quality: string;
+  qualities: Record<
+    string,
+    { label: string; scale: number; crf: number; note: string }
+  >;
+  enabled: string[];
+  providers: {
+    id: string;
+    medium: string;
+    name: string;
+    available: boolean;
+    cost: string;
+    note?: string;
+    reason?: string;
+  }[];
+};
+export const getVisual = () => must<VisualSettings>(VISUAL);
+export const getTtsUsage = async () =>
+  (await json<Record<string, Record<string, number>>>(
+    "studio/state/tts-usage.json",
+  )) ?? {};
 
 const validId = (id: string) => /^[a-z0-9][a-z0-9-]{0,80}$/.test(id);
 

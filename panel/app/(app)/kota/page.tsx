@@ -1,5 +1,12 @@
 import { Header, Row, Section, Status } from "@/components/ui";
-import { formatDate, getRecords, getUsage } from "@/lib/data";
+import {
+  formatDate,
+  getRecords,
+  getTtsUsage,
+  getUsage,
+  getVoice,
+  getVoices,
+} from "@/lib/data";
 
 const SERVICES = [
   ["Görüntü, müzik, seslendirme", "Depodaki kodla üretilir", "0 ₺"],
@@ -22,7 +29,16 @@ const SERVICES = [
 ];
 
 const Quota = async () => {
-  const [usage, records] = await Promise.all([getUsage(), getRecords()]);
+  const [usage, records, tts, voice, voices] = await Promise.all([
+    getUsage(),
+    getRecords(),
+    getTtsUsage(),
+    getVoice(),
+    getVoices(),
+  ]);
+  const narrator = voices.find((v) => v.id === voice.voice);
+  const today = new Date().toISOString().slice(0, 10);
+  const ttsDays = Object.entries(tts).sort(([a], [b]) => b.localeCompare(a));
   const measured = records.filter((r) => r.metrics?.totalSeconds);
   const minutes =
     measured.reduce((sum, r) => sum + (r.metrics?.totalSeconds ?? 0), 0) / 60;
@@ -60,6 +76,33 @@ const Quota = async () => {
           <span>Ayda 120 filmin kaplayacağı alan (tahmin)</span>
         </div>
       </div>
+      <Section
+        title="Seslendirme kotası"
+        note="Yerel sesler (Piper) kota kullanmaz. Gemini API'nin ücretsiz katmanında günlük istek sınırı vardır (kaynaklar 10 ile 100 arasında değişen sayılar veriyor; hesabınızdaki gerçek sınır Google AI Studio'da yazar). Sınır dolarsa üretim durur; ücretli katmana geçilmez."
+      >
+        <div className="card">
+          <Row
+            title="Seçili anlatıcı"
+            sub={narrator?.licence}
+            value={narrator?.name ?? voice.voice}
+          />
+          <Row
+            title="Gemini istekleri · bugün"
+            value={String(
+              Object.values(tts[today] ?? {}).reduce((a, b) => a + b, 0),
+            )}
+          />
+          {ttsDays.slice(0, 5).map(([day, counts]) => (
+            <Row
+              key={day}
+              title={day}
+              sub={Object.entries(counts)
+                .map(([id, n]) => `${id}: ${n}`)
+                .join(" · ")}
+            />
+          ))}
+        </div>
+      </Section>
       <Section
         title="Sınırlar"
         note={

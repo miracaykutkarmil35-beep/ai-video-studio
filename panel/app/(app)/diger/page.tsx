@@ -18,7 +18,16 @@ const More = () => (
     <Section title="Ayarlar">
       <div className="card">
         <LinkRow href="/marka" title="Marka kimliği" />
-        <LinkRow href="/ses" title="Seslendirme ayarları" />
+        <LinkRow
+          href="/ses"
+          title="Seslendirme"
+          sub="Anlatıcı sesi, örnekler, hız, üslup"
+        />
+        <LinkRow
+          href="/gorsel"
+          title="Görsel motoru"
+          sub="Görsel kaynakları, kalite"
+        />
         <LinkRow href="/otomasyon" title="Otomasyon ayarları" />
       </div>
     </Section>

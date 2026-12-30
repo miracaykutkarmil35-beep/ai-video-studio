@@ -19,7 +19,17 @@ import { FilmProvider, type Film } from "./context";
 import { AnchorLabel, LatitudeBand, OrbitCircle } from "./overlays/anchored";
 import { Foreground } from "./overlays/Foreground";
 import { RingParticles } from "./overlays/RingParticles";
-import { HookTitle, LocationTag, Outro, Stat, Veil } from "./overlays/text";
+import { Birds, Clip, DepthPlate } from "./overlays/media";
+import { FieldLines, Satellites, SolarWind } from "./overlays/space";
+import {
+  EndCard,
+  HookTitle,
+  LocationTag,
+  Outro,
+  Provenance,
+  Stat,
+  Veil,
+} from "./overlays/text";
 import { resolveWorld } from "./resolve";
 
 export const studioFilmSchema = z.object({
@@ -42,6 +52,12 @@ const SUBTITLE_Y = 1150;
 const WORLD_LAYERS = new Set<PlanOverlay["type"]>([
   "ringParticles",
   "foreground",
+  "fieldLines",
+  "solarWind",
+  "satellites",
+  "clip",
+  "plate",
+  "birds",
 ]);
 
 const renderOverlay = (overlay: PlanOverlay, key: number) => {
@@ -66,6 +82,22 @@ const renderOverlay = (overlay: PlanOverlay, key: number) => {
       return <Veil key={key} overlay={overlay} />;
     case "outro":
       return <Outro key={key} overlay={overlay} />;
+    case "fieldLines":
+      return <FieldLines key={key} overlay={overlay} />;
+    case "solarWind":
+      return <SolarWind key={key} overlay={overlay} />;
+    case "satellites":
+      return <Satellites key={key} overlay={overlay} />;
+    case "clip":
+      return <Clip key={key} overlay={overlay} />;
+    case "plate":
+      return <DepthPlate key={key} overlay={overlay} />;
+    case "birds":
+      return <Birds key={key} overlay={overlay} />;
+    case "provenance":
+      return <Provenance key={key} overlay={overlay} />;
+    case "endCard":
+      return <EndCard key={key} overlay={overlay} />;
     default:
       return null;
   }

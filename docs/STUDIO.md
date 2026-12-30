@@ -80,30 +80,54 @@ Bu denetim test filminde gerçek hatalar yakaladı (dalış sırasında karede
 12,6°'lik kamera dönüşü; iki sahne değişiminin parça sınırına 0,2 ve 0,4 sn
 uzaklıkta olması) ve plan buna göre düzeltildi.
 
-### Görsel üretim
+### Görsel üretim (Fotogerçekçi Sinema Motoru, standart 2)
 
-Görüntü üretim API'si yoktur. Sahne, WebGL2 üzerinde çalışan tek bir
-ışın-izleme gölgelendiricisidir: dokulu Dünya (NASA Blue Marble, kamu malı),
-üretilmiş bulutlar, tek saçılımlı atmosfer, halkalar ve karşılıklı gölgeleri,
-Güneş, yıldızlar, gaz devi yüzeyi, Ay. Üstüne React/SVG/Canvas ile yazı,
-3B'ye sabitlenmiş etiketler, parçacıklar ve ufuk silueti gelir.
+Bu ortamda **GPU yoktur**; metinden ya da görselden video üreten modeller
+(Wan, LTX-Video, HunyuanVideo, Veo) çalışmaz ve çalışıyormuş gibi
+gösterilmez. Karşılaştırma ve maliyetler: [ARASTIRMA.md](ARASTIRMA.md).
+Motor, sıfır maliyetle gerçekten çalışan dört görüntü türünü tek zaman
+çizelgesinde birleştirir (`scene.medium`):
 
-**Sınır:** bu "görsel set" gezegen ölçeğindeki konuları çekebilir. Havuzdaki
-200 konunun 50'si bu setle çekilebilir olarak işaretlidir (`kit: "world"`);
-kalan 150 konu için yeni görsel setler yazılmalıdır. Sistem, seti olmayan
-konuyu otomatik üretime almaz.
+| Tür | Ne | Ekrandaki etiket |
+| --- | --- | --- |
+| `footage` | Gerçek kayıt. `scripts/studio/assets/build-sdo-clip.py`, NASA SDO uydusunun gerçek pozlamalarını açık veri deposundan indirir, renklendirir ve optik akışla ara kare üreterek hızlandırılmış çekime çevirir. | GERÇEK GÖRÜNTÜ |
+| `render3d` | WebGL2 ışın izleme: NASA Blue/Black Marble dokulu Dünya, atmosfer saçılması, bulut, yıldız, kutup ışığı kabuğu. | — |
+| `plate25d` | Derinlik haritasıyla hareket ettirilen fotoğraf (`build-plate.py`: LaMa ile yazı silme, Depth Anything V2 Small ile derinlik). Gökyüzü, ışık titreşimi ve kuşlar ayrıca çizilir. **Video değildir.** | CANLANDIRMA |
+| `visualisation` | Görünmeyenin görselleştirmesi: alan çizgileri, Güneş rüzgârı parçacıkları, uydu yörüngeleri. | BİLİMSEL GÖRSELLEŞTİRME |
 
-### Ses
+Hangi kaynakların açık olduğu ve render kalitesi `studio/config/visual.json`
+dosyasındadır (panel: Diğer → Görsel motoru). Kapalı bir kaynakla yapılmış
+sahne kalite kontrolden geçmez.
 
-- **Anlatıcı:** Piper, `tr_TR-fahrettin-medium` (CC0). Her satır aynı ses,
-  model ve ayarla üretilir, Whisper ile geri okunup yazılanla karşılaştırılır
-  (eşleşmeyen çekim kullanılmaz), tek bir 60 saniyelik parçaya yerleştirilir.
-  Altyazı zamanları bu ölçümden gelir.
-- **Müzik ve efektler:** plandaki akor ve ipucu listesinden kod ile
-  sentezlenir; kayıt ya da örnek kullanılmaz, lisans sorunu yoktur.
+**Sınır:** hazır setler gezegen ve uzay ölçeğindeki konuları çekebilir.
+Havuzdaki 200 konunun 50'si bu setle çekilebilir olarak işaretlidir
+(`kit: "world"`). İnsan, hayvan ya da şehir içi hareketli sahneler için gerçek
+video (lisanslı stok ya da üretken model) gerekir; ikisi de şu an bağlı
+değildir.
+
+### Ses (Seslendirme Motoru, standart 2)
+
+- **Ses kataloğu:** `studio/config/voices.json`. Seçili ses, hız ve üslup
+  `studio/config/voice.json` içindedir (panel: Diğer → Seslendirme).
+  `scripts/studio/voice-samples.py` aynı 20 saniyelik metni her sesle okur;
+  örnekler `public/studio/voices/` altındadır ve panelde dinlenir. Örneği
+  üretilemeyen ses, nedeni yazılarak listelenir; sahte örnek yoktur.
+- **Sağlayıcılar:** Piper (yerel, CC0, anahtarsız) ve Gemini API
+  (`GEMINI_API_KEY` gerekir; ücretsiz katman; **bu ortamda anahtar olmadığı
+  için henüz denenmedi**).
+- **Önce ses:** `narrate.py` metni kaydeder. Tek parça okuyabilen ses filmi
+  tek seferde okur ve kendi duraklarından satırlara bölünür; cümle cümle
+  çalışan ses her satırı ayrı okur. Her çekim Whisper ile geri okunur;
+  yazılanla eşleşmeyen çekim kullanılmaz.
+- **Hızlandırma yok:** ses kayıttan sonra hızlandırılmaz. Metin filme
+  sığmıyorsa üretim durur ve metin kısaltılır.
+- **Görüntü sese uyar:** `conform.ts`, yazım planındaki (`plan.src.json`)
+  ipuçlarını ölçülen zamanlarla değiştirip `plan.json` üretir. Ses değişirse
+  görüntü yeniden yerleşir.
+- **Müzik ve efektler:** plandaki akor ve ipucu listesinden kodla
+  sentezlenir; kayıt ya da örnek kullanılmaz.
 - **Miks:** müzik anlatıcının altında yan zincir sıkıştırmayla çekilir,
-  toplam −14 LUFS'a getirilir ve −1,5 dB'de sınırlanır. Miks filmin tamamı
-  için bir kez yapılır.
+  toplam −14 LUFS'a getirilir, −1,5 dB'de sınırlanır; film için tek seferde.
 
 ### Kalite kontrol
 
@@ -112,13 +136,22 @@ süre, karanlık ve donmuş kareler, beklenmeyen sıçramalar, 15/30/45. saniyed
 kareler arası farkın çevresiyle karşılaştırması, birleşim karelerinin
 parçasız render'la eşdeğerliği (PSNR), ses yüksekliği, tepe, sessizlik,
 sınırlarda ses sürekliliği, seslendirme–altyazı eşzamanı, plan sürekliliği,
-kaynak ve lisans kayıtları. Başarısız film incelemeye sunulmaz.
+kaynak ve lisans kayıtları. Standart 2 ile eklenenler: sesin
+hızlandırılmadığı (aynı sesin örnek metindeki hızıyla karşılaştırma), metin
+uzunluğu ve bitiş anı, her anlatım satırının kendi sahnesinin üzerinde
+söylendiği, görüntü dosyalarının lisans kaydı, görüntü türü etiketleri, açık
+görsel kaynakları ve standardın bütünü. Başarısız film incelemeye sunulmaz.
 
-Otomatik kontrol bir filmin **iyi** olduğunu söyleyemez: estetiği, akışı,
-anlatıcının doğallığını ve kaynağın iddiayı gerçekten destekleyip
-desteklemediğini ölçemez. Bu yüzden her film "inceleme bekliyor" durumunda
-durur; onay, panelde "izledim" ve "kaynakları kontrol ettim" kutuları
-işaretlenerek bir insan tarafından verilir.
+Rapor ayrıca yayın öncesi **on iki ölçütü** listeler (ses doğallığı, Türkçe
+telaffuz, akıcılık, görsel gerçekçilik, fiziksel hareket, karakter
+devamlılığı, kamera, geçişler, ses–görüntü uyumu, hikâye, bilimsel doğruluk,
+lisans). Makinenin ölçtüğü kısım yazılır; ölçemediğine **puan verilmez**,
+"sizde" olarak bırakılır. Onay, panelde "izledim" ve "kaynakları kontrol
+ettim" kutuları işaretlenerek bir insan tarafından verilir.
+
+Kalıcı kurallar: [`CLAUDE.md`](../CLAUDE.md) (plan yazan için) ve
+`studio/config/standards.json` (üretim hattının okuduğu). `run-slot.ts` ve
+`produce.ts`, standarda uymayan planı çizmeden durdurur.
 
 ### Veri: depo = veritabanı
 
@@ -227,7 +260,12 @@ Vercel:
 ## 5. Komutlar
 
 ```bash
-npm run studio:produce -- <id> [--keep-narration]   # film üret
+npm run studio:produce -- <id> [--keep-narration] [--rerender 3]   # film üret
+npm run studio:voices                               # ses örneklerini üret (panelde dinlenir)
+npm run studio:narrate -- <id> [--voice <ses>]      # yalnızca seslendirme
+npm run studio:conform -- <id>                      # görüntüyü ölçülen sese yerleştir
+python scripts/studio/assets/build-sdo-clip.py studio/assets/clips/<ad>.json   # gerçek Güneş çekimi
+python scripts/studio/assets/build-plate.py studio/assets/plates/<ad>.json     # fotoğraftan derinlikli katman
 npm run studio:continuity -- <id>                   # plan sürekliliği
 npm run studio:qc -- <id>                           # teslim dosyasını denetle
 npm run studio:frames -- <id> --count 24 --safe     # kare tablosu
@@ -312,10 +350,21 @@ Açık söylemek gerekirse sistem bugün **tam otonom değildir**. Eksikler:
    belirteçle denenmedi (okuma denendi). Yerel kipte yazma işlemleri denendi.
 6. **Vercel'e dağıtım yapılmadı.** Hesap ve ortam değişkenleri sizde; ayrıca
    ticari kullanımda Hobby planı uygun değildir (bkz. Bölüm 2).
-7. **Anlatıcı sesi** açık kaynaklı bir sentez sesidir; anlaşılır ama bir
-   seslendirme sanatçısı kadar doğal değildir.
-8. **Otomatik kalite kontrol** biçimi ve sürekliliği ölçer; filmin iyi olup
-   olmadığına karar veremez.
+7. **Anlatıcı sesi hâlâ zayıf halka.** Bu ortamda çalışan lisanslı iki yerel
+   ses (Piper Fahrettin, Fettah) doğal bir belgesel anlatıcısı değildir.
+   İstenen kalite için en uygun ücretsiz seçenek Gemini API sesleridir; kod
+   hazır ama anahtar olmadığı için **hiç çalıştırılmadı**. En az beş doğal
+   sesle karşılaştırma bu yüzden yapılamadı: panelde üç yerel örnek var.
+8. **Üretken video yok.** GPU olmadığı için gerçek hareketli sahneler yalnızca
+   gerçek arşiv görüntüsünden (şimdilik NASA SDO) gelir. İnsanlı sahneler
+   derinlik haritalı fotoğraftır; video değildir.
+9. **Bölüm bazında yeniden üretim** yerelde çalışır (`--rerender`); GitHub
+   Actions üzerinde çalışma dosyaları saklanmadığı için tüm film yeniden
+   çizilir. Bu yol GitHub'da denenmedi.
+10. **NASA görüntü arşivi ve stok video** için ağ izni/anahtar yok; ISS ve
+    uzay yürüyüşü gibi gerçek çekimler bu yüzden kullanılamadı.
+11. **Otomatik kalite kontrol** biçimi, sürekliliği ve eşleşmeyi ölçer; filmin
+    iyi olup olmadığına karar veremez ve bu konuda puan üretmez.
 
 Sizden beklenen ilk adım: test filmini izleyip onaylamak ya da düzeltme
 istemek. Onaydan önce günlük üretim açılmaz.

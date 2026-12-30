@@ -19,6 +19,7 @@ import {
   BRAND,
   RUNS,
   TOPICS,
+  VISUAL,
   VOICE,
   getAutomation,
   getBrand,
@@ -26,7 +27,10 @@ import {
   getRecords,
   getRuns,
   getTopics,
+  getVisual,
   getVoice,
+  getVoices,
+  getVoiceSamples,
   planFile,
   recordFile,
   saveJson,
@@ -210,10 +214,20 @@ export const regenerate = async (form: FormData) => {
   if (!production || !store.dispatch) {
     return;
   }
-  await store.dispatch({ production: id });
+  const segments = text(form, "segments", 12).replace(/[^0-9,]/g, "");
+  const keep = form.get("keepNarration") === "true";
+  await store.dispatch({
+    production: id,
+    segments,
+    keep_narration: keep ? "true" : "false",
+  });
   production.record.history.push({
     at: now(),
-    event: "Yeniden üretim istendi",
+    event: segments
+      ? `${segments}. bölümün yeniden üretimi istendi`
+      : keep
+        ? "Görüntünün yeniden üretimi istendi"
+        : "Yeniden üretim istendi (seslendirme dahil)",
     detail: "İş akışı başlatıldı",
   });
   production.record.updatedAt = now();
@@ -343,14 +357,48 @@ export const saveBrand = async (form: FormData) => {
 
 export const saveVoice = async (form: FormData) => {
   await guard();
-  const voice = await getVoice();
+  const [voice, voices, samples] = await Promise.all([
+    getVoice(),
+    getVoices(),
+    getVoiceSamples(),
+  ]);
   const pace = Number(form.get("pace"));
-  const silence = Number(form.get("sentenceSilence"));
-  if (!(pace >= 0.8 && pace <= 1.25) || !(silence >= 0 && silence <= 0.6)) {
+  const chosen = voices.find((v) => v.id === text(form, "voice", 60));
+  const style = text(form, "style", 40);
+  // A voice can be chosen only when its sample really exists and its
+  // licence allows use in a film.
+  const usable =
+    chosen?.commercial &&
+    samples.samples.some((s) => s.id === chosen.id && s.available);
+  if (!(pace >= 0.85 && pace <= 1.2) || !usable || !voice.styles[style]) {
     return;
   }
+  voice.voice = chosen.id;
+  voice.style = style;
   voice.pace = Number(pace.toFixed(2));
-  voice.sentenceSilence = Number(silence.toFixed(2));
-  await saveJson(VOICE, voice, "Panel: seslendirme ayarları güncellendi");
+  await saveJson(
+    VOICE,
+    voice,
+    `Panel: anlatıcı ${chosen.name}, üslup ${style}, hız ${voice.pace}`,
+  );
   revalidatePath("/ses");
+};
+
+export const saveVisual = async (form: FormData) => {
+  await guard();
+  const visual = await getVisual();
+  const quality = text(form, "quality", 20);
+  if (!visual.qualities[quality]) {
+    return;
+  }
+  visual.quality = quality;
+  visual.enabled = visual.providers
+    .filter((p) => p.available && form.get(`provider:${p.id}`) === "on")
+    .map((p) => p.id);
+  await saveJson(
+    VISUAL,
+    visual,
+    `Panel: görsel kalite ${quality}, kaynaklar ${visual.enabled.join(", ")}`,
+  );
+  revalidatePath("/gorsel");
 };

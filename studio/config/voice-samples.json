@@ -1,0 +1,98 @@
+{
+  "text": "Her gün, farkına bile varmadan, görünmez bir kalkanın altında yaşıyoruz. Dünya'nın manyetik alanı, Güneş'ten kopup gelen yüklü parçacıkları gezegenimizin çevresinden dolandırıyor. Kutuplarda gördüğümüz o büyüleyici ışıklar ise bu sessiz mücadelenin gökyüzündeki izi. Peki bu kalkan bir gün ortadan kalksaydı ne olurdu?",
+  "note": "Ölçümler ses dosyasından alınır. Doğallık ve tını ölçülmez: bunu dinleyen kişi değerlendirir.",
+  "samples": [
+    {
+      "id": "piper-fettah",
+      "available": true,
+      "file": "studio/voices/piper-fettah.m4a",
+      "signature": {
+        "text": "Her gün, farkına bile varmadan, görünmez bir kalkanın altında yaşıyoruz. Dünya'nın manyetik alanı, Güneş'ten kopup gelen yüklü parçacıkları gezegenimizin çevresinden dolandırıyor. Kutuplarda gördüğümüz o büyüleyici ışıklar ise bu sessiz mücadelenin gökyüzündeki izi. Peki bu kalkan bir gün ortadan kalksaydı ne olurdu?",
+        "style": "belgesel",
+        "model": "tr_TR-fettah-medium"
+      },
+      "seconds": 20.98,
+      "wordsPerMinute": 117.3,
+      "syllablesPerSecond": 7.91,
+      "pauses": 6,
+      "longestPauseSeconds": 0.39,
+      "medianPitchHz": 187,
+      "readBackErrors": 2,
+      "readBackOf": 269,
+      "generatedAt": "2026-12-30"
+    },
+    {
+      "id": "piper-fahrettin",
+      "available": true,
+      "file": "studio/voices/piper-fahrettin.m4a",
+      "signature": {
+        "text": "Her gün, farkına bile varmadan, görünmez bir kalkanın altında yaşıyoruz. Dünya'nın manyetik alanı, Güneş'ten kopup gelen yüklü parçacıkları gezegenimizin çevresinden dolandırıyor. Kutuplarda gördüğümüz o büyüleyici ışıklar ise bu sessiz mücadelenin gökyüzündeki izi. Peki bu kalkan bir gün ortadan kalksaydı ne olurdu?",
+        "style": "belgesel",
+        "model": "tr_TR-fahrettin-medium"
+      },
+      "seconds": 17.31,
+      "wordsPerMinute": 142.1,
+      "syllablesPerSecond": 9.4,
+      "pauses": 4,
+      "longestPauseSeconds": 0.34,
+      "medianPitchHz": 107,
+      "readBackErrors": 0,
+      "readBackOf": 269,
+      "generatedAt": "2026-12-30"
+    },
+    {
+      "id": "piper-dfki",
+      "available": true,
+      "file": "studio/voices/piper-dfki.m4a",
+      "signature": {
+        "text": "Her gün, farkına bile varmadan, görünmez bir kalkanın altında yaşıyoruz. Dünya'nın manyetik alanı, Güneş'ten kopup gelen yüklü parçacıkları gezegenimizin çevresinden dolandırıyor. Kutuplarda gördüğümüz o büyüleyici ışıklar ise bu sessiz mücadelenin gökyüzündeki izi. Peki bu kalkan bir gün ortadan kalksaydı ne olurdu?",
+        "style": "belgesel",
+        "model": "tr_TR-dfki-medium"
+      },
+      "seconds": 19.98,
+      "wordsPerMinute": 123.1,
+      "syllablesPerSecond": 8.14,
+      "pauses": 4,
+      "longestPauseSeconds": 0.4,
+      "medianPitchHz": 101,
+      "readBackErrors": 4,
+      "readBackOf": 269,
+      "generatedAt": "2026-12-30"
+    },
+    {
+      "id": "gemini-charon",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-algieba",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-orus",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-rasalgethi",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-sadaltager",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-gacrux",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    },
+    {
+      "id": "gemini-kore",
+      "available": false,
+      "reason": "GEMINI_API_KEY tanımlı değil"
+    }
+  ]
+}

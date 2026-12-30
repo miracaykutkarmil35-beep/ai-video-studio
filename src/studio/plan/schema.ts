@@ -55,6 +55,8 @@ const narrationLine = z.object({
   id: z.string(),
   /** Earliest moment the line may start. */
   at: seconds,
+  /** The scene this line is spoken over; quality control checks it. */
+  scene: z.string().optional(),
   /** As shown in captions, split into pages. */
   pages: z.array(z.string()).min(1),
   /** As spoken, when it differs (numbers written out, pronunciation). */
@@ -122,6 +124,10 @@ const world = z.object({
     /** Distance of the moon from the planet's centre, in planet radii. */
     moonDistance: track,
     moonRadius: track,
+    /** Brightness of the aurora. 0 switches the layer off. */
+    aurora: track.default([[0, 0]]),
+    /** 0 = ovals around the magnetic poles, 1 = diffuse glow at any latitude. */
+    auroraSpread: track.default([[0, 0]]),
   }),
 });
 
@@ -219,6 +225,112 @@ const overlay = z.discriminatedUnion("type", [
     question: z.array(z.string()).min(1),
     y: z.number(),
   }),
+  /** Scientific visualisation: the planet's magnetic field lines. */
+  z.object({
+    type: z.literal("fieldLines"),
+    ...span,
+    /** 0..1: how much of each line is drawn, growing out of the poles. */
+    amount: track,
+    /** 0 = ordered dipole, 1 = torn apart and gone. */
+    disorder: track,
+  }),
+  /** Scientific visualisation: the stream of charged particles from the Sun. */
+  z.object({
+    type: z.literal("solarWind"),
+    ...span,
+    density: track,
+    /** 1 = steered around the magnetosphere, 0 = straight to the atmosphere. */
+    deflect: track,
+    count: z.number().int().positive().default(700),
+  }),
+  z.object({
+    type: z.literal("satellites"),
+    ...span,
+    amount: track,
+    /** 0..1: share of satellites showing faults (flicker). */
+    stress: track.default([[0, 0]]),
+    orbits: z.array(
+      z.object({
+        /** Orbit radius in planet radii. */
+        radius: z.number().positive(),
+        inclination: z.number(),
+        node: z.number().default(0),
+        count: z.number().int().positive(),
+        /** Seconds of film per revolution. */
+        period: z.number().positive(),
+        trail: z.boolean().default(true),
+      }),
+    ),
+  }),
+  /** Real footage (or any finished clip) laid over the stage. */
+  z.object({
+    type: z.literal("clip"),
+    ...span,
+    /** Path under public/. */
+    file: z.string(),
+    /** Seconds into the clip at which playback starts. */
+    startAt: seconds.default(0),
+    opacity: track,
+    scale: track.default([[0, 1]]),
+    /** Pan in pixels of the film frame. */
+    x: track.default([[0, 0]]),
+    y: track.default([[0, 0]]),
+    rotate: z.number().default(0),
+    /** Grade applied so the clip sits in the film's look. */
+    brightness: z.number().default(1),
+    contrast: z.number().default(1),
+    saturation: z.number().default(1),
+  }),
+  /** A still with a depth map, moved as a 2.5D plate. Not video. */
+  z.object({
+    type: z.literal("plate"),
+    ...span,
+    image: z.string(),
+    depth: z.string(),
+    opacity: track,
+    zoom: track.default([[0, 1]]),
+    /** Camera travel, as a fraction of the frame; near things move more. */
+    panX: track.default([[0, 0]]),
+    panY: track.default([[0, 0]]),
+    /** Parallax strength: how far the nearest layer shifts per unit of pan. */
+    parallax: z.number().default(0.035),
+    /** Flowing light in the far (sky) part of the plate. */
+    skyFlow: z.number().min(0).max(1).default(0),
+    /** Flicker of small bright lights. */
+    twinkle: z.number().min(0).max(1).default(0),
+    /** Moving procedural aurora added to the sky. */
+    aurora: track.default([[0, 0]]),
+    brightness: z.number().default(1),
+    contrast: z.number().default(1),
+    saturation: z.number().default(1),
+  }),
+  z.object({
+    type: z.literal("birds"),
+    ...span,
+    count: z.number().int().positive(),
+    seed: z.string(),
+    /** Where the flock crosses the frame, 0..1 from the top. */
+    y: z.number(),
+    /** Apparent size of a bird in pixels. */
+    size: z.number().positive().default(16),
+    opacity: track.default([[0, 1]]),
+  }),
+  /** Says what the viewer is looking at: footage, visualisation, render. */
+  z.object({
+    type: z.literal("provenance"),
+    ...span,
+    kind: z.enum(["real", "visualisation", "render", "generated"]),
+    text: z.string(),
+  }),
+  z.object({
+    type: z.literal("endCard"),
+    ...span,
+    lines: z.array(z.string()).min(1),
+    emphasis: z.string().optional(),
+    /** When the series signature replaces the title. */
+    signatureAt: seconds,
+    y: z.number(),
+  }),
 ]);
 
 const transition = z.object({
@@ -256,6 +368,13 @@ const scene = z.object({
   shot: z.string(),
   motion: z.string(),
   transitionIn: transition,
+  /**
+   * How the picture is made. "footage" is real recorded imagery; "plate25d"
+   * is a still moved with a depth map and must never be described as video.
+   */
+  medium: z
+    .enum(["render3d", "footage", "plate25d", "visualisation"])
+    .default("render3d"),
 });
 
 const musicSection = z.object({
@@ -301,6 +420,11 @@ const asset = z.object({
 
 export const masterFilmPlanSchema = z.object({
   version: z.literal(1),
+  /**
+   * Which quality standard the plan was written to
+   * (studio/config/standards.json). Films before the standard are 1.
+   */
+  standard: z.number().int().min(1).default(1),
   id: z.string().regex(/^[a-z0-9-]+$/),
   series: z.object({ name: z.string(), episode: z.number().int().positive() }),
   topic: z.object({
@@ -413,6 +537,18 @@ export const captionPageSchema = z.object({
 export const narrationTimingSchema = z.object({
   voice: z.string(),
   durationSeconds: z.number(),
+  /** Measured on the finished narration; absent in films made before it. */
+  stats: z
+    .object({
+      mode: z.enum(["take", "lines"]),
+      words: z.number(),
+      speechSeconds: z.number(),
+      wordsPerMinute: z.number(),
+      syllablesPerSecond: z.number(),
+      endsAtSeconds: z.number(),
+      timeStretch: z.number(),
+    })
+    .optional(),
   lines: z.array(
     z.object({
       id: z.string(),

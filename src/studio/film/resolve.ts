@@ -66,6 +66,11 @@ export const resolveWorld = (
       contrast: sampleTrack(tracks.contrast, t),
       saturation: sampleTrack(tracks.saturation, t),
     },
+    aurora: {
+      amount: Math.max(0, sampleTrack(tracks.aurora, t)),
+      spread: clamp01(sampleTrack(tracks.auroraSpread, t)),
+    },
+    time: t,
     sunElevation,
     daylight: clamp01((sunElevation + 6) / 12),
   };

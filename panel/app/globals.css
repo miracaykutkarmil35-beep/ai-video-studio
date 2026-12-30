@@ -140,3 +140,10 @@ details > summary::-webkit-details-marker { display: none; }
 .error { color: var(--bad); font-size: 14px; }
 @media (min-width: 700px) { .videos { grid-template-columns: repeat(3, 1fr); } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Voice picker */
+.voice { cursor: pointer; }
+.voice .voice-head { display: flex; gap: 12px; align-items: flex-start; }
+.voice .sub { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; overflow-wrap: anywhere; }
+.voice input[type="radio"], .row input[type="radio"], .row input[type="checkbox"] { width: 22px; height: 22px; flex-shrink: 0; accent-color: var(--blue); }
+.checklist .verdict { font-size: 13px; color: var(--muted); }

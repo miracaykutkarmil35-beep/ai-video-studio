@@ -1,0 +1,10 @@
+{
+  "id": "magnetic-istanbul",
+  "title": "İstanbul gece silueti",
+  "source": ".cache/reference/magnetic-istanbul.png",
+  "skyline": {
+    "from": 1085,
+    "fade": 130
+  },
+  "note": "Yalnızca şehir silueti kullanılır. Görseldeki Güneş, gökyüzündeki gezegen ve parlak kutup ışığı perdeleri bilimsel olarak savunulamadığı için alınmadı; gökyüzünü film kendi çizer."
+}

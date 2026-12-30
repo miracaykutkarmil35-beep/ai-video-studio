@@ -16,7 +16,8 @@
 import { spawnSync } from "node:child_process";
 import { appendFileSync, existsSync } from "node:fs";
 import path from "node:path";
-import { productionPaths, readJson } from "./lib/production";
+import { loadPlan, productionPaths, readJson } from "./lib/production";
+import { standardProblems } from "./lib/standards";
 import { checkQuotas } from "./lib/quota";
 import { ROOT } from "./lib/render";
 import {
@@ -52,10 +53,24 @@ const result = (outcome: string, productionId = "") => {
 };
 
 const produce = (id: string) => {
-  const run = spawnSync("npx", ["tsx", "scripts/studio/produce.ts", id], {
-    cwd: ROOT,
-    stdio: "inherit",
-  });
+  // A manual run may ask for some sections only, or to keep the recorded
+  // narration. Both need the earlier run's working files; without them the
+  // production step renders and records everything again.
+  const sections = (process.env.STUDIO_SEGMENTS ?? "").replace(/[^0-9,]/g, "");
+  const extra = [
+    ...(sections ? ["--rerender", sections] : []),
+    ...(process.env.STUDIO_KEEP_NARRATION === "true"
+      ? ["--keep-narration"]
+      : []),
+  ];
+  const run = spawnSync(
+    "npx",
+    ["tsx", "scripts/studio/produce.ts", id, ...extra],
+    {
+      cwd: ROOT,
+      stdio: "inherit",
+    },
+  );
   return run.status === 0;
 };
 
@@ -146,6 +161,16 @@ const main = async () => {
     return pause(
       "no-plan",
       `"${topic.question}" için hazır bir film planı yok (${path.relative(ROOT, paths.plan)}). Konudan plan üreten yapay zekâ yönetmeni henüz bağlı değil; bağlanana kadar yalnızca planı yazılmış konular üretilebilir.`,
+    );
+  }
+
+  // The standing quality standard. A plan that does not meet it is not
+  // rendered: production pauses and the panel says why.
+  const problems = standardProblems(loadPlan(productionId));
+  if (problems.length) {
+    return pause(
+      "standard",
+      `"${topic.question}" planı kalite standardını karşılamıyor: ${problems.join(" ")}`,
     );
   }
 

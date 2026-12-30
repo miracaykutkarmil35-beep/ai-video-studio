@@ -20,6 +20,14 @@ on:
         description: "Yeniden üretilecek filmin kimliği (boş: zamanlanmış akış)"
         required: false
         default: ""
+      segments:
+        description: "Yalnızca bu bölümleri yeniden çiz (ör. 3 ya da 2,3; boş: tümü)"
+        required: false
+        default: ""
+      keep_narration:
+        description: "Kayıtlı seslendirmeyi koru (true/false)"
+        required: false
+        default: "false"
 
 # One production at a time; a second run waits instead of duplicating work.
 concurrency:
@@ -86,6 +94,9 @@ jobs:
       - name: Produce
         id: produce
         if: steps.plan.outputs.outcome == 'dry-run'
+        env:
+          STUDIO_SEGMENTS: ${{ inputs.segments }}
+          STUDIO_KEEP_NARRATION: ${{ inputs.keep_narration }}
         run: npx tsx scripts/studio/run-slot.ts ${{ inputs.production && format('--production {0}', inputs.production) || '' }}
 
       # The film goes to a release (not into the repository); records are committed.

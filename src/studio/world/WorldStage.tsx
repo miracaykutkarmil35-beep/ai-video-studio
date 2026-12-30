@@ -8,7 +8,7 @@ import {
   staticFile,
 } from "remotion";
 import type { CameraState } from "./camera";
-import type { Vec3 } from "./math";
+import { MAGNETIC_POLE, type Vec3 } from "./math";
 import { buildRingProfile } from "./ringProfile";
 import { FRAGMENT_SHADER, VERTEX_SHADER } from "./shader";
 
@@ -43,6 +43,10 @@ export type WorldState = {
     readonly contrast: number;
     readonly saturation: number;
   };
+  /** Aurora brightness and how far it has spread from the polar ovals. */
+  readonly aurora?: { readonly amount: number; readonly spread: number };
+  /** Film time in seconds, for things that move on their own. */
+  readonly time?: number;
 };
 
 const TEXTURES = {
@@ -259,6 +263,10 @@ export const WorldStage: React.FC<{
     gl.uniform3fv(u.uTint, state.grade.tint);
     gl.uniform1f(u.uContrast, state.grade.contrast);
     gl.uniform1f(u.uSaturation, state.grade.saturation);
+    gl.uniform1f(u.uAurora, state.aurora?.amount ?? 0);
+    gl.uniform1f(u.uAuroraSpread, state.aurora?.spread ?? 0);
+    gl.uniform3fv(u.uMagPole, MAGNETIC_POLE);
+    gl.uniform1f(u.uTime, state.time ?? 0);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     gl.finish();
     continueRender(handle);

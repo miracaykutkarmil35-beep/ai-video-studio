@@ -1,5 +1,6 @@
 import { resolveWorld } from "../film/resolve";
 import { dot } from "../world/math";
+import { sampleTrack } from "../world/tracks";
 import type { MasterFilmPlan, NarrationTiming } from "./schema";
 import { estimateNarration } from "./timing";
 
@@ -168,6 +169,16 @@ export const checkContinuity = (
   }
 
   // --- Frame-by-frame walk ----------------------------------------------------
+  // Footage or a plate that fills the frame hides the world behind it. The
+  // world camera may change takes there: the viewer cannot see it happen.
+  const covered = (t: number) =>
+    plan.overlays.some(
+      (o) =>
+        (o.type === "clip" || o.type === "plate") &&
+        t >= o.from &&
+        t <= o.to &&
+        sampleTrack(o.opacity, t) >= 0.999,
+    );
   const takeStarts = plan.world.camera.takes
     .map((take) => take.keys[0].t)
     .slice(1);
@@ -179,7 +190,7 @@ export const checkContinuity = (
     const t = frame / fps;
     const world = resolveWorld(plan, t);
     const cut = world.camera.take !== previous.camera.take;
-    if (cut) {
+    if (cut && !covered(t)) {
       const scene = scenes.find((s) => Math.abs(s.from - t) <= 1.5 / fps);
       if (!scene) {
         errors.push(
@@ -190,7 +201,7 @@ export const checkContinuity = (
           `Scene ${scene.id} is marked continuous but the camera cuts at ${t.toFixed(2)} s.`,
         );
       }
-    } else {
+    } else if (!cut) {
       const turn = deg(
         Math.acos(
           Math.min(
@@ -328,7 +339,10 @@ export const checkContinuity = (
       );
     }
     const planned = plan.narration.lines.find((l) => l.id === line.id);
-    if (planned && line.startMs / 1000 - planned.at > 0.5) {
+    // Lines that share an anchor form one paragraph: only its first line is
+    // expected at the anchor, the others follow at the narrator's own pace.
+    const follows = i > 0 && planned?.at === plan.narration.lines[i - 1]?.at;
+    if (planned && !follows && line.startMs / 1000 - planned.at > 0.5) {
       warnings.push(
         `Narration line ${line.id} starts ${(line.startMs / 1000 - planned.at).toFixed(2)} s later than planned.`,
       );

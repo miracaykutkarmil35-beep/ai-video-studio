@@ -1,0 +1,228 @@
+{
+  "id": "ep-002-manyetik-kalkan",
+  "topicId": "uzay-manyetik-alan",
+  "title": "Dünya'nın manyetik alanı 24 saatliğine yok olsaydı?",
+  "category": "Uzay",
+  "episode": 2,
+  "status": "review",
+  "createdAt": "2026-12-30T08:54:41.858Z",
+  "updatedAt": "2026-12-30T09:49:48.899Z",
+  "history": [
+    {
+      "at": "2026-12-30T08:54:41.858Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T08:54:41.915Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T08:54:55.371Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -1.5 dBFS"
+    },
+    {
+      "at": "2026-12-30T09:00:50.288Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 349 sn"
+    },
+    {
+      "at": "2026-12-30T09:07:51.383Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 770 sn"
+    },
+    {
+      "at": "2026-12-30T09:10:59.491Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 958 sn"
+    },
+    {
+      "at": "2026-12-30T09:14:43.858Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 1182 sn"
+    },
+    {
+      "at": "2026-12-30T09:14:59.963Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T09:16:59.000Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "22 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T09:16:59.000Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T09:21:16.656Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T09:21:16.703Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T09:21:30.651Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -1.5 dBFS"
+    },
+    {
+      "at": "2026-12-30T09:21:40.697Z",
+      "event": "Parça 3/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:21:40.697Z",
+      "event": "Parça 4/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:25:43.397Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 239 sn"
+    },
+    {
+      "at": "2026-12-30T09:36:16.425Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 872 sn"
+    },
+    {
+      "at": "2026-12-30T09:36:33.912Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T09:38:42.181Z",
+      "event": "Üretim durdu",
+      "detail": "Otomatik kalite kontrol başarısız: Söz ve görüntü eşleşmesi"
+    },
+    {
+      "at": "2026-12-30T09:41:29.523Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T09:41:29.570Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T09:41:42.837Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -1.5 dBFS"
+    },
+    {
+      "at": "2026-12-30T09:41:59.351Z",
+      "event": "Parça 1/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:41:59.351Z",
+      "event": "Parça 2/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:41:59.351Z",
+      "event": "Parça 3/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:41:59.351Z",
+      "event": "Parça 4/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:42:16.292Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T09:44:16.324Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "29 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T09:44:16.325Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T09:47:06.652Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T09:47:06.698Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T09:47:20.190Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -1.5 dBFS"
+    },
+    {
+      "at": "2026-12-30T09:47:36.866Z",
+      "event": "Parça 1/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:47:36.866Z",
+      "event": "Parça 2/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:47:36.866Z",
+      "event": "Parça 3/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:47:36.866Z",
+      "event": "Parça 4/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T09:47:53.606Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T09:49:48.899Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "29 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T09:49:48.899Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 142.3,
+    "scoreSeconds": 11.7,
+    "mixSeconds": 1.8,
+    "bundleSeconds": 1.2,
+    "segment1Seconds": 349.5,
+    "segment4Seconds": 770,
+    "segment2Seconds": 957.5,
+    "segment3Seconds": 1182.4,
+    "renderSeconds": 1186,
+    "secondsPerFrame": 0.659,
+    "joinSeconds": 3.9,
+    "coverSeconds": 1.8,
+    "qcSeconds": 116.5,
+    "totalSeconds": 1336.4,
+    "megabytes": 50.6,
+    "rerenderSeconds": 14.3
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 29,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4",
+    "megabytes": 50.6
+  },
+  "cover": {
+    "file": "studio/productions/ep-002-manyetik-kalkan/kapak.jpg"
+  }
+}
