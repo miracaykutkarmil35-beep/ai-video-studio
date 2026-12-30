@@ -451,6 +451,13 @@ const musicSection = z.object({
       "ostinato",
       "timpani",
       "harp",
+      // An Ottoman military band, also synthesised. "ney" and "zurna" play
+      // the section's melody; the drums keep a düyek pattern.
+      "ney",
+      "zurna",
+      "davul",
+      "kos",
+      "zil",
     ]),
   ),
   /** A tune over the chords: [bar in the section, note, length in bars]. */
@@ -459,7 +466,21 @@ const musicSection = z.object({
 
 const sfx = z.object({
   at: seconds,
-  type: z.enum(["whoosh", "impact", "riser", "shimmer", "rumble", "tick"]),
+  type: z.enum([
+    "whoosh",
+    "impact",
+    "riser",
+    "shimmer",
+    "rumble",
+    "tick",
+    // Ambience, synthesised like everything else.
+    "ferry",
+    "water",
+    "hooves",
+    "crowd",
+    "trambell",
+    "train",
+  ]),
   gain: z.number().min(0).max(1.5),
   duration: z.number().positive().optional(),
   note: z.string(),

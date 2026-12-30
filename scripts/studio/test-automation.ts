@@ -7,6 +7,9 @@
  *   npx tsx scripts/studio/test-automation.ts
  */
 import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import {
   dueSlot,
   loadAutomation,
@@ -20,6 +23,7 @@ import {
 import { conform } from "./conform";
 import { loadNarration, loadPlan } from "./lib/production";
 import { standardProblems } from "./lib/standards";
+import { writeScore } from "./score";
 import { toSrt } from "./subtitles";
 import { masterFilmPlanSchema } from "../../src/studio/plan/schema";
 
@@ -310,6 +314,51 @@ test("a film made of plates alone needs no planet", () => {
   // Older plans keep the drawing they were made with.
   assert.equal(plate.depthMode, "displace");
   assert.equal(plate.background, undefined);
+});
+
+test("the band and the city ambience are part of one continuous score", () => {
+  const base = loadPlan("ep-002-manyetik-kalkan-v2");
+  const plan = masterFilmPlanSchema.parse({
+    ...base,
+    format: { ...base.format, durationSeconds: 6 },
+    music: {
+      direction: "test",
+      sections: [
+        {
+          from: 0,
+          to: 6,
+          name: "test",
+          chords: [["D2", "A2", "D3", "F#3"]],
+          barSeconds: 3,
+          intensity: 0.8,
+          layers: ["celli", "ney", "zurna", "davul", "kos", "zil"],
+          melody: [
+            [0, "A4", 0.5],
+            [0.5, "G4", 0.5],
+          ],
+        },
+      ],
+    },
+    sfx: [
+      { at: 0.2, type: "ferry", gain: 1, duration: 1, note: "" },
+      { at: 0.2, type: "water", gain: 1, duration: 3, note: "" },
+      { at: 1, type: "hooves", gain: 1, duration: 2, note: "" },
+      { at: 2, type: "crowd", gain: 1, duration: 2, note: "" },
+      { at: 3, type: "trambell", gain: 1, note: "" },
+      { at: 3, type: "train", gain: 1, duration: 2, note: "" },
+    ],
+  });
+  const file = join(mkdtempSync(join(tmpdir(), "score-")), "score.wav");
+  writeScore(plan, file);
+  const wav = readFileSync(file);
+  // 6 s of 48 kHz stereo 16-bit PCM after a 44-byte header.
+  assert.equal(wav.length, 44 + 6 * 48000 * 4);
+  let peak = 0;
+  for (let i = 44; i < wav.length; i += 2) {
+    peak = Math.max(peak, Math.abs(wav.readInt16LE(i)));
+  }
+  assert.ok(peak > 3000, "the score is not silent");
+  assert.ok(peak < 32767, "the score does not clip");
 });
 
 console.log(`${passed} tests passed`);

@@ -174,6 +174,63 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
           });
         }
       }
+      if (layers.has("davul")) {
+        // Düyek, the eight-beat pattern of the marches: düm tek . tek düm . tek .
+        const pattern = [
+          "dum",
+          "tek",
+          "",
+          "tek",
+          "dum",
+          "",
+          "tek",
+          "",
+        ] as const;
+        const step = section.barSeconds / 8;
+        pattern.forEach((stroke, i) => {
+          if (stroke === "" || at + i * step >= end - 0.03) {
+            return;
+          }
+          synth.davul({
+            at: at + i * step,
+            stroke,
+            gain:
+              (stroke === "dum" ? (i === 0 ? 0.3 : 0.22) : 0.085) *
+              level *
+              (0.6 + 0.4 * section.intensity),
+            pan: stroke === "dum" ? -0.1 : 0.25,
+            seed: seed++,
+          });
+        });
+      }
+      if (layers.has("kos")) {
+        synth.kos({
+          at,
+          note: transpose(chord[0], 12),
+          gain: 0.26 * level,
+          seed: seed++,
+        });
+        if (section.intensity > 0.75 && at + section.barSeconds * 0.75 < end) {
+          synth.kos({
+            at: at + section.barSeconds * 0.75,
+            note: transpose(chord[0], 12),
+            gain: 0.13 * level,
+            seed: seed++,
+          });
+        }
+      }
+      if (layers.has("zil")) {
+        for (const beat of [0, 0.5]) {
+          if (at + beat * section.barSeconds < end - 0.05) {
+            synth.zil({
+              at: at + beat * section.barSeconds,
+              gain: (beat === 0 ? 0.05 : 0.03) * level,
+              pan: 0.35,
+              seed: seed++,
+            });
+          }
+        }
+      }
       if (layers.has("harp")) {
         const tones = [
           chord[0],
@@ -224,6 +281,27 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
       if (from >= section.to) {
         continue;
       }
+      const band =
+        section.layers.includes("ney") || section.layers.includes("zurna");
+      if (section.layers.includes("ney")) {
+        synth.ney({
+          from,
+          to: to - 0.06,
+          note,
+          gain: 0.15 * level,
+          pan: -0.2,
+          seed: seed++,
+        });
+      }
+      if (section.layers.includes("zurna")) {
+        synth.zurna({
+          from,
+          to: to - 0.08,
+          note,
+          gain: 0.045 * level,
+          pan: 0.3,
+        });
+      }
       if (section.layers.includes("horns")) {
         synth.horn({
           from,
@@ -233,7 +311,12 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
           pan: -0.15,
         });
       }
-      if (section.layers.includes("strings")) {
+      // Where the band carries the tune, the strings stay on the harmony
+      // until the music has grown.
+      if (
+        section.layers.includes("strings") &&
+        (!band || section.intensity >= 0.75)
+      ) {
         synth.strings({
           from,
           to: to - 0.05,
@@ -329,6 +412,49 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
       }
       case "tick":
         synth.clock({ at: cue.at, gain: 0.3 * cue.gain, pitch: 1500 });
+        break;
+      case "ferry":
+        synth.ferryHorn({
+          at: cue.at,
+          length,
+          gain: 0.16 * cue.gain,
+          pan: -0.3,
+        });
+        break;
+      case "water":
+        synth.water({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.12 * cue.gain,
+          seed: seed++,
+        });
+        break;
+      case "hooves":
+        synth.hooves({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.34 * cue.gain,
+          seed: seed++,
+        });
+        break;
+      case "crowd":
+        synth.crowd({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.26 * cue.gain,
+          seed: seed++,
+        });
+        break;
+      case "trambell":
+        synth.tramBell({ at: cue.at, gain: 0.09 * cue.gain, pan: 0.3 });
+        break;
+      case "train":
+        synth.train({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.6 * cue.gain,
+          seed: seed++,
+        });
         break;
     }
   }

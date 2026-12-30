@@ -93,6 +93,80 @@ export function createSynth(options: { duration: number }): {
     wet?: number;
     seed?: number;
   }): void;
+  ney(
+    o: {
+      from: number;
+      to: number;
+      note: string;
+      gain: number;
+      wet?: number;
+      seed?: number;
+    } & Pan,
+  ): void;
+  zurna(
+    o: {
+      from: number;
+      to: number;
+      note: string;
+      gain: number;
+      wet?: number;
+    } & Pan,
+  ): void;
+  davul(
+    o: {
+      at: number;
+      gain: number;
+      stroke?: "dum" | "tek";
+      wet?: number;
+      seed?: number;
+    } & Pan,
+  ): void;
+  kos(o: { at: number; note: string; gain: number; seed?: number }): void;
+  zil(
+    o: {
+      at: number;
+      gain: number;
+      decay?: number;
+      wet?: number;
+      seed?: number;
+    } & Pan,
+  ): void;
+  ferryHorn(
+    o: { at: number; length?: number; gain: number; wet?: number } & Pan,
+  ): void;
+  water(
+    o: {
+      from: number;
+      to: number;
+      gain: number;
+      wet?: number;
+      seed?: number;
+    } & Pan,
+  ): void;
+  hooves(o: {
+    from: number;
+    to: number;
+    gain: number;
+    panFrom?: number;
+    panTo?: number;
+    seed?: number;
+  }): void;
+  crowd(o: {
+    from: number;
+    to: number;
+    gain: number;
+    wet?: number;
+    seed?: number;
+  }): void;
+  tramBell(o: { at: number; gain: number } & Pan): void;
+  train(o: {
+    from: number;
+    to: number;
+    gain: number;
+    panFrom?: number;
+    panTo?: number;
+    seed?: number;
+  }): void;
   write(
     file: string,
     o?: { gain?: number; fadeOut?: number; reverbMix?: number },

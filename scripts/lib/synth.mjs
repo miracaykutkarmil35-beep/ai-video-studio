@@ -471,6 +471,383 @@ export const createSynth = ({ duration }) => {
     }
   };
 
+  // --- Voices of an Ottoman military band, and the sounds of a city -----------
+  // Synthesised stand-ins, like the orchestral voices above: they borrow the
+  // character of the instruments and are not recordings of them. Pitches are
+  // equal-tempered; the commas of the makam tradition are not reproduced.
+
+  /**
+   * Ney: a breathy reed flute. Mostly fundamental, with air riding on the
+   * tone, and every note reached from just below.
+   */
+  const ney = ({ from, to, note, gain, pan = 0, wet = 0.7, seed = 9 }) => {
+    const f = hz(note);
+    const rand = mulberry32(seed * 131 + Math.floor(from * 1000));
+    const release = 0.32;
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor((to + release) * SR));
+    const fc = 2 * Math.sin((Math.PI * Math.min(f * 2.2, SR / 6)) / SR);
+    let phase = 0;
+    let low = 0;
+    let band = 0;
+    for (let i = start; i < end; i++) {
+      const t = i / SR - from;
+      const env = smooth(t / 0.09) * (1 - smooth((t - (to - from)) / release));
+      const scoop = 1 - 0.028 * Math.exp(-t / 0.055);
+      const vib =
+        smooth((t - 0.22) / 0.5) * 0.0055 * Math.sin(2 * Math.PI * 5.2 * t);
+      phase += (2 * Math.PI * f * scoop * (1 + vib)) / SR;
+      const tone =
+        Math.sin(phase) +
+        0.3 * Math.sin(2 * phase) +
+        0.11 * Math.sin(3 * phase) +
+        0.035 * Math.sin(4 * phase);
+      low += fc * band;
+      const high = rand() * 2 - 1 - low - 0.45 * band;
+      band += fc * high;
+      const breath = band * (0.2 + 0.5 * Math.exp(-t / 0.05));
+      const air = 0.92 + 0.08 * Math.sin(2 * Math.PI * 0.7 * t + seed);
+      emit(i, (tone * 0.75 + breath * 0.45) * env * air * gain, pan, wet);
+    }
+  };
+
+  /**
+   * Zurna: a double reed. Bright and nasal, its strength gathered in two
+   * bands well above the note itself. Meant to be used quietly.
+   */
+  const zurna = ({ from, to, note, gain, pan = 0, wet = 0.55 }) => {
+    const f = hz(note);
+    const levels = [];
+    let total = 0;
+    for (let k = 1; k * f < 7000 && k <= 24; k++) {
+      const fk = k * f;
+      const level =
+        (1 / k ** 0.5) *
+        (0.2 +
+          Math.exp(-(((fk - 1500) / 850) ** 2)) +
+          0.45 * Math.exp(-(((fk - 3000) / 800) ** 2)));
+      levels.push(level);
+      total += level;
+    }
+    const release = 0.16;
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor((to + release) * SR));
+    let phase = 0;
+    for (let i = start; i < end; i++) {
+      const t = i / SR - from;
+      const env = smooth(t / 0.045) * (1 - smooth((t - (to - from)) / release));
+      const vib =
+        smooth((t - 0.15) / 0.3) * 0.004 * Math.sin(2 * Math.PI * 6.3 * t);
+      const bend = 1 - 0.02 * Math.exp(-t / 0.03);
+      phase += (2 * Math.PI * f * bend * (1 + vib)) / SR;
+      let sum = 0;
+      for (let k = 0; k < levels.length; k++) {
+        sum += levels[k] * Math.sin((k + 1) * phase + k * 0.7);
+      }
+      emit(i, ((sum * env * gain) / total) * 3, pan, wet);
+    }
+  };
+
+  /**
+   * Davul: the two-headed drum of the band. "dum" is the heavy mallet on the
+   * low head, "tek" the thin switch on the other.
+   */
+  const davul = ({
+    at,
+    gain,
+    stroke = "dum",
+    pan = 0,
+    wet = 0.35,
+    seed = 4,
+  }) => {
+    const rand = mulberry32(seed + Math.floor(at * 1000));
+    const start = Math.floor(at * SR);
+    if (stroke === "dum") {
+      // The fundamental is support only; the overtones are what a phone plays.
+      const partials = [
+        [78, 1.0, 0.3],
+        [141, 0.6, 0.2],
+        [203, 0.32, 0.13],
+        [288, 0.14, 0.08],
+      ];
+      let low = 0;
+      for (let i = 0; i < 1.3 * SR; i++) {
+        const t = i / SR;
+        const bend = 1 + 0.12 * Math.exp(-t / 0.025);
+        let v = 0;
+        for (const [freq, amp, d] of partials) {
+          v += amp * Math.exp(-t / d) * Math.sin(2 * Math.PI * freq * bend * t);
+        }
+        low += 0.2 * (rand() * 2 - 1 - low);
+        const mallet = low * Math.exp(-t / 0.012) * 1.6;
+        emit(
+          start + i,
+          (v * 0.6 + mallet) * Math.min(1, t / 0.002) * gain,
+          pan,
+          wet,
+        );
+      }
+      return;
+    }
+    let last = 0;
+    for (let i = 0; i < 0.3 * SR; i++) {
+      const t = i / SR;
+      const white = rand() * 2 - 1;
+      const high = white - last;
+      last = white;
+      const skin =
+        Math.exp(-t / 0.05) *
+        (Math.sin(2 * Math.PI * 410 * t) +
+          0.5 * Math.sin(2 * Math.PI * 655 * t));
+      const click = high * Math.exp(-t / 0.006) * 0.5;
+      emit(
+        start + i,
+        (skin * 0.5 + click) * Math.min(1, t / 0.001) * gain,
+        pan,
+        wet,
+      );
+    }
+  };
+
+  /** Kös: the great kettledrum. A long, dark stroke under everything else. */
+  const kos = ({ at, note, gain, seed = 6 }) => {
+    timpani({ at, note, gain, decay: 1.9, wet: 0.65, seed });
+    thump({ at, from: 120, to: 62, decay: 0.28, gain: gain * 0.5, wet: 0.3 });
+  };
+
+  /** Zil: a pair of small cymbals, struck and left to ring briefly. */
+  const zil = ({ at, gain, pan = 0, decay = 0.45, wet = 0.5, seed = 8 }) => {
+    const rand = mulberry32(seed + Math.floor(at * 1000));
+    const start = Math.floor(at * SR);
+    const ratios = [1, 1.47, 1.83, 2.31, 2.74, 3.19, 3.77, 4.4];
+    const phases = ratios.map(() => rand() * 6.28);
+    let last = 0;
+    for (let i = 0; i < decay * 5 * SR; i++) {
+      const t = i / SR;
+      let v = 0;
+      for (let k = 0; k < ratios.length; k++) {
+        v +=
+          Math.exp(-t / (decay * (1 - k * 0.07))) *
+          Math.sin(2 * Math.PI * 2350 * ratios[k] * t + phases[k]);
+      }
+      const white = rand() * 2 - 1;
+      const high = white - last;
+      last = white;
+      emit(
+        start + i,
+        (v / ratios.length + high * 0.25 * Math.exp(-t / 0.03)) *
+          Math.min(1, t / 0.001) *
+          gain,
+        pan,
+        wet,
+      );
+    }
+  };
+
+  /** A ferry's horn across the water: two low reeds a third apart. */
+  const ferryHorn = ({ at, length = 1.8, gain, pan = 0, wet = 0.75 }) => {
+    const start = Math.floor(at * SR);
+    const end = Math.min(N, Math.floor((at + length + 0.6) * SR));
+    [156, 196].forEach((f, n) => {
+      let phase = n;
+      for (let i = start; i < end; i++) {
+        const t = i / SR - at;
+        const env = smooth(t / 0.18) * (1 - smooth((t - length) / 0.5));
+        phase += (2 * Math.PI * f * (1 - 0.012 * Math.exp(-t / 0.12))) / SR;
+        let v = 0;
+        for (let k = 1; k <= 14; k++) {
+          v += (1 / k ** 1.15) * Math.sin(k * phase + k * n);
+        }
+        const beat = 0.9 + 0.1 * Math.sin(2 * Math.PI * 3.1 * t + n);
+        emit(i, v * env * beat * gain * 0.4, pan + (n ? 0.1 : -0.1), wet);
+      }
+    });
+  };
+
+  /** Water against a quay: dark noise that swells and falls back unevenly. */
+  const water = ({ from, to, gain, pan = 0, wet = 0.3, seed = 12 }) => {
+    const rand = mulberry32(seed);
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor(to * SR));
+    let low = 0;
+    let lower = 0;
+    for (let i = start; i < end; i++) {
+      const t = i / SR;
+      const p = (i - start) / (end - start);
+      const edge = smooth(p / 0.15) * smooth((1 - p) / 0.2);
+      const swell =
+        0.5 +
+        0.3 * Math.sin(2 * Math.PI * 0.31 * t + seed) +
+        0.2 * Math.sin(2 * Math.PI * 0.53 * t + 1.7 * seed);
+      const white = rand() * 2 - 1;
+      low += 0.11 * (white - low);
+      lower += 0.02 * (white - lower);
+      emit(
+        i,
+        (low - lower) * swell * swell * edge * gain * 3,
+        pan + 0.4 * Math.sin(2 * Math.PI * 0.07 * t),
+        wet,
+      );
+    }
+  };
+
+  /** A horse at a walk on cobbles: four dry knocks to a stride. */
+  const hooves = ({
+    from,
+    to,
+    gain,
+    panFrom = -0.4,
+    panTo = 0.3,
+    seed = 14,
+  }) => {
+    const rand = mulberry32(seed);
+    const stride = 1.05;
+    const offsets = [0, 0.24, 0.52, 0.76];
+    for (let at = from; at < to; at += stride) {
+      offsets.forEach((offset, n) => {
+        const when = at + offset + (rand() - 0.5) * 0.03;
+        if (when >= to) return;
+        const p = (when - from) / (to - from);
+        const level = smooth(p / 0.2) * smooth((1 - p) / 0.25);
+        const pitch = 760 + rand() * 420 + (n % 2) * 180;
+        const start = Math.floor(when * SR);
+        let low = 0;
+        for (let i = 0; i < 0.12 * SR; i++) {
+          const t = i / SR;
+          low += 0.35 * (rand() * 2 - 1 - low);
+          const knock =
+            Math.exp(-t / 0.016) * Math.sin(2 * Math.PI * pitch * t) +
+            low * Math.exp(-t / 0.008) * 0.9;
+          emit(
+            start + i,
+            knock * Math.min(1, t / 0.0008) * gain * level,
+            panFrom + (panTo - panFrom) * p,
+            0.35,
+          );
+        }
+      });
+    }
+  };
+
+  /**
+   * A crowd some way off: a dozen voices' worth of noise, each shaped by a
+   * moving mouth and rising and falling at the pace of speech. No words.
+   */
+  const crowd = ({ from, to, gain, wet = 0.5, seed = 16 }) => {
+    const rand = mulberry32(seed);
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor(to * SR));
+    const voices = 12;
+    for (let v = 0; v < voices; v++) {
+      const pitch = 105 + rand() * 130;
+      const rate = 2.6 + rand() * 2.4;
+      const offset = rand() * 20;
+      const pan = (v / (voices - 1) - 0.5) * 1.5;
+      const formant = 420 + rand() * 500;
+      const drift = 0.2 + rand() * 0.4;
+      let phase = rand() * 6.28;
+      let low = 0;
+      let band = 0;
+      for (let i = start; i < end; i++) {
+        const t = i / SR;
+        const p = (i - start) / (end - start);
+        const edge = smooth(p / 0.18) * smooth((1 - p) / 0.22);
+        // Syllables: on for a moment, off for a moment, never in step.
+        const talk = Math.max(
+          0,
+          Math.sin(2 * Math.PI * rate * t + offset) *
+            Math.sin(2 * Math.PI * 0.23 * t + offset * 3),
+        );
+        const centre =
+          formant * (1 + 0.45 * Math.sin(2 * Math.PI * drift * 3 * t + offset));
+        const fc = 2 * Math.sin((Math.PI * centre) / SR);
+        phase +=
+          (2 *
+            Math.PI *
+            pitch *
+            (1 + 0.06 * Math.sin(2 * Math.PI * rate * 0.5 * t + v))) /
+          SR;
+        // A buzz with many harmonics stands in for the voice itself.
+        let buzz = 0;
+        for (let k = 1; k <= 12; k++) buzz += Math.sin(k * phase) / k;
+        const input = buzz * 0.6 + (rand() * 2 - 1) * 0.25;
+        low += fc * band;
+        const high = input - low - 0.5 * band;
+        band += fc * high;
+        emit(i, (band * talk * edge * gain) / 4, pan, wet);
+      }
+    }
+  };
+
+  /** A tram's foot gong: two quick strokes. */
+  const tramBell = ({ at, gain, pan = 0 }) => {
+    [0, 0.21].forEach((offset) => {
+      bell({ at: at + offset, note: "A5", gain, pan, decay: 0.42, wet: 0.5 });
+      bell({
+        at: at + offset,
+        note: "E6",
+        gain: gain * 0.4,
+        pan,
+        decay: 0.3,
+        wet: 0.5,
+      });
+    });
+  };
+
+  /**
+   * An electric train going by: the rush of air, the paired knock of wheels
+   * over rail joints and the rising whine of its motors.
+   */
+  const train = ({
+    from,
+    to,
+    gain,
+    panFrom = -0.7,
+    panTo = 0.7,
+    seed = 18,
+  }) => {
+    whoosh({
+      from,
+      to,
+      fromHz: 320,
+      toHz: 1250,
+      gain: gain * 0.5,
+      panFrom,
+      panTo,
+      peak: 0.5,
+      wet: 0.35,
+      seed,
+    });
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor(to * SR));
+    let phase = 0;
+    for (let i = start; i < end; i++) {
+      const p = (i - start) / (end - start);
+      const env = Math.sin(Math.PI * p) ** 2;
+      phase += (2 * Math.PI * (330 + 260 * smooth(p * 1.4))) / SR;
+      emit(
+        i,
+        (Math.sin(phase) + 0.3 * Math.sin(2 * phase)) * env * gain * 0.035,
+        panFrom + (panTo - panFrom) * p,
+        0.4,
+      );
+    }
+    for (let at = from + 0.3; at < to - 0.3; at += 0.62) {
+      const p = (at - from) / (to - from);
+      const level = Math.sin(Math.PI * p) ** 2;
+      [0, 0.11].forEach((offset) => {
+        thump({
+          at: at + offset,
+          from: 190,
+          to: 110,
+          decay: 0.035,
+          gain: gain * 0.22 * level,
+          wet: 0.3,
+        });
+      });
+    }
+  };
+
   /** Mixes down through the reverb and a soft limiter and writes a WAV. */
   const write = (file, { gain = 1, fadeOut = 0.7, reverbMix = 0.9 } = {}) => {
     const out = resolve(file);
@@ -540,6 +917,17 @@ export const createSynth = ({ duration }) => {
     spiccato,
     horn,
     timpani,
+    ney,
+    zurna,
+    davul,
+    kos,
+    zil,
+    ferryHorn,
+    water,
+    hooves,
+    crowd,
+    tramBell,
+    train,
     write,
   };
 };
