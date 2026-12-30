@@ -1,0 +1,924 @@
+{
+  "voice": "elevenlabs-atakan",
+  "durationSeconds": 60.0,
+  "stats": {
+    "mode": "supplied",
+    "words": 101,
+    "speechSeconds": 47.19,
+    "wordsPerMinute": 128.4,
+    "syllablesPerSecond": 8.43,
+    "endsAtSeconds": 58.22,
+    "timeStretch": 1,
+    "wordTiming": "listened"
+  },
+  "lines": [
+    {
+      "id": "n01",
+      "startMs": 800.0,
+      "endMs": 2560,
+      "verified": true,
+      "heard": "Osmanlı hiç yıkılmasaydı.",
+      "sourceMs": 70.0
+    },
+    {
+      "id": "n02",
+      "startMs": 2869.979,
+      "endMs": 5060,
+      "verified": true,
+      "heard": "İstanbul bugün nasıl bir şehir olurdu?",
+      "sourceMs": 2139.979
+    },
+    {
+      "id": "n03",
+      "startMs": 6690.0,
+      "endMs": 9630,
+      "verified": true,
+      "heard": "Bir kasım 1922'de saltanat kaldırıldı.",
+      "sourceMs": 5290.0
+    },
+    {
+      "id": "n04",
+      "startMs": 9999.979,
+      "endMs": 12530,
+      "verified": true,
+      "heard": "6 Asırlık İmparatorluk tarihe karıştı.",
+      "sourceMs": 8599.979
+    },
+    {
+      "id": "n05",
+      "startMs": 13500.0,
+      "endMs": 18180,
+      "verified": true,
+      "heard": "Peki, reformlar başarıya ulaşsaydı ve Osmanlı varlığını sürdürebilseydi?",
+      "sourceMs": 11600.0
+    },
+    {
+      "id": "n06",
+      "startMs": 18660.0,
+      "endMs": 19220,
+      "verified": true,
+      "heard": "Hayal edelim.",
+      "sourceMs": 16760.0
+    },
+    {
+      "id": "n07",
+      "startMs": 20900.0,
+      "endMs": 26570,
+      "verified": true,
+      "heard": "Yıl 2026 Belki İstanbul'da tarihi sarayların yanında göktelenler yükselir.",
+      "sourceMs": 17890.0
+    },
+    {
+      "id": "n08",
+      "startMs": 26820.0,
+      "endMs": 29150,
+      "verified": true,
+      "heard": "Elektrikli araçlar sessizce ilerlerdi.",
+      "sourceMs": 23810.0
+    },
+    {
+      "id": "n09",
+      "startMs": 29850.0,
+      "endMs": 31960,
+      "verified": true,
+      "heard": "Sirkeci karından kalkan hızlı trenler,",
+      "sourceMs": 26570.0
+    },
+    {
+      "id": "n10",
+      "startMs": 32210.0,
+      "endMs": 34430,
+      "verified": true,
+      "heard": "Farklı coğrafyaları birbirine bağlayabilirdi.",
+      "sourceMs": 28930.0
+    },
+    {
+      "id": "n11",
+      "startMs": 35130.0,
+      "endMs": 37520,
+      "verified": true,
+      "heard": "Padişah belki sembolik bir hükümdar olurdu.",
+      "sourceMs": 31520.0
+    },
+    {
+      "id": "n12",
+      "startMs": 37930.0,
+      "endMs": 42430,
+      "verified": true,
+      "heard": "Üstelik Osmanlı'nın ilk parlamentosu 1877'de toplanmıştı.",
+      "sourceMs": 34320.0
+    },
+    {
+      "id": "n13",
+      "startMs": 43320.0,
+      "endMs": 48330,
+      "verified": true,
+      "heard": "Ancak imparatorluğun varlığını sürdürmesi, bütün sorunların çözüleceği anlamına gelmezdi.",
+      "sourceMs": 39320.0
+    },
+    {
+      "id": "n14",
+      "startMs": 48710.0,
+      "endMs": 52050,
+      "verified": true,
+      "heard": "ekonomik krizler ve farklı milletlerin bağımsızlık talepleri",
+      "sourceMs": 44710.0
+    },
+    {
+      "id": "n15",
+      "startMs": 52270.0,
+      "endMs": 54280,
+      "verified": true,
+      "heard": "Devletin geleceğini şekillendirebilirdi.",
+      "sourceMs": 48270.0
+    },
+    {
+      "id": "n16",
+      "startMs": 55050.0,
+      "endMs": 55610,
+      "verified": true,
+      "heard": "Peki siz?",
+      "sourceMs": 50750.0
+    },
+    {
+      "id": "n17",
+      "startMs": 55830.0,
+      "endMs": 58220,
+      "verified": true,
+      "heard": "Böyle bir İstanbul'da yaşamak ister miydiniz?",
+      "sourceMs": 51530.0
+    }
+  ],
+  "pages": [
+    {
+      "lineId": "n01",
+      "text": "Osmanlı",
+      "startMs": 800,
+      "endMs": 1495,
+      "words": [
+        {
+          "text": "Osmanlı",
+          "startMs": 800,
+          "endMs": 1495
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "hiç yıkılmasaydı,",
+      "startMs": 1495,
+      "endMs": 2560,
+      "words": [
+        {
+          "text": "hiç",
+          "startMs": 1495,
+          "endMs": 1808
+        },
+        {
+          "text": "yıkılmasaydı,",
+          "startMs": 1808,
+          "endMs": 2560
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "İstanbul bugün",
+      "startMs": 2870,
+      "endMs": 3854,
+      "words": [
+        {
+          "text": "İstanbul",
+          "startMs": 2870,
+          "endMs": 3467
+        },
+        {
+          "text": "bugün",
+          "startMs": 3467,
+          "endMs": 3854
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "nasıl bir şehir olurdu?",
+      "startMs": 3854,
+      "endMs": 5060,
+      "words": [
+        {
+          "text": "nasıl",
+          "startMs": 3854,
+          "endMs": 4222
+        },
+        {
+          "text": "bir",
+          "startMs": 4222,
+          "endMs": 4331
+        },
+        {
+          "text": "şehir",
+          "startMs": 4331,
+          "endMs": 4699
+        },
+        {
+          "text": "olurdu?",
+          "startMs": 4699,
+          "endMs": 5060
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "1 Kasım 1922'de",
+      "startMs": 6690,
+      "endMs": 8588,
+      "words": [
+        {
+          "text": "1",
+          "startMs": 6690,
+          "endMs": 6865
+        },
+        {
+          "text": "Kasım",
+          "startMs": 6865,
+          "endMs": 7186
+        },
+        {
+          "text": "1922'de",
+          "startMs": 7186,
+          "endMs": 8588
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "saltanat kaldırıldı.",
+      "startMs": 8588,
+      "endMs": 9630,
+      "words": [
+        {
+          "text": "saltanat",
+          "startMs": 8588,
+          "endMs": 9042
+        },
+        {
+          "text": "kaldırıldı.",
+          "startMs": 9042,
+          "endMs": 9630
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Altı asırlık imparatorluk",
+      "startMs": 10000,
+      "endMs": 11656,
+      "words": [
+        {
+          "text": "Altı",
+          "startMs": 10000,
+          "endMs": 10372
+        },
+        {
+          "text": "asırlık",
+          "startMs": 10372,
+          "endMs": 10753
+        },
+        {
+          "text": "imparatorluk",
+          "startMs": 10753,
+          "endMs": 11656
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "tarihe karıştı.",
+      "startMs": 11656,
+      "endMs": 12530,
+      "words": [
+        {
+          "text": "tarihe",
+          "startMs": 11656,
+          "endMs": 12079
+        },
+        {
+          "text": "karıştı.",
+          "startMs": 12079,
+          "endMs": 12530
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Peki, reformlar",
+      "startMs": 13500,
+      "endMs": 14650,
+      "words": [
+        {
+          "text": "Peki,",
+          "startMs": 13500,
+          "endMs": 13911
+        },
+        {
+          "text": "reformlar",
+          "startMs": 13911,
+          "endMs": 14650
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "başarıya ulaşsaydı",
+      "startMs": 14650,
+      "endMs": 15840,
+      "words": [
+        {
+          "text": "başarıya",
+          "startMs": 14650,
+          "endMs": 15050
+        },
+        {
+          "text": "ulaşsaydı",
+          "startMs": 15050,
+          "endMs": 15840
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "ve Osmanlı",
+      "startMs": 16070,
+      "endMs": 16785,
+      "words": [
+        {
+          "text": "ve",
+          "startMs": 16070,
+          "endMs": 16300
+        },
+        {
+          "text": "Osmanlı",
+          "startMs": 16300,
+          "endMs": 16785
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "varlığını sürdürebilseydi?",
+      "startMs": 16785,
+      "endMs": 18180,
+      "words": [
+        {
+          "text": "varlığını",
+          "startMs": 16785,
+          "endMs": 17268
+        },
+        {
+          "text": "sürdürebilseydi?",
+          "startMs": 17268,
+          "endMs": 18180
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "Hayal edelim.",
+      "startMs": 18660,
+      "endMs": 19220,
+      "words": [
+        {
+          "text": "Hayal",
+          "startMs": 18660,
+          "endMs": 18957
+        },
+        {
+          "text": "edelim.",
+          "startMs": 18957,
+          "endMs": 19220
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Yıl 2026.",
+      "startMs": 20900,
+      "endMs": 22360,
+      "words": [
+        {
+          "text": "Yıl",
+          "startMs": 20900,
+          "endMs": 21229
+        },
+        {
+          "text": "2026.",
+          "startMs": 21229,
+          "endMs": 22360
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Belki İstanbul'da",
+      "startMs": 22800,
+      "endMs": 23830,
+      "words": [
+        {
+          "text": "Belki",
+          "startMs": 22800,
+          "endMs": 23203
+        },
+        {
+          "text": "İstanbul'da",
+          "startMs": 23203,
+          "endMs": 23830
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "tarihî sarayların yanında",
+      "startMs": 23910,
+      "endMs": 25220,
+      "words": [
+        {
+          "text": "tarihî",
+          "startMs": 23910,
+          "endMs": 24281
+        },
+        {
+          "text": "sarayların",
+          "startMs": 24281,
+          "endMs": 24885
+        },
+        {
+          "text": "yanında",
+          "startMs": 24885,
+          "endMs": 25220
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "gökdelenler yükselir,",
+      "startMs": 25220,
+      "endMs": 26570,
+      "words": [
+        {
+          "text": "gökdelenler",
+          "startMs": 25220,
+          "endMs": 25996
+        },
+        {
+          "text": "yükselir,",
+          "startMs": 25996,
+          "endMs": 26570
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "elektrikli araçlar",
+      "startMs": 26820,
+      "endMs": 27865,
+      "words": [
+        {
+          "text": "elektrikli",
+          "startMs": 26820,
+          "endMs": 27305
+        },
+        {
+          "text": "araçlar",
+          "startMs": 27305,
+          "endMs": 27865
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "sessizce ilerlerdi.",
+      "startMs": 27865,
+      "endMs": 29150,
+      "words": [
+        {
+          "text": "sessizce",
+          "startMs": 27865,
+          "endMs": 28500
+        },
+        {
+          "text": "ilerlerdi.",
+          "startMs": 28500,
+          "endMs": 29150
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "Sirkeci Garı'ndan kalkan",
+      "startMs": 29850,
+      "endMs": 31166,
+      "words": [
+        {
+          "text": "Sirkeci",
+          "startMs": 29850,
+          "endMs": 30198
+        },
+        {
+          "text": "Garı'ndan",
+          "startMs": 30198,
+          "endMs": 30635
+        },
+        {
+          "text": "kalkan",
+          "startMs": 30635,
+          "endMs": 31166
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "hızlı trenler",
+      "startMs": 31166,
+      "endMs": 31960,
+      "words": [
+        {
+          "text": "hızlı",
+          "startMs": 31166,
+          "endMs": 31410
+        },
+        {
+          "text": "trenler",
+          "startMs": 31410,
+          "endMs": 31960
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "farklı coğrafyaları",
+      "startMs": 32210,
+      "endMs": 33211,
+      "words": [
+        {
+          "text": "farklı",
+          "startMs": 32210,
+          "endMs": 32578
+        },
+        {
+          "text": "coğrafyaları",
+          "startMs": 32578,
+          "endMs": 33211
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "birbirine bağlayabilirdi.",
+      "startMs": 33211,
+      "endMs": 34430,
+      "words": [
+        {
+          "text": "birbirine",
+          "startMs": 33211,
+          "endMs": 33634
+        },
+        {
+          "text": "bağlayabilirdi.",
+          "startMs": 33634,
+          "endMs": 34430
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "Padişah belki",
+      "startMs": 35130,
+      "endMs": 36157,
+      "words": [
+        {
+          "text": "Padişah",
+          "startMs": 35130,
+          "endMs": 35679
+        },
+        {
+          "text": "belki",
+          "startMs": 35679,
+          "endMs": 36157
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "sembolik bir hükümdar olurdu.",
+      "startMs": 36157,
+      "endMs": 37520,
+      "words": [
+        {
+          "text": "sembolik",
+          "startMs": 36157,
+          "endMs": 36578
+        },
+        {
+          "text": "bir",
+          "startMs": 36578,
+          "endMs": 36847
+        },
+        {
+          "text": "hükümdar",
+          "startMs": 36847,
+          "endMs": 37148
+        },
+        {
+          "text": "olurdu.",
+          "startMs": 37148,
+          "endMs": 37520
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "Üstelik Osmanlı'nın",
+      "startMs": 37930,
+      "endMs": 39120,
+      "words": [
+        {
+          "text": "Üstelik",
+          "startMs": 37930,
+          "endMs": 38371
+        },
+        {
+          "text": "Osmanlı'nın",
+          "startMs": 38371,
+          "endMs": 39120
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "ilk parlamentosu",
+      "startMs": 39240,
+      "endMs": 40230,
+      "words": [
+        {
+          "text": "ilk",
+          "startMs": 39240,
+          "endMs": 39480
+        },
+        {
+          "text": "parlamentosu",
+          "startMs": 39480,
+          "endMs": 40230
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "1877'de toplanmıştı.",
+      "startMs": 40430,
+      "endMs": 42430,
+      "words": [
+        {
+          "text": "1877'de",
+          "startMs": 40430,
+          "endMs": 41740
+        },
+        {
+          "text": "toplanmıştı.",
+          "startMs": 41740,
+          "endMs": 42430
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "Ancak imparatorluğun",
+      "startMs": 43320,
+      "endMs": 44510,
+      "words": [
+        {
+          "text": "Ancak",
+          "startMs": 43320,
+          "endMs": 43684
+        },
+        {
+          "text": "imparatorluğun",
+          "startMs": 43684,
+          "endMs": 44510
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "varlığını sürdürmesi,",
+      "startMs": 44510,
+      "endMs": 45730,
+      "words": [
+        {
+          "text": "varlığını",
+          "startMs": 44510,
+          "endMs": 45046
+        },
+        {
+          "text": "sürdürmesi,",
+          "startMs": 45046,
+          "endMs": 45730
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "bütün sorunların çözüleceği",
+      "startMs": 45930,
+      "endMs": 47306,
+      "words": [
+        {
+          "text": "bütün",
+          "startMs": 45930,
+          "endMs": 46191
+        },
+        {
+          "text": "sorunların",
+          "startMs": 46191,
+          "endMs": 46773
+        },
+        {
+          "text": "çözüleceği",
+          "startMs": 46773,
+          "endMs": 47306
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "anlamına gelmezdi.",
+      "startMs": 47306,
+      "endMs": 48330,
+      "words": [
+        {
+          "text": "anlamına",
+          "startMs": 47306,
+          "endMs": 47739
+        },
+        {
+          "text": "gelmezdi.",
+          "startMs": 47739,
+          "endMs": 48330
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "Ekonomik krizler",
+      "startMs": 48710,
+      "endMs": 49652,
+      "words": [
+        {
+          "text": "Ekonomik",
+          "startMs": 48710,
+          "endMs": 49221
+        },
+        {
+          "text": "krizler",
+          "startMs": 49221,
+          "endMs": 49652
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "ve farklı milletlerin",
+      "startMs": 49652,
+      "endMs": 50854,
+      "words": [
+        {
+          "text": "ve",
+          "startMs": 49652,
+          "endMs": 49802
+        },
+        {
+          "text": "farklı",
+          "startMs": 49802,
+          "endMs": 50223
+        },
+        {
+          "text": "milletlerin",
+          "startMs": 50223,
+          "endMs": 50854
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "bağımsızlık talepleri,",
+      "startMs": 50854,
+      "endMs": 52050,
+      "words": [
+        {
+          "text": "bağımsızlık",
+          "startMs": 50854,
+          "endMs": 51419
+        },
+        {
+          "text": "talepleri,",
+          "startMs": 51419,
+          "endMs": 52050
+        }
+      ]
+    },
+    {
+      "lineId": "n15",
+      "text": "devletin geleceğini",
+      "startMs": 52270,
+      "endMs": 53203,
+      "words": [
+        {
+          "text": "devletin",
+          "startMs": 52270,
+          "endMs": 52648
+        },
+        {
+          "text": "geleceğini",
+          "startMs": 52648,
+          "endMs": 53203
+        }
+      ]
+    },
+    {
+      "lineId": "n15",
+      "text": "şekillendirebilirdi.",
+      "startMs": 53203,
+      "endMs": 54280,
+      "words": [
+        {
+          "text": "şekillendirebilirdi.",
+          "startMs": 53203,
+          "endMs": 54280
+        }
+      ]
+    },
+    {
+      "lineId": "n16",
+      "text": "Peki siz,",
+      "startMs": 55050,
+      "endMs": 55610,
+      "words": [
+        {
+          "text": "Peki",
+          "startMs": 55050,
+          "endMs": 55280
+        },
+        {
+          "text": "siz,",
+          "startMs": 55280,
+          "endMs": 55610
+        }
+      ]
+    },
+    {
+      "lineId": "n17",
+      "text": "böyle bir İstanbul'da",
+      "startMs": 55830,
+      "endMs": 56833,
+      "words": [
+        {
+          "text": "böyle",
+          "startMs": 55830,
+          "endMs": 56113
+        },
+        {
+          "text": "bir",
+          "startMs": 56113,
+          "endMs": 56267
+        },
+        {
+          "text": "İstanbul'da",
+          "startMs": 56267,
+          "endMs": 56833
+        }
+      ]
+    },
+    {
+      "lineId": "n17",
+      "text": "yaşamak ister miydiniz?",
+      "startMs": 56833,
+      "endMs": 58220,
+      "words": [
+        {
+          "text": "yaşamak",
+          "startMs": 56833,
+          "endMs": 57217
+        },
+        {
+          "text": "ister",
+          "startMs": 57217,
+          "endMs": 57504
+        },
+        {
+          "text": "miydiniz?",
+          "startMs": 57504,
+          "endMs": 58220
+        }
+      ]
+    }
+  ]
+}

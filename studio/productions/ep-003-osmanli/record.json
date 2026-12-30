@@ -1,0 +1,95 @@
+{
+  "id": "ep-003-osmanli",
+  "topicId": "ozel-osmanli",
+  "title": "Osmanlı hiç yıkılmasaydı?",
+  "category": "Tarih",
+  "episode": 3,
+  "status": "review",
+  "createdAt": "2026-12-30T18:26:58.150Z",
+  "updatedAt": "2026-12-30T18:45:31.210Z",
+  "history": [
+    {
+      "at": "2026-12-30T18:26:58.150Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T18:26:58.190Z",
+      "event": "Seslendirme hazır",
+      "detail": "17 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T18:27:53.575Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T18:40:25.645Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 744 sn"
+    },
+    {
+      "at": "2026-12-30T18:40:30.353Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 750 sn"
+    },
+    {
+      "at": "2026-12-30T18:40:57.235Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 777 sn"
+    },
+    {
+      "at": "2026-12-30T18:42:59.052Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 899 sn"
+    },
+    {
+      "at": "2026-12-30T18:43:18.498Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T18:45:31.209Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "32 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T18:45:31.210Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 0.2,
+    "scoreSeconds": 53.2,
+    "mixSeconds": 2.1,
+    "bundleSeconds": 1.2,
+    "segment4Seconds": 743.7,
+    "segment2Seconds": 749.8,
+    "segment3Seconds": 777,
+    "segment1Seconds": 898.9,
+    "renderSeconds": 903,
+    "secondsPerFrame": 0.502,
+    "joinSeconds": 3.9,
+    "coverSeconds": 2.1,
+    "qcSeconds": 129.8,
+    "totalSeconds": 1112.3,
+    "megabytes": 63.7
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 32,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-03-osmanli.mp4",
+    "megabytes": 63.7
+  },
+  "cover": {
+    "file": "studio/productions/ep-003-osmanli/kapak.jpg"
+  },
+  "subtitles": {
+    "file": "studio/productions/ep-003-osmanli/altyazi.srt"
+  }
+}
