@@ -794,6 +794,118 @@ export const createSynth = ({ duration }) => {
     });
   };
 
+  /** A phone notification: two short, clean tones, the second higher. */
+  const notify = ({ at, gain, pan = 0 }) => {
+    [
+      [0, 1318.5],
+      [0.13, 1760],
+    ].forEach(([offset, f]) => {
+      const start = Math.floor((at + offset) * SR);
+      for (let i = 0; i < 0.5 * SR; i++) {
+        const t = i / SR;
+        const tone =
+          Math.sin(2 * Math.PI * f * t) +
+          0.25 * Math.sin(2 * Math.PI * f * 2 * t);
+        emit(
+          start + i,
+          tone * Math.min(1, t / 0.004) * Math.exp(-t / 0.11) * gain,
+          pan,
+          0.35,
+        );
+      }
+    });
+  };
+
+  /** A patient monitor some way off: one soft beep for each heartbeat. */
+  const monitor = ({ from, to, gain, pan = 0.25, every = 0.92 }) => {
+    for (let at = from; at < to - 0.15; at += every) {
+      const p = (at - from) / (to - from);
+      const level = smooth(p / 0.15) * smooth((1 - p) / 0.2);
+      const start = Math.floor(at * SR);
+      for (let i = 0; i < 0.11 * SR; i++) {
+        const t = i / SR;
+        const edge = Math.min(1, t / 0.006) * Math.min(1, (0.11 - t) / 0.02);
+        emit(
+          start + i,
+          Math.sin(2 * Math.PI * 988 * t) * edge * gain * level,
+          pan,
+          0.45,
+        );
+      }
+    }
+  };
+
+  /**
+   * A workshop floor: the steady hum of motors, air moving, and a press
+   * coming down at an even pace.
+   */
+  const machine = ({ from, to, gain, seed = 21, every = 0.86 }) => {
+    const rand = mulberry32(seed);
+    const start = Math.floor(from * SR);
+    const count = Math.floor((to - from) * SR);
+    let low = 0;
+    let air = 0;
+    for (let i = 0; i < count; i++) {
+      const t = i / SR;
+      const p = i / count;
+      const level = smooth(p / 0.15) * smooth((1 - p) / 0.2);
+      const white = rand() * 2 - 1;
+      low += 0.02 * (white - low);
+      air += 0.3 * (white - air);
+      const hum =
+        Math.sin(2 * Math.PI * 50 * t) * 0.5 +
+        Math.sin(2 * Math.PI * 100 * t + 0.6) * 0.3 +
+        Math.sin(2 * Math.PI * 150 * t + 1.1) * 0.12;
+      const beat = (t % every) / every;
+      const press =
+        Math.exp((-beat * every) / 0.05) *
+        (white * 0.6 + Math.sin(2 * Math.PI * 190 * t)) *
+        0.9;
+      emit(
+        start + i,
+        (hum * 0.22 + low * 2.2 + (white - air) * 0.05 + press * 0.3) *
+          gain *
+          level,
+        Math.sin(t * 0.4) * 0.3,
+        0.4,
+      );
+    }
+  };
+
+  /** Footsteps on a hard floor, one person walking past. */
+  const steps = ({
+    from,
+    to,
+    gain,
+    panFrom = -0.3,
+    panTo = 0.3,
+    seed = 23,
+    every = 0.56,
+  }) => {
+    const rand = mulberry32(seed);
+    let n = 0;
+    for (let at = from; at < to - 0.1; at += every + (rand() - 0.5) * 0.04) {
+      const p = (at - from) / (to - from);
+      const level = smooth(p / 0.2) * smooth((1 - p) / 0.25);
+      const start = Math.floor(at * SR);
+      const pitch = 150 + (n++ % 2) * 22 + rand() * 12;
+      let low = 0;
+      for (let i = 0; i < 0.14 * SR; i++) {
+        const t = i / SR;
+        low += 0.25 * (rand() * 2 - 1 - low);
+        const heel =
+          Math.sin(2 * Math.PI * pitch * t) * Math.exp(-t / 0.03) +
+          low * Math.exp(-t / 0.012) * 1.1;
+        emit(
+          start + i,
+          heel * Math.min(1, t / 0.001) * gain * level,
+          panFrom + (panTo - panFrom) * p,
+          0.5,
+        );
+      }
+    }
+  };
+
   /**
    * An electric train going by: the rush of air, the paired knock of wheels
    * over rail joints and the rising whine of its motors.
@@ -927,6 +1039,10 @@ export const createSynth = ({ duration }) => {
     hooves,
     crowd,
     tramBell,
+    notify,
+    monitor,
+    machine,
+    steps,
     train,
     write,
   };

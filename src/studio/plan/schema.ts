@@ -195,6 +195,10 @@ const overlay = z.discriminatedUnion("type", [
     ...span,
     title: z.string(),
     detail: z.string().optional(),
+    /** Size of the detail line; larger when it carries the point itself. */
+    detailSize: z.number().default(27),
+    /** A dark plate behind the text, for footage too bright to read over. */
+    backing: z.boolean().default(false),
     y: z.number(),
   }),
   z.object({
@@ -368,6 +372,23 @@ const overlay = z.discriminatedUnion("type", [
     /** Drift in pixels per second. */
     drift: z.tuple([z.number(), z.number()]).default([14, -6]),
   }),
+  /**
+   * A phone notification drawn over the picture, the way a film shows a
+   * message arriving. It names no real bank or app.
+   */
+  z.object({
+    type: z.literal("notice"),
+    ...span,
+    app: z.string(),
+    title: z.string(),
+    body: z.string(),
+    when: z.string().default("şimdi"),
+    x: z.number().default(90),
+    y: z.number(),
+    width: z.number().default(900),
+    /** Overall size; the card grows from its top left corner. */
+    size: z.number().default(1),
+  }),
   /** Says what the viewer is looking at: footage, visualisation, render. */
   z.object({
     type: z.literal("provenance"),
@@ -480,6 +501,11 @@ const sfx = z.object({
     "crowd",
     "trambell",
     "train",
+    // A working day: phone, ward, workshop, corridor.
+    "notify",
+    "monitor",
+    "machine",
+    "steps",
   ]),
   gain: z.number().min(0).max(1.5),
   duration: z.number().positive().optional(),

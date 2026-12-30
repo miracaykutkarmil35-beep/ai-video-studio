@@ -160,6 +160,20 @@ export const runQc = async (id: string, session?: Session) => {
       : `Donma: ${frozen.map((t) => `${t.toFixed(2)}. sn`).join(", ")}`,
   );
 
+  // One dark frame between two ordinary ones: a gap between two shots.
+  const flashes = luma.flatMap((value, i) => {
+    const around = Math.min(luma[i - 1] ?? 0, luma[i + 1] ?? 0);
+    return around > 28 && value < 0.55 * around ? [i] : [];
+  });
+  add(
+    "picture.flash",
+    "Tek karelik kararma",
+    flashes.length === 0 ? "pass" : "fail",
+    flashes.length === 0
+      ? "İki normal kare arasında kararan kare yok"
+      : `Kararan kare: ${flashes.map((f) => `${(f / fps).toFixed(2)}. sn`).join(", ")}`,
+  );
+
   // Difference between each frame and the one before it.
   const diff = frameSeries(film, "tblend=all_mode=difference");
   const boundaries = Array.from({ length: renderSegments - 1 }, (_, i) =>
@@ -203,9 +217,24 @@ export const runQc = async (id: string, session?: Session) => {
       return value > 6 * Math.max(local, typical, 0.05) && value > 2.5;
     });
   // A sudden change is only acceptable where the plan cuts the camera.
-  const plannedCuts = plan.world.camera.takes
-    .slice(1)
-    .map((take) => take.keys[0].t);
+  // A film cut from footage does so wherever a clip starts or ends at full
+  // strength; a clip that fades in or out is a dissolve, not a cut.
+  const clipCuts = plan.overlays.flatMap((overlay) => {
+    if (overlay.type !== "clip") {
+      return [];
+    }
+    const keys = overlay.opacity;
+    const first = keys[0]?.[1] ?? 1;
+    const last = keys[keys.length - 1]?.[1] ?? 1;
+    return [
+      ...(first >= 0.99 ? [overlay.from] : []),
+      ...(last >= 0.99 ? [overlay.to] : []),
+    ];
+  });
+  const plannedCuts = [
+    ...plan.world.camera.takes.slice(1).map((take) => take.keys[0].t),
+    ...clipCuts,
+  ];
   const unplanned = spikes.filter(
     (s) => !plannedCuts.some((t) => Math.abs(t - s.frame / fps) <= 2 / fps),
   );
@@ -829,7 +858,12 @@ const reviewChecklist = (
     item(
       "picture.transitions",
       "Sahne geçişleri",
-      measured("picture.cuts", "boundary.equivalence", "audio.bursts"),
+      measured(
+        "picture.cuts",
+        "picture.flash",
+        "boundary.equivalence",
+        "audio.bursts",
+      ),
       "15, 30 ve 45. saniyeleri izleyin: kesinti, atlama ya da yeniden başlama var mı.",
     ),
     item(

@@ -1,0 +1,16 @@
+{
+  "id": "maas-kasa",
+  "title": "Kasada kartla ödeme",
+  "url": "https://pixabay.com/videos/id-269529/",
+  "credit": "isuruzampa",
+  "pixabayId": 269529,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-269529.mp4",
+  "download": "https://cdn.pixabay.com/video/2025/04/03/269529_large.mp4",
+  "start": 1.0,
+  "duration": 1.9,
+  "centre": 0.33,
+  "zoom": 1,
+  "centreY": 0.5
+}

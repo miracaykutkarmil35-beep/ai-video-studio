@@ -448,6 +448,32 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
       case "trambell":
         synth.tramBell({ at: cue.at, gain: 0.09 * cue.gain, pan: 0.3 });
         break;
+      case "notify":
+        synth.notify({ at: cue.at, gain: 0.13 * cue.gain, pan: 0 });
+        break;
+      case "monitor":
+        synth.monitor({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.07 * cue.gain,
+        });
+        break;
+      case "machine":
+        synth.machine({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.3 * cue.gain,
+          seed: seed++,
+        });
+        break;
+      case "steps":
+        synth.steps({
+          from: cue.at,
+          to: cue.at + length,
+          gain: 0.3 * cue.gain,
+          seed: seed++,
+        });
+        break;
       case "train":
         synth.train({
           from: cue.at,

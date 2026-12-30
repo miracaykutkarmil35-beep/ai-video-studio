@@ -25,7 +25,8 @@
     "render3d",
     "nasa-sdo",
     "plate25d",
-    "visualisation"
+    "visualisation",
+    "stock-video"
   ],
   "providers": [
     {
@@ -71,10 +72,10 @@
     {
       "id": "stock-video",
       "medium": "footage",
-      "name": "Lisanslı stok video (Pexels, Pixabay)",
-      "available": false,
+      "name": "Lisanslı stok video (Pixabay)",
+      "available": true,
       "cost": "0 ₺",
-      "reason": "Ücretsiz API anahtarı ve ağ izni gerekir; ikisi de tanımlı değil."
+      "note": "Pixabay'in ücretsiz arama API'si ile bulunur; klipler scripts/studio/assets/build-clip.py ile dikey kesilir. Anahtar depoda tutulmaz. Yalnızca 'film' türünde ve yapay zekâ üretimi olmayan klipler seçilir; her klibin sayfası ve yükleyeni studio/assets/clips/ altındaki ayar dosyasına ve planın assets listesine yazılır. Kesilmiş klipler depoya eklenmez (Pixabay lisansı içeriğin tek başına dağıtılmasına izin vermez); ayar dosyalarından yeniden üretilir. Ekranda 'stok görüntü · temsilî' diye etiketlenir. Pexels ve Mixkit bu ortamdan açılamıyor (bot koruması)."
     },
     {
       "id": "generative-video",

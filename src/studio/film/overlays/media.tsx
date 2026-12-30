@@ -34,11 +34,14 @@ export const Clip: React.FC<{ readonly overlay: Of<"clip"> }> = ({
   const scale = sampleTrack(overlay.scale, t);
   const x = sampleTrack(overlay.x, t);
   const y = sampleTrack(overlay.y, t);
-  const from = Math.round(overlay.from * fps);
+  // The same frames the film shows this overlay on (from <= t < to). Rounding
+  // to the nearest frame instead left a black frame between two clips whose
+  // cut did not fall on a frame.
+  const from = Math.ceil(overlay.from * fps - 1e-6);
   return (
     <Sequence
       from={from}
-      durationInFrames={Math.max(1, Math.round(overlay.to * fps) - from)}
+      durationInFrames={Math.max(1, Math.ceil(overlay.to * fps - 1e-6) - from)}
       layout="none"
     >
       <OffthreadVideo

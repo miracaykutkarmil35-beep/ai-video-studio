@@ -127,6 +127,10 @@ export const openSession = async (
         imageFormat: "jpeg",
         jpegQuality: 96,
         concurrency: options.tabs ?? Math.max(1, Math.min(4, cpus().length)),
+        // Each part has its own video decoder, and by default each one may
+        // cache frames up to half of the machine's memory. A film cut from
+        // thirty clips then runs four of them out of memory together.
+        offthreadVideoCacheSizeInBytes: 768 * 1024 * 1024,
         puppeteerInstance: browser,
         browserExecutable,
         chromiumOptions,

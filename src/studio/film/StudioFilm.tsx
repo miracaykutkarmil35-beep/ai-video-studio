@@ -26,6 +26,7 @@ import {
   HookTitle,
   LocationTag,
   Outro,
+  Notice,
   Provenance,
   Stat,
   Veil,
@@ -97,6 +98,8 @@ const renderOverlay = (overlay: PlanOverlay, key: number) => {
       return <Birds key={key} overlay={overlay} />;
     case "motes":
       return <Motes key={key} overlay={overlay} />;
+    case "notice":
+      return <Notice key={key} overlay={overlay} />;
     case "provenance":
       return <Provenance key={key} overlay={overlay} />;
     case "endCard":

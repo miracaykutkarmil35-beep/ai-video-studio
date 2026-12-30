@@ -1,0 +1,45 @@
+{
+  "id": "maas-uclu",
+  "title": "Üç meslek, üç şerit: cerrah, işçiler, yönetici",
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "duration": 3.3,
+  "panes": [
+    {
+      "source": ".cache/clips/pixabay-238889.mp4",
+      "download": "https://cdn.pixabay.com/video/2024/10/29/238889_large.mp4",
+      "start": 8.0,
+      "centre": 0.62,
+      "zoom": 1.0,
+      "centreY": 0.0,
+      "share": 600,
+      "pixabayId": 238889,
+      "url": "https://pixabay.com/videos/id-238889/",
+      "credit": "u_n6e71ydbcv"
+    },
+    {
+      "source": ".cache/clips/pixabay-210321.mp4",
+      "download": "https://cdn.pixabay.com/video/2024/05/02/210321_large.mp4",
+      "start": 21.0,
+      "centre": 0.5,
+      "zoom": 1.0,
+      "centreY": 0.55,
+      "share": 325,
+      "pixabayId": 210321,
+      "url": "https://pixabay.com/videos/id-210321/",
+      "credit": "useche360"
+    },
+    {
+      "source": ".cache/clips/pixabay-66667.mp4",
+      "download": "https://cdn.pixabay.com/video/2021/03/01/66667-519813683_large.mp4",
+      "start": 8.5,
+      "centre": 0.74,
+      "zoom": 1.0,
+      "centreY": 0.2,
+      "share": 995,
+      "pixabayId": 66667,
+      "url": "https://pixabay.com/videos/id-66667/",
+      "credit": "ALLDI"
+    }
+  ]
+}

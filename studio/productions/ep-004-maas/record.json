@@ -1,0 +1,191 @@
+{
+  "id": "ep-004-maas",
+  "topicId": "ozel-maas",
+  "title": "Herkes aynı maaşı alsaydı?",
+  "category": "Ekonomi",
+  "episode": 4,
+  "status": "review",
+  "createdAt": "2026-12-30T21:43:46.014Z",
+  "updatedAt": "2026-12-30T22:32:40.356Z",
+  "history": [
+    {
+      "at": "2026-12-30T21:43:46.014Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T21:43:46.052Z",
+      "event": "Seslendirme hazır",
+      "detail": "20 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T21:44:22.134Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T21:50:23.358Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 353 sn"
+    },
+    {
+      "at": "2026-12-30T21:50:29.497Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 358 sn"
+    },
+    {
+      "at": "2026-12-30T21:50:34.526Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 364 sn"
+    },
+    {
+      "at": "2026-12-30T21:50:38.689Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 369 sn"
+    },
+    {
+      "at": "2026-12-30T21:50:59.361Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T21:53:01.118Z",
+      "event": "Üretim durdu",
+      "detail": "Otomatik kalite kontrol başarısız: Beklenmeyen sıçrama, 45. saniye: ses sürekliliği"
+    },
+    {
+      "at": "2026-12-30T22:09:22.748Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T22:09:22.791Z",
+      "event": "Seslendirme hazır",
+      "detail": "20 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T22:10:02.448Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T22:16:11.782Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 361 sn"
+    },
+    {
+      "at": "2026-12-30T22:16:16.803Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 366 sn"
+    },
+    {
+      "at": "2026-12-30T22:16:21.106Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 371 sn"
+    },
+    {
+      "at": "2026-12-30T22:16:26.068Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 375 sn"
+    },
+    {
+      "at": "2026-12-30T22:16:47.791Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T22:18:58.867Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "32 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T22:18:58.867Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T22:22:50.737Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T22:22:50.777Z",
+      "event": "Seslendirme hazır",
+      "detail": "20 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T22:23:32.424Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T22:29:58.848Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 375 sn"
+    },
+    {
+      "at": "2026-12-30T22:30:04.943Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 381 sn"
+    },
+    {
+      "at": "2026-12-30T22:30:09.170Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 387 sn"
+    },
+    {
+      "at": "2026-12-30T22:30:14.300Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 391 sn"
+    },
+    {
+      "at": "2026-12-30T22:30:35.801Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T22:32:40.356Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "33 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T22:32:40.356Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 0.2,
+    "scoreSeconds": 37.5,
+    "mixSeconds": 2.1,
+    "bundleSeconds": 2,
+    "segment2Seconds": 360.9,
+    "segment4Seconds": 366,
+    "segment1Seconds": 370.9,
+    "segment3Seconds": 375.2,
+    "renderSeconds": 380.2,
+    "secondsPerFrame": 0.211,
+    "joinSeconds": 3.8,
+    "coverSeconds": 1.2,
+    "qcSeconds": 129,
+    "totalSeconds": 575.3,
+    "megabytes": 64.5,
+    "rerenderSeconds": 396.6
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 33,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-04-maas.mp4",
+    "megabytes": 64.5
+  },
+  "cover": {
+    "file": "studio/productions/ep-004-maas/kapak.jpg"
+  },
+  "subtitles": {
+    "file": "studio/productions/ep-004-maas/altyazi.srt"
+  }
+}

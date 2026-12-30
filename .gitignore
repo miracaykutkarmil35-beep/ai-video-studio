@@ -10,3 +10,9 @@ out
 .cache
 .venv
 __pycache__
+
+# Stock clips cut from Pixabay footage. The Pixabay licence does not allow
+# passing the footage on by itself, so the cut files stay out of the public
+# repository; rebuild them from studio/assets/clips/*.json with
+# scripts/studio/assets/build-clip.py.
+public/studio/clips/maas-*.mp4

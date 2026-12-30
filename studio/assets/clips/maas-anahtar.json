@@ -1,0 +1,16 @@
+{
+  "id": "maas-anahtar",
+  "title": "Anahtar teslimi",
+  "url": "https://pixabay.com/videos/id-198888/",
+  "credit": "Roque_dg",
+  "pixabayId": 198888,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-198888.mp4",
+  "download": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_large.mp4",
+  "start": 4.3,
+  "duration": 1.8,
+  "centre": 0.55,
+  "zoom": 1,
+  "centreY": 0.5
+}

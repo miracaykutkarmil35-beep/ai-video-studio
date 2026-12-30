@@ -76,7 +76,8 @@ paralaks hiçbir yerde "gerçek video" olarak adlandırılmaz.
 | NASA SDO ham verisi (AWS açık veri kovası `gov-nasa-hdrl-data1`) | Kamu malı; "NASA/SDO" atfı | S3 listesi, anahtarsız | **Var**; 2. bölümdeki Güneş görüntüleri buradan |
 | NOAA GOES (SUVI Güneş, ABI Dünya), AWS `noaa-goes16` | Kamu malı | S3, anahtarsız | Var |
 | NASA SVS, Görüntü ve Video Kütüphanesi, Earth Observatory, ISS çekimleri | Telifsiz; NASA onayı ima edilemez, NASA amblemi kullanılamaz, tanınabilir kişiler için izin gerekebilir `[S]` | Var, anahtarsız | **Yok** (ağ izni gerekir) |
-| Pexels / Pixabay / Coverr | Ticari kullanım serbest; kişi ve logolar temizlenmemiş `[S]` | Ücretsiz anahtar | Yok |
+| Pixabay | Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz; kişi ve logolar için izin güvencesi yok `[S]` | Ücretsiz anahtar (depoda tutulmaz) | **Var** (Aralık 2026); 4. bölümün (maaş) görüntüleri buradan |
+| Pexels / Mixkit / Coverr | Ticari kullanım serbest; kişi ve logolar temizlenmemiş `[S]` | Pexels: ücretsiz anahtar | Yok; Pexels ve Mixkit siteleri bu ortamdan gelen isteklere bot koruması gösteriyor (denendi), Coverr denenmedi |
 | ESA | Yalnızca belirtilen içerikler CC BY-SA 3.0 IGO | — | Yok |
 
 Kullanılabilecek NASA içerikleri bulundu ama dosya bağlantıları

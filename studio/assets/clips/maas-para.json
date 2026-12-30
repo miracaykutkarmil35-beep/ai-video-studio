@@ -1,0 +1,16 @@
+{
+  "id": "maas-para",
+  "title": "Para sayan eller",
+  "url": "https://pixabay.com/videos/id-174007/",
+  "credit": "Amorn_mimi",
+  "pixabayId": 174007,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-174007.mp4",
+  "download": "https://cdn.pixabay.com/video/2023/07/31/174007-850361313_large.mp4",
+  "start": 0.3,
+  "duration": 2.8,
+  "centre": 0.5,
+  "zoom": 1,
+  "centreY": 0.5
+}

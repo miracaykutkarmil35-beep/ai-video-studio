@@ -346,6 +346,10 @@ test("the band and the city ambience are part of one continuous score", () => {
       { at: 2, type: "crowd", gain: 1, duration: 2, note: "" },
       { at: 3, type: "trambell", gain: 1, note: "" },
       { at: 3, type: "train", gain: 1, duration: 2, note: "" },
+      { at: 0.5, type: "notify", gain: 1, note: "" },
+      { at: 0.5, type: "monitor", gain: 1, duration: 2, note: "" },
+      { at: 2, type: "machine", gain: 1, duration: 2, note: "" },
+      { at: 4, type: "steps", gain: 1, duration: 1.5, note: "" },
     ],
   });
   const file = join(mkdtempSync(join(tmpdir(), "score-")), "score.wav");

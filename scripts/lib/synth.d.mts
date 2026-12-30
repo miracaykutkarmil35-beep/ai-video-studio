@@ -159,6 +159,26 @@ export function createSynth(options: { duration: number }): {
     seed?: number;
   }): void;
   tramBell(o: { at: number; gain: number } & Pan): void;
+  notify(o: { at: number; gain: number } & Pan): void;
+  monitor(
+    o: { from: number; to: number; gain: number; every?: number } & Pan,
+  ): void;
+  machine(o: {
+    from: number;
+    to: number;
+    gain: number;
+    seed?: number;
+    every?: number;
+  }): void;
+  steps(o: {
+    from: number;
+    to: number;
+    gain: number;
+    panFrom?: number;
+    panTo?: number;
+    seed?: number;
+    every?: number;
+  }): void;
   train(o: {
     from: number;
     to: number;

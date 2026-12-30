@@ -1,0 +1,16 @@
+{
+  "id": "maas-terzi",
+  "title": "Atölyesinde terzi",
+  "url": "https://pixabay.com/videos/id-206029/",
+  "credit": "Tailorcafe",
+  "pixabayId": 206029,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-206029.mp4",
+  "download": "https://cdn.pixabay.com/video/2024/03/29/206029_large.mp4",
+  "start": 6.0,
+  "duration": 2.1,
+  "centre": 0.5,
+  "zoom": 1,
+  "centreY": 0.5
+}

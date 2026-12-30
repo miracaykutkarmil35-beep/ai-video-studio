@@ -191,7 +191,7 @@ export const LocationTag: React.FC<{ readonly overlay: Of<"locationTag"> }> = ({
     <div
       style={{
         position: "absolute",
-        left: REELS_SAFE.left,
+        left: REELS_SAFE.left - (overlay.backing ? 22 : 0),
         top: overlay.y,
         opacity: 1 - exit,
         color: palette.ice,
@@ -199,6 +199,13 @@ export const LocationTag: React.FC<{ readonly overlay: Of<"locationTag"> }> = ({
         display: "flex",
         gap: 20,
         alignItems: "stretch",
+        ...(overlay.backing
+          ? {
+              padding: "18px 90px 20px 22px",
+              borderRadius: 14,
+              background: `linear-gradient(90deg, ${withAlpha(palette.night, 0.72 * enter)} 0%, ${withAlpha(palette.night, 0.6 * enter)} 62%, ${withAlpha(palette.night, 0)} 100%)`,
+            }
+          : {}),
       }}
     >
       <div
@@ -230,7 +237,7 @@ export const LocationTag: React.FC<{ readonly overlay: Of<"locationTag"> }> = ({
           <div
             style={{
               marginTop: 8,
-              fontSize: 27,
+              fontSize: overlay.detailSize,
               fontWeight: 520,
               letterSpacing: "0.08em",
               color: withAlpha(palette.ice, 0.82),
@@ -370,6 +377,82 @@ const PROVENANCE_LABEL = {
   render: "3B CANLANDIRMA",
   generated: "CANLANDIRMA",
 } as const;
+
+/**
+ * A phone notification arriving over the picture: a frosted card that drops
+ * in, settles and fades. The sender is generic on purpose.
+ */
+export const Notice: React.FC<{ readonly overlay: Of<"notice"> }> = ({
+  overlay,
+}) => {
+  const { t } = useFilm();
+  const { exit } = presence(t, overlay.from, overlay.to, 0.5, 0.35);
+  const drop = span(t, overlay.from, overlay.from + 0.55, EASE.outExpo);
+  if (t < overlay.from || t > overlay.to) {
+    return null;
+  }
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: overlay.x,
+        top: overlay.y,
+        width: overlay.width,
+        opacity: Math.min(1, drop * 1.6) * (1 - exit),
+        translate: `0 ${((1 - drop) * -70).toFixed(2)}px`,
+        scale: ((0.94 + 0.06 * drop) * overlay.size).toFixed(4),
+        transformOrigin: "0% 0%",
+        display: "flex",
+        gap: 26,
+        alignItems: "center",
+        padding: "26px 32px",
+        borderRadius: 40,
+        backgroundColor: "rgba(28, 30, 36, 0.74)",
+        backdropFilter: "blur(28px) saturate(1.4)",
+        border: "1px solid rgba(255, 255, 255, 0.14)",
+        boxShadow: "0 18px 50px rgba(0, 0, 0, 0.45)",
+        color: "#f4f4f6",
+      }}
+    >
+      <div
+        style={{
+          flex: "0 0 auto",
+          width: 86,
+          height: 86,
+          borderRadius: 22,
+          backgroundColor: "#1f7a4d",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          fontSize: 50,
+          fontWeight: 700,
+        }}
+      >
+        ₺
+      </div>
+      <div style={{ flex: "1 1 auto", minWidth: 0 }}>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            fontSize: 27,
+            letterSpacing: "0.06em",
+            opacity: 0.62,
+          }}
+        >
+          <span>{overlay.app.toLocaleUpperCase("tr")}</span>
+          <span>{overlay.when}</span>
+        </div>
+        <div style={{ fontSize: 39, fontWeight: 700, marginTop: 4 }}>
+          {overlay.title}
+        </div>
+        <div style={{ fontSize: 37, marginTop: 2, opacity: 0.92 }}>
+          {overlay.body}
+        </div>
+      </div>
+    </div>
+  );
+};
 
 /** What the viewer is looking at: footage, a visualisation, a render. */
 export const Provenance: React.FC<{ readonly overlay: Of<"provenance"> }> = ({
