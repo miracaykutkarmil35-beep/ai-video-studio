@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-gokdelen",
+  "title": "Boğaz kıyısında Dolmabahçe Camii ve arkasında yüksek bir kule (bugün)",
+  "source": ".cache/reference/osmanli/oi/c0af858b9e5b6c08.jpg",
+  "crop": [195, 0, 579, 683],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: David Leo Veksler (Flickr), \"view from a cruise up the Bosphorus\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/c0af858b9e5b6c08",
+  "url": "https://www.flickr.com/photos/heroiclife/7381358888",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/c0af858b9e5b6c08.jpg",
+  "credit": "David Leo Veksler (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

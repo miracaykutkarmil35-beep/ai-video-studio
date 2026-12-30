@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-gunbatimi",
+  "title": "Galata Köprüsü'nden gün batımı ve vapur (bugün)",
+  "source": ".cache/reference/osmanli/oi/6a812aeb86ee7d98.jpg",
+  "crop": [520, 0, 902, 680],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Jorge Láscar (Flickr), \"Galata Bridge showing typical Islamic patterns\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/6a812aeb86ee7d98",
+  "url": "https://www.flickr.com/photos/jlascar/8394982133",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/6a812aeb86ee7d98.jpg",
+  "credit": "Jorge Láscar (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

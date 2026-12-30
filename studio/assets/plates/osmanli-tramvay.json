@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-tramvay",
+  "title": "Cami önünden geçen elektrikli tramvay (bugün)",
+  "source": ".cache/reference/osmanli/oi/5ca182af423e4dea.jpg",
+  "crop": [96, 0, 672, 1024],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: np&djjewell (Flickr), \"Istanbul Tram\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/5ca182af423e4dea",
+  "url": "https://www.flickr.com/photos/10110263@N03/5677678938",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/5ca182af423e4dea.jpg",
+  "credit": "np&djjewell (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

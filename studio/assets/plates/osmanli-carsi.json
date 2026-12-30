@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-carsi",
+  "title": "Kapalıçarşı (bugün)",
+  "source": ".cache/reference/osmanli/oi/8f6503adecbca136.jpg",
+  "crop": [96, 0, 672, 1024],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Marc Smith (Flickr), \"Istanbul Grand Bazaar\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/8f6503adecbca136",
+  "url": "https://www.flickr.com/photos/marc_smith/4615410166",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/8f6503adecbca136.jpg",
+  "credit": "Marc Smith (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

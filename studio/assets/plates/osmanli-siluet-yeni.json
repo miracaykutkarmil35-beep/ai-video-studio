@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-siluet-yeni",
+  "title": "Galata Köprüsü'nden Süleymaniye ve eski şehir (bugün)",
+  "source": ".cache/reference/osmanli/oi/55907ac8eaebc058.jpg",
+  "crop": [172, 0, 604, 768],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: ccarlstead (Flickr), \"View from Galata Bridge\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/55907ac8eaebc058",
+  "url": "https://www.flickr.com/photos/cristic/227199354",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/55907ac8eaebc058.jpg",
+  "credit": "ccarlstead (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

@@ -119,12 +119,15 @@ def upscale(image: np.ndarray, tile: int = 128, pad: int = 12) -> np.ndarray:
             y0, x0 = max(0, y - pad), max(0, x - pad)
             y1, x1 = min(h, y + tile + pad), min(w, x + tile + pad)
             rgb = np.ascontiguousarray(image[y0:y1, x0:x1, ::-1]).astype(np.float32) / 255
-            # ncnn does not keep the array alive: clone it before it is freed.
-            mat = ncnn.Mat(np.ascontiguousarray(rgb.transpose(2, 0, 1))).clone()
+            # ncnn does not keep the array alive, and a temporary is freed
+            # before clone() can copy it: hold it until the tile is done.
+            planes = np.ascontiguousarray(rgb.transpose(2, 0, 1))
+            mat = ncnn.Mat(planes)
             extractor = net.create_extractor()
             extractor.input("data", mat)
             _, result = extractor.extract("output")
             piece = np.array(result).copy().transpose(1, 2, 0)
+            del extractor, mat, planes
             ty, tx = (y - y0) * 4, (x - x0) * 4
             th, tw = (min(h, y + tile) - y) * 4, (min(w, x + tile) - x) * 4
             out[y * 4 : y * 4 + th, x * 4 : x * 4 + tw] = piece[ty : ty + th, tx : tx + tw]

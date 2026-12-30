@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-bulut",
+  "title": "Galata Kulesi'nden bulutlu İstanbul (bugün)",
+  "source": ".cache/reference/osmanli/oi/5a6cfcba81dc9a97.jpg",
+  "crop": [320, 0, 704, 683],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Jorge Gobbi (Flickr), \"Vista de Estambul desde la Torre Galata\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/5a6cfcba81dc9a97",
+  "url": "https://www.flickr.com/photos/morrissey/8356486141",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/5a6cfcba81dc9a97.jpg",
+  "credit": "Jorge Gobbi (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

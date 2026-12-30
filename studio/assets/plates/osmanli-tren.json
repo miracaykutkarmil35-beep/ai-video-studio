@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-tren",
+  "title": "Hızlı tren, Milano Centrale garı (temsilî; İstanbul değildir)",
+  "source": ".cache/reference/osmanli/oi/87b61e2207ffd388.jpg",
+  "crop": [585, 0, 944, 638],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Phillip Capper (Flickr), \"TGV arrives at Milan from Paris, 27 Sept. 2009\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/87b61e2207ffd388",
+  "url": "https://www.flickr.com/photos/flissphil/3978677621",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/87b61e2207ffd388.jpg",
+  "credit": "Phillip Capper (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

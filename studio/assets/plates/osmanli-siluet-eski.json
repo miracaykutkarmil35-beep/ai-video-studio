@@ -1,0 +1,12 @@
+{
+  "id": "osmanli-siluet-eski",
+  "title": "Köprüden eski şehir ve Süleymaniye (fotokrom, y. 1890-1900)",
+  "source": ".cache/reference/osmanli/loc/06068.tif",
+  "crop": [280, 40, 1568, 2330],
+  "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection",
+  "reference": "LC-DIG-ppmsc-06068",
+  "url": "https://www.loc.gov/pictures/item/2001699433/",
+  "licence": "No known restrictions on reproduction (kamu malı sayılır)",
+  "note": "Arşiv taraması; kaynak dosya depoda tutulmaz, yukarıdaki adresten indirilir (master TIFF). Yalnızca dikey kadraj kesildi; görüntü yeniden boyanmadı.",
+  "depthBlur": 12
+}

@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-kopru-bugun",
+  "title": "Kapalı havada Galata Köprüsü ve Yeni Cami (bugün)",
+  "source": ".cache/reference/osmanli/oi/ce8c212eacba12d8.jpg",
+  "crop": [200, 0, 583, 681],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Minamie's Photo (Flickr), \"Galata, Istanbul, Turkey\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/ce8c212eacba12d8",
+  "url": "https://www.flickr.com/photos/minamie/4198038564",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/ce8c212eacba12d8.jpg",
+  "credit": "Minamie's Photo (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}
