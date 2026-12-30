@@ -48,7 +48,11 @@ export const Header: React.FC<{ readonly timing: NarrationTiming }> = ({
     const claim = line?.claim ?? "hypothetical";
     return {
       at: timed.startMs - 250,
-      label: CLAIM_LABEL[claim],
+      // A fact in a history film is a historical record, not a measurement.
+      label:
+        claim === "fact" && plan.topic.category === "Tarih"
+          ? "TARİHSEL GERÇEK"
+          : CLAIM_LABEL[claim],
       claim,
       source:
         claim === "fact" || claim === "hypothesis" ? source?.short : undefined,
@@ -348,7 +352,9 @@ export const CoverTitle: React.FC = () => {
               key={i}
               style={{
                 color:
-                  i === plan.publish.coverTitle.length - 2
+                  i ===
+                  (plan.publish.coverAccent ??
+                    plan.publish.coverTitle.length - 2)
                     ? palette.accent
                     : undefined,
               }}

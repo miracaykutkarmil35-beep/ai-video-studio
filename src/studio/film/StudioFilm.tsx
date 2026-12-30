@@ -19,7 +19,7 @@ import { FilmProvider, type Film } from "./context";
 import { AnchorLabel, LatitudeBand, OrbitCircle } from "./overlays/anchored";
 import { Foreground } from "./overlays/Foreground";
 import { RingParticles } from "./overlays/RingParticles";
-import { Birds, Clip, DepthPlate } from "./overlays/media";
+import { Birds, Clip, DepthPlate, Motes } from "./overlays/media";
 import { FieldLines, Satellites, SolarWind } from "./overlays/space";
 import {
   EndCard,
@@ -58,6 +58,7 @@ const WORLD_LAYERS = new Set<PlanOverlay["type"]>([
   "clip",
   "plate",
   "birds",
+  "motes",
 ]);
 
 const renderOverlay = (overlay: PlanOverlay, key: number) => {
@@ -94,6 +95,8 @@ const renderOverlay = (overlay: PlanOverlay, key: number) => {
       return <DepthPlate key={key} overlay={overlay} />;
     case "birds":
       return <Birds key={key} overlay={overlay} />;
+    case "motes":
+      return <Motes key={key} overlay={overlay} />;
     case "provenance":
       return <Provenance key={key} overlay={overlay} />;
     case "endCard":
@@ -141,12 +144,14 @@ export const StudioFilm: React.FC<StudioFilmProps> = ({
     <AbsoluteFill style={{ backgroundColor: "#000", fontFamily: FONT_STACK }}>
       <FontGate>
         <FilmProvider value={film}>
-          <WorldStage
-            state={world}
-            width={width}
-            height={height}
-            ringSeed={plan.world.ringSeed}
-          />
+          {plan.world.stage === "none" ? null : (
+            <WorldStage
+              state={world}
+              width={width}
+              height={height}
+              ringSeed={plan.world.ringSeed}
+            />
+          )}
           {active
             .filter(({ overlay }) => WORLD_LAYERS.has(overlay.type))
             .map(({ overlay, index }) => renderOverlay(overlay, index))}

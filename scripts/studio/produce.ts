@@ -42,6 +42,7 @@ import { standardProblems } from "./lib/standards";
 import { mixFilm } from "./mix";
 import { runQc } from "./qc";
 import { writeScore } from "./score";
+import { writeSubtitles } from "./subtitles";
 
 const args = process.argv.slice(2);
 const id = args[0];
@@ -68,6 +69,7 @@ export type ProductionRecord = {
   updatedAt: string;
   video?: { file: string; megabytes: number; url?: string };
   cover?: { file: string; url?: string };
+  subtitles?: { file: string };
   metrics?: Record<string, number>;
   qc?: { automated: string; pass: number; warn: number; fail: number };
   history: RecordEvent[];
@@ -446,6 +448,10 @@ const main = async () => {
     megabytes: metrics.megabytes,
   };
   record.cover = { file: path.relative(ROOT, paths.cover) };
+  // The same captions as a separate file, for platforms that take one.
+  record.subtitles = {
+    file: path.relative(ROOT, writeSubtitles(id).file),
+  };
   if (qc.automated !== "pass") {
     const failed = qc.checks
       .filter((c) => c.status === "fail")

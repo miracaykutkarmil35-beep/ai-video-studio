@@ -20,6 +20,8 @@ import {
 import { conform } from "./conform";
 import { loadNarration, loadPlan } from "./lib/production";
 import { standardProblems } from "./lib/standards";
+import { toSrt } from "./subtitles";
+import { masterFilmPlanSchema } from "../../src/studio/plan/schema";
 
 const automation: Automation = {
   ...loadAutomation(),
@@ -257,6 +259,57 @@ test("a supplied recording is placed as recorded", () => {
         (ends.get(page.lineId)?.endMs ?? 0) + 1,
     );
   }
+});
+
+test("the subtitle file follows the measured captions", () => {
+  const narration = loadNarration("ep-002-manyetik-kalkan-v2");
+  assert.ok(narration);
+  const cues = toSrt(narration).trim().split("\n\n");
+  assert.equal(cues.length, narration.pages.length);
+  const toMs = (stamp: string) => {
+    const [h, m, rest] = stamp.split(":");
+    const [sec, ms] = rest.split(",");
+    return (
+      ((Number(h) * 60 + Number(m)) * 60 + Number(sec)) * 1000 + Number(ms)
+    );
+  };
+  let previousEnd = 0;
+  cues.forEach((cue, i) => {
+    const [index, times, text] = cue.split("\n");
+    assert.equal(Number(index), i + 1);
+    const [from, to] = times.split(" --> ").map(toMs);
+    assert.equal(from, Math.round(narration.pages[i].startMs));
+    assert.ok(to > from && from >= previousEnd);
+    assert.equal(text, narration.pages[i].text);
+    previousEnd = to;
+  });
+});
+
+test("a film made of plates alone needs no planet", () => {
+  const base = loadPlan("ep-002-manyetik-kalkan-v2");
+  assert.equal(base.world.stage, "earth");
+  const plan = masterFilmPlanSchema.parse({
+    ...base,
+    world: { ...base.world, stage: "none" },
+    overlays: [
+      {
+        type: "plate",
+        from: 0,
+        to: 60,
+        image: "studio/plates/a.jpg",
+        depth: "studio/plates/a-depth.png",
+        opacity: [[0, 1]],
+        zoom: [[0, 1]],
+        panX: [[0, 0]],
+        panY: [[0, 0]],
+      },
+    ],
+  });
+  const plate = plan.overlays[0];
+  assert.ok(plate.type === "plate");
+  // Older plans keep the drawing they were made with.
+  assert.equal(plate.depthMode, "displace");
+  assert.equal(plate.background, undefined);
 });
 
 console.log(`${passed} tests passed`);

@@ -1,0 +1,3090 @@
+{
+  "version": 1,
+  "standard": 2,
+  "id": "ep-002-roma",
+  "series": {
+    "name": "YA ŞÖYLE OLSAYDI?",
+    "episode": 2
+  },
+  "topic": {
+    "id": "t-132",
+    "category": "Tarih",
+    "question": "Roma İmparatorluğu hiç yıkılmasaydı?"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 60,
+    "renderSegments": 4
+  },
+  "research": {
+    "notes": [
+      "476 bir 'yıkılış günü' değil, geleneksel bir tarihtir: Batı'da imparatorluk on yıllardır çözülüyordu. Bu yüzden anlatımda 'kabul edilir' denir.",
+      "Doğu Roma'ya bugün çoğunlukla Bizans denir; kendilerini Romalı sayarlardı. 1453, Konstantinopolis'in (İstanbul) fethidir.",
+      "476 ve 1453 dışındaki her şey varsayımdır ve anlatımda 'belki', '-ebilirdi' ile söylenir; ekranda 'VARSAYIMSAL SENARYO' etiketi görünür.",
+      "Roman dilleri Latinceden doğdu (gerçek); imparatorluk sürseydi doğmayacakları ise varsayımdır: diller tek bir devlet içinde de değişir.",
+      "Kölelik ve fetih Roma tarihinin belgelenmiş parçasıdır; film bunu imparatorluğu yüceltmemek için söyler.",
+      "Kaynaklar arama sonuçları üzerinden doğrulandı (30 Aralık 2026). Wikipedia yalnızca Senato'nun 476'dan sonraki varlığı için, ikincil kaynak olarak kullanıldı.",
+      "Seslendirme metni kanal sahibinin ElevenLabs'te kaydettiği metindir; ses hızlandırılmaz, yavaşlatılmaz."
+    ],
+    "sources": [
+      {
+        "id": "ebsco-476",
+        "title": "Last Roman Emperor Is Deposed",
+        "publisher": "EBSCO Research Starters (History)",
+        "url": "https://www.ebsco.com/research-starters/history/last-roman-emperor-deposed",
+        "accessed": "2026-12-30",
+        "short": "EBSCO"
+      },
+      {
+        "id": "whe-1453",
+        "title": "1453: The Fall of Constantinople",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/",
+        "accessed": "2026-12-30",
+        "short": "World History Enc."
+      },
+      {
+        "id": "ebsco-1453",
+        "title": "Fall of Constantinople",
+        "publisher": "EBSCO Research Starters (History)",
+        "url": "https://www.ebsco.com/research-starters/history/fall-constantinople",
+        "accessed": "2026-12-30",
+        "short": "EBSCO"
+      },
+      {
+        "id": "whe-roads",
+        "title": "Roman Roads",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/article/758/roman-roads/",
+        "accessed": "2026-12-30",
+        "short": "World History Enc."
+      },
+      {
+        "id": "uga-romance",
+        "title": "What are Romance Languages?",
+        "publisher": "University of Georgia, Department of Romance Languages",
+        "url": "https://rom.uga.edu/what-are-romance-languages",
+        "accessed": "2026-12-30",
+        "short": "Univ. of Georgia"
+      },
+      {
+        "id": "scheidel-2005",
+        "title": "Human Mobility in Roman Italy, II: The Slave Population",
+        "publisher": "Journal of Roman Studies 95 (W. Scheidel), Cambridge University Press",
+        "url": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/human-mobility-in-roman-italy-ii-the-slave-population/72D80C5839817A1F4C456A33C9F62E7A",
+        "accessed": "2026-12-30",
+        "short": "J. Roman Studies 2005"
+      },
+      {
+        "id": "wiki-senate",
+        "title": "Roman Senate",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman_Senate",
+        "accessed": "2026-12-30",
+        "short": "Wikipedia"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-476",
+        "text": "Batı Roma'nın son imparatoru sayılan Romulus Augustulus, 4 Eylül 476'da Germen komutan Odoacer tarafından tahttan indirildi. Odoacer yerine bir imparator ilan etmedi; bu yüzden 476, Batı Roma İmparatorluğu'nun geleneksel bitiş tarihi kabul edilir. İmparatorluk o tarihte zaten yıllardır fiilen dağılmıştı ve bazı tarihçiler son meşru imparator olarak Julius Nepos'u sayar.",
+        "sourceIds": [
+          "ebsco-476"
+        ]
+      },
+      {
+        "id": "f-1453",
+        "text": "Doğu Roma (Bizans) İmparatorluğu, başkenti Konstantinopolis'in 29 Mayıs 1453'te II. Mehmed komutasındaki Osmanlı ordusu tarafından alınmasıyla sona erdi.",
+        "sourceIds": [
+          "whe-1453",
+          "ebsco-1453"
+        ]
+      },
+      {
+        "id": "f-roads",
+        "text": "Romalılar imparatorluğu birbirine bağlayan geniş bir taş yol ağı kurdu; ilk büyük yol olan Via Appia'nın yapımına MÖ 312'de başlandı.",
+        "sourceIds": [
+          "whe-roads"
+        ]
+      },
+      {
+        "id": "f-romance",
+        "text": "Fransızca, İspanyolca, İtalyanca, Portekizce ve Rumence gibi Roman dilleri, Roma eyaletlerinde konuşulan halk Latincesinden zamanla ayrışarak doğdu.",
+        "sourceIds": [
+          "uga-romance"
+        ]
+      },
+      {
+        "id": "f-slavery",
+        "text": "Roma toplumu ve ekonomisi büyük ölçüde köle emeğine dayanıyordu ve imparatorluk fetihlerle büyüdü. Scheidel, Roma İtalyası'ndaki köle sayısının bir buçuk milyonu aşmadığını, bunun için MÖ son iki yüzyılda iki ila dört milyon kölenin getirildiğini hesaplar.",
+        "sourceIds": [
+          "scheidel-2005"
+        ]
+      },
+      {
+        "id": "f-senate",
+        "text": "Roma Senatosu, 476'dan sonra da Odoacer ve Ostrogot yönetimi altında toplanmayı sürdürdü; bilinen son resmî işlemi 603 yılına aittir.",
+        "sourceIds": [
+          "wiki-senate"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "id": "i-walk",
+        "text": "Açılış, izleyiciyi antik bir Roma sokağında hayal ettirir. Görüntü yapay zekâ üretimi bir canlandırmadır; belirli bir yılı ya da sokağı belgelemez.",
+        "basis": "Kurgu; tarihsel iddia içermez."
+      },
+      {
+        "id": "i-city",
+        "text": "İmparatorluk bugüne kadar sürseydi başkentinde antik yapıların çevresinde modern caddeler ve yüksek binalar olabilirdi.",
+        "basis": "Tümüyle varsayım. Hiçbir kaynak bunu öngöremez; anlatımda 'belki' denir."
+      },
+      {
+        "id": "i-roads",
+        "text": "Roma yol ağı, modern bir ulaşım ağının (hızlı tren hatları) temeli olabilirdi.",
+        "basis": "f-roads; yol ağı gerçektir, modern trene dönüşmesi varsayımdır. 'Dönüşebilirdi' denir."
+      },
+      {
+        "id": "i-senate",
+        "text": "Senato bugün de toplanıyor olabilirdi.",
+        "basis": "f-senate; kurum 476'dan sonra da bir süre yaşadı. Bugüne kadar sürmesi varsayımdır; yönetim biçimi hakkında kesin bir şey söylenmez."
+      },
+      {
+        "id": "i-latin",
+        "text": "Latince yaşayan bir dünya dili olarak kalabilir, Roman dilleri ayrı diller olarak ortaya çıkmayabilirdi.",
+        "basis": "f-romance; Roman dilleri imparatorluğun batıda dağılmasından sonraki yüzyıllarda ayrıştı. Diller tek bir devlet içinde de değişir; bu yüzden 'belki' denir."
+      },
+      {
+        "id": "i-caution",
+        "text": "İmparatorluğun sürmesi kendiliğinden daha gelişmiş ya da daha özgür bir dünya anlamına gelmez.",
+        "basis": "f-slavery; Roma köleliğe ve fethe dayanan bir imparatorluktu. Bu bir değerlendirmedir, öngörü değildir."
+      },
+      {
+        "id": "i-reflect",
+        "text": "Alternatif tarih düşünmek, bugünün neden böyle olduğunu anlamaya yardım eder.",
+        "basis": "Kapanış düşüncesi; tarihsel iddia içermez."
+      }
+    ]
+  },
+  "script": {
+    "logline": "Roma hiç yıkılmasaydı? İki kesin tarih, sonra bir düşünce deneyi: modern bir Roma nasıl görünürdü - ve bu gerçekten daha iyi bir dünya olur muydu?",
+    "arc": "Yedi sahne, tek zaman çizelgesi. 1) Sokak: kalabalığın içinde yürüyüş ve soru. 2) Tarihsel gerçek: 476 ve 1453. 3) Varsayım başlar: antik Kolezyum modern şehre dönüşür. 4) Ulaşım: Roma yollarından tren hatlarına. 5) Senato ve Latince. 6) Madalyonun öbür yüzü: kölelik ve fetih. 7) Gün batımı ve kapanış sorusu."
+  },
+  "narration": {
+    "language": "tr",
+    "voice": "elevenlabs-atakan",
+    "direction": "Kalıcı anlatıcı: ElevenLabs'teki Atakan sesi; kayıt kanal sahibinden gelir ve olduğu gibi kullanılır. Tok, doğal, güven veren belgesel anlatımı. Tarihsel gerçek cümleleri düz ve net, varsayım cümleleri kesinlik tonu olmadan okunur.",
+    "lines": [
+      {
+        "id": "n01",
+        "at": 0.5,
+        "scene": "s1-sokak",
+        "pages": [
+          "Antik Roma sokaklarında",
+          "yürüdüğünü düşün."
+        ],
+        "emphasis": [
+          "Roma"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-walk"
+        ]
+      },
+      {
+        "id": "n02",
+        "at": 0.5,
+        "scene": "s1-sokak",
+        "pages": [
+          "Çevrende togalar, lejyonerler,",
+          "mermer sütunlar."
+        ],
+        "emphasis": [
+          "togalar,",
+          "lejyonerler,"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-walk"
+        ]
+      },
+      {
+        "id": "n03",
+        "at": 0.5,
+        "scene": "s1-sokak",
+        "pages": [
+          "Ya bu imparatorluk",
+          "hiç yıkılmasaydı?"
+        ],
+        "emphasis": [
+          "yıkılmasaydı?"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n04",
+        "at": 8.6,
+        "scene": "s2-antik",
+        "pages": [
+          "Tarihsel gerçek şu:",
+          "Batı Roma'nın sonu,",
+          "476 yılı kabul edilir."
+        ],
+        "emphasis": [
+          "476"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-476"
+        ],
+        "spoken": "Tarihsel gerçek şu: Batı Roma'nın sonu, dört yüz yetmiş altı yılı kabul edilir."
+      },
+      {
+        "id": "n05",
+        "at": 8.6,
+        "scene": "s2-antik",
+        "pages": [
+          "Doğu Roma ise 1453'te,",
+          "İstanbul'un fethiyle sona erdi."
+        ],
+        "emphasis": [
+          "1453'te,"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-1453"
+        ],
+        "spoken": "Doğu Roma ise bin dört yüz elli üçte, İstanbul'un fethiyle sona erdi."
+      },
+      {
+        "id": "n06",
+        "at": 17.6,
+        "scene": "s3-modern",
+        "pages": [
+          "Buradan sonrası varsayım."
+        ],
+        "emphasis": [
+          "varsayım."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-city"
+        ]
+      },
+      {
+        "id": "n07",
+        "at": 17.6,
+        "scene": "s3-modern",
+        "pages": [
+          "İmparatorluk ayakta kalsaydı,",
+          "Kolezyum'un çevresinde",
+          "belki geniş caddeler",
+          "ve cam kuleler yükselirdi."
+        ],
+        "emphasis": [
+          "caddeler",
+          "kuleler"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-city"
+        ]
+      },
+      {
+        "id": "n08",
+        "at": 25.4,
+        "scene": "s4-tren",
+        "pages": [
+          "Ünlü Roma yolları,",
+          "hızlı tren hatlarına dönüşebilirdi."
+        ],
+        "emphasis": [
+          "tren"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-roads",
+          "f-roads"
+        ]
+      },
+      {
+        "id": "n09",
+        "at": 25.4,
+        "scene": "s4-tren",
+        "pages": [
+          "Trenler, mermer kemerlerin",
+          "arasından geçerdi."
+        ],
+        "emphasis": [
+          "kemerlerin"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-roads"
+        ]
+      },
+      {
+        "id": "n10",
+        "at": 31.9,
+        "scene": "s5-senato",
+        "pages": [
+          "Senato belki hâlâ toplanırdı."
+        ],
+        "emphasis": [
+          "Senato"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-senate",
+          "f-senate"
+        ]
+      },
+      {
+        "id": "n11",
+        "at": 31.9,
+        "scene": "s5-senato",
+        "pages": [
+          "Latince, yaşayan bir dünya dili",
+          "olabilirdi."
+        ],
+        "emphasis": [
+          "Latince,"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-latin",
+          "f-romance"
+        ]
+      },
+      {
+        "id": "n12",
+        "at": 31.9,
+        "scene": "s5-senato",
+        "pages": [
+          "Fransızca, İspanyolca ve İtalyanca",
+          "belki hiç doğmazdı."
+        ],
+        "emphasis": [
+          "doğmazdı."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-latin",
+          "f-romance"
+        ]
+      },
+      {
+        "id": "n13",
+        "at": 41.3,
+        "scene": "s6-golge",
+        "pages": [
+          "Ama süren bir imparatorluk,",
+          "daha gelişmiş ya da daha özgür",
+          "bir dünya demek değildir."
+        ],
+        "emphasis": [
+          "özgür"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-caution",
+          "f-slavery"
+        ]
+      },
+      {
+        "id": "n14",
+        "at": 41.3,
+        "scene": "s6-golge",
+        "pages": [
+          "Roma, aynı zamanda",
+          "köleliğin ve fetihlerin",
+          "imparatorluğuydu."
+        ],
+        "emphasis": [
+          "köleliğin",
+          "fetihlerin"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-slavery"
+        ]
+      },
+      {
+        "id": "n15",
+        "at": 50.6,
+        "scene": "s7-gunbatimi",
+        "pages": [
+          "Tarih tek bir yoldan yürüdü."
+        ],
+        "emphasis": [
+          "Tarih"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-476",
+          "f-1453"
+        ]
+      },
+      {
+        "id": "n16",
+        "at": 50.6,
+        "scene": "s7-gunbatimi",
+        "pages": [
+          "Diğer yolları hayal etmek ise",
+          "bugünü anlamamıza yardım eder."
+        ],
+        "emphasis": [
+          "bugünü"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-reflect"
+        ]
+      }
+    ]
+  },
+  "visualBible": {
+    "realism": "Fotogerçekçi sinematik belgesel görünümü. Bütün sahneler kanal sahibinin verdiği yapay zekâ üretimi görsellerden gelir ve ekranda 'CANLANDIRMA · yapay zekâ görseli' diye etiketlenir. Çizgi film, ikon, vektör grafik yoktur.",
+    "cinematography": "Her görüntü derinlik haritasıyla hareket ettirilen bir katmandır: kamera ileri gider, yana kayar, yükselir; yakın nesneler uzaktakilerden farklı hareket eder. Yalnızca yakınlaştırma kullanılmaz. Geçişler yavaş çözülmedir ve bir nedene bağlıdır (yükseliş, Kolezyum eşleşmesi, ışık değişimi).",
+    "lens": "Sokakta ve salonda sığ alan derinliği (ön ya da arka yumuşak); havadan görüntülerde her şey net.",
+    "lighting": "Sıcak Akdeniz güneşi; 'ama' bölümünde kapalı gökyüzü, kapanışta gün batımı. Işık hüzmeleri ve pus derinliğe göre çizilir.",
+    "grade": "Mermer beyazı, kiremit, koyu kırmızı sancaklar ve altın. Vurgu rengi serinin amber tonudur. Bütün katmanlar aynı gren ve vinyetten geçer.",
+    "grain": 0.22,
+    "vignette": 0.42,
+    "atmosphere": "Görkemli ama sakin; kapanışta düşündüren bir durgunluk.",
+    "motionLanguage": "İleri gidiş = içine girmek; yükseliş = büyük resim; yana kayış = gözlem; geri çekilme = mesafe almak. İnsanlar ve araçlar hareket etmez: hareket kameradan, derinlikten, gökyüzünden, pustan, tozdan, kumaştan ve sudan gelir.",
+    "palette": {
+      "night": "#050B1A",
+      "ice": "#EEF3FB",
+      "muted": "#8FA3BF",
+      "accent": "#F5C26B",
+      "accentDeep": "#E08A3C",
+      "cool": "#8EC5FF"
+    },
+    "typography": {
+      "family": "Inter Variable (SIL OFL), depoda gömülü",
+      "rules": [
+        "Başlıklar 740-760 ağırlık, sıkı harf aralığı; etiketler büyük harf, geniş harf aralığı.",
+        "Her yazı Reels güvenli alanının içinde: üstte 270, altta 672, yanlarda 90 piksel boşluk.",
+        "Ekrandaki her sayı kaynağıyla aynı anda görünür.",
+        "Altyazı en çok iki satır; sığmazsa punto küçülür, taşmaz."
+      ]
+    },
+    "characters": [
+      {
+        "id": "crowd",
+        "design": "Kalabalıklar arkadan ya da uzaktan görünür; tanınabilir kişi yoktur."
+      }
+    ],
+    "locations": [
+      {
+        "id": "rome-ancient",
+        "name": "Antik Roma",
+        "properties": "Mermer sütunlar, kırmızı sancaklar, kiremit çatılar, Kolezyum."
+      },
+      {
+        "id": "rome-alt",
+        "name": "Alternatif modern Roma",
+        "properties": "Aynı yapılar; çevrelerinde tramvay, tren, geniş caddeler ve cam kuleler. Varsayımsaldır."
+      }
+    ],
+    "rules": [
+      "Yapay zekâ görselleri ekranda etiketlenir; gerçek fotoğraf ya da belgesel görüntüsü gibi sunulmaz.",
+      "Tarihsel gerçek (476, 1453) ile varsayım ekranda ayrı etiketlenir.",
+      "Kolajların tamamı ekrana gelmez; her panel ayrı kullanılır.",
+      "İnsanların ya da araçların yürüdüğü, ilerlediği izlenimi veren sahte hareket eklenmez.",
+      "Vurgu rengi yalnızca anlam taşıyan öğelerde kullanılır."
+    ],
+    "consistency": "Görseller farklı yapay zekâ üretimlerinden geldiği için aynı yapı sahneden sahneye birebir aynı değildir (örneğin Kolezyum'un çevresi). Ortak ışık, renk düzeni, pus, gren ve yazı düzeni bunları tek filmde tutar. Üretken video modeli kullanılmadı."
+  },
+  "world": {
+    "stage": "none",
+    "ringSeed": "roma",
+    "camera": {
+      "takes": [
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 0,
+              "lat": 41.9,
+              "lon": 12.5,
+              "alt": 3,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": 0
+              },
+              "fov": 40
+            }
+          ]
+        }
+      ]
+    },
+    "tracks": {
+      "sunLat": [
+        [
+          0,
+          10
+        ]
+      ],
+      "sunLon": [
+        [
+          0,
+          40
+        ]
+      ],
+      "ringInner": [
+        [
+          0,
+          1.25
+        ]
+      ],
+      "ringOuter": [
+        [
+          0,
+          2.35
+        ]
+      ],
+      "ringOpacity": [
+        [
+          0,
+          0
+        ]
+      ],
+      "skin": [
+        [
+          0,
+          0
+        ]
+      ],
+      "air": [
+        [
+          0,
+          1
+        ]
+      ],
+      "scaleHeight": [
+        [
+          0,
+          0.003
+        ]
+      ],
+      "exposure": [
+        [
+          0,
+          0.6
+        ]
+      ],
+      "nightLights": [
+        [
+          0,
+          1
+        ]
+      ],
+      "clouds": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stars": [
+        [
+          0,
+          1
+        ]
+      ],
+      "warmth": [
+        [
+          0,
+          0
+        ]
+      ],
+      "contrast": [
+        [
+          0,
+          1
+        ]
+      ],
+      "saturation": [
+        [
+          0,
+          1
+        ]
+      ],
+      "moonLat": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonLon": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonDistance": [
+        [
+          0,
+          60
+        ]
+      ],
+      "moonRadius": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1-sokak",
+      "from": 0,
+      "to": 8.88,
+      "role": "hook",
+      "title": "Antik Roma sokakları",
+      "purpose": "İzleyiciyi kalabalığın içine koymak ve soruyu sormak.",
+      "shot": "Kalabalık bir Roma sokağı: lejyonerler, togalılar, kırmızı sancaklar; uzakta tapınak ve Kolezyum.",
+      "motion": "Derinlik haritasıyla ileri doğru kamera gidişi: yakındaki insanlar uzaktakilerden hızlı büyür. Soru sorulurken odak yakından uzağa, Kolezyum'a kayar. İnsanlar yürümez; fotoğraf katmanıdır.",
+      "transitionIn": {
+        "type": "opening",
+        "motivation": "Film sokakta başlar."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s2-antik",
+      "from": 8.88,
+      "to": 18.4,
+      "role": "premise",
+      "title": "Tarihsel gerçek",
+      "purpose": "İki kesin tarihi vermek: 476 ve 1453.",
+      "shot": "Antik Roma'nın havadan görünümü; Kolezyum ve forum.",
+      "motion": "Havadan yana kayış ve ağır alçalma; pus ve kuş sürüsü ayrıca canlandırılır.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Sokaktan yukarı: 'Tarihsel gerçek şu' derken şehir bütünüyle görünür.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s3-modern",
+      "from": 18.4,
+      "to": 26.06,
+      "role": "explanation",
+      "title": "Alternatif modern Roma",
+      "purpose": "Varsayımın başladığını göstermek: aynı şehir, bugünün araçlarıyla.",
+      "shot": "Kolezyum'un çevresinde tramvay, geniş caddeler ve cam kuleler.",
+      "motion": "Antik Kolezyum'dan modern Kolezyum'a ışıkla eşleşen yavaş geçiş; sonra cadde boyunca ileri gidiş.",
+      "transitionIn": {
+        "type": "graphicMatch",
+        "motivation": "Kolezyum iki görüntüde de kadrajda: 'Buradan sonrası varsayım' sözüyle aynı yapı başka bir çağda görünür.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s4-tren",
+      "from": 26.06,
+      "to": 32.58,
+      "role": "consequences",
+      "title": "Ulaşım",
+      "purpose": "Roma yollarının bir tren ağına dönüşmüş halini hayal ettirmek.",
+      "shot": "Sütunlu yolların ve kemerlerin yanından geçen hızlı trenler.",
+      "motion": "Trenin yönünün tersine yana kayış ve kemerlerden kubbeye yükseliş. Tren hareket etmez; hareket kameradandır.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Caddeden raylara: aynı şehir, aynı ışık."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s5-senato",
+      "from": 32.58,
+      "to": 41.4,
+      "role": "consequences",
+      "title": "Senato ve dil",
+      "purpose": "Yönetim ve dil üzerine varsayımları göstermek.",
+      "shot": "Mermer salonda takım elbiseli senatörler; kartal, defne çelengi ve heykeller.",
+      "motion": "Kürsüye doğru ağır ileri gidiş, sonra sıraların arkasından yana kayış; ön sıra yumuşak, kürsü net.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Dışarıdan içeri: sancaklar iki görüntüyü bağlar."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s6-golge",
+      "from": 41.4,
+      "to": 50.7,
+      "role": "insight",
+      "title": "Madalyonun öbür yüzü",
+      "purpose": "Süren bir imparatorluğun daha iyi bir dünya demek olmadığını söylemek.",
+      "shot": "Kapalı bir gökyüzü altında Kolezyum ve cadde; ıslak sokakta nöbet tutan lejyonerler.",
+      "motion": "Ağır geri çekilme, sonra askerlere doğru alçak bir yaklaşma. Renkler soğur.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "'Ama' sözüyle ışık değişir: güneşli salondan kapalı gökyüzüne.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s7-gunbatimi",
+      "from": 50.7,
+      "to": 60,
+      "role": "question",
+      "title": "Gün batımı",
+      "purpose": "Filmi sakin ve düşündüren bir görüntüyle kapatmak.",
+      "shot": "Gün batımında alternatif Roma: kubbeler, Tiber ve köprüler.",
+      "motion": "Şehrin üzerinde ağır yükseliş; suyun üzerindeki ışık ve gökyüzü ayrıca canlandırılır.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Bulutlar açılır: gri gökyüzünden gün batımına.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "plate",
+      "from": 0,
+      "to": 4.05,
+      "image": "studio/plates/roma-sokak-1.jpg",
+      "depth": "studio/plates/roma-sokak-1-depth.png",
+      "opacity": [
+        [
+          0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          0,
+          1.06
+        ],
+        [
+          4.05,
+          1.2
+        ]
+      ],
+      "panX": [
+        [
+          0,
+          0.004
+        ],
+        [
+          4.05,
+          -0.004
+        ]
+      ],
+      "panY": [
+        [
+          0,
+          0.012
+        ],
+        [
+          4.05,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          0,
+          0.0
+        ],
+        [
+          4.05,
+          0.15
+        ]
+      ],
+      "heading": [
+        0.56,
+        0.36
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.7,
+      "haze": [
+        [
+          0,
+          0.14
+        ]
+      ],
+      "hazeColor": "#f1dcb8",
+      "rays": [
+        [
+          0,
+          0.32
+        ]
+      ],
+      "raysFrom": 0.55,
+      "flutter": 0.7,
+      "blur": 0.18,
+      "focus": [
+        [
+          0,
+          0.6
+        ],
+        [
+          4.05,
+          0.35
+        ]
+      ],
+      "skyFlow": 0.6,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-sokak-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 3.1,
+      "to": 9.38,
+      "image": "studio/plates/roma-sokak-2.jpg",
+      "depth": "studio/plates/roma-sokak-2-depth.png",
+      "opacity": [
+        [
+          3.1,
+          0
+        ],
+        [
+          4.0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          3.1,
+          1.06
+        ],
+        [
+          9.38,
+          1.24
+        ]
+      ],
+      "panX": [
+        [
+          3.1,
+          -0.006
+        ],
+        [
+          9.38,
+          0.004
+        ]
+      ],
+      "panY": [
+        [
+          3.1,
+          0.01
+        ],
+        [
+          9.38,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          3.1,
+          0.0
+        ],
+        [
+          9.38,
+          0.16
+        ]
+      ],
+      "heading": [
+        0.62,
+        0.33
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.6,
+      "haze": [
+        [
+          3.1,
+          0.14
+        ]
+      ],
+      "hazeColor": "#f1dcb8",
+      "rays": [
+        [
+          3.1,
+          0.28
+        ]
+      ],
+      "raysFrom": -0.5,
+      "flutter": 0.8,
+      "blur": 0.3,
+      "focus": [
+        [
+          0,
+          0.8
+        ],
+        [
+          6.2,
+          0.8
+        ],
+        [
+          7.4,
+          0.12
+        ]
+      ],
+      "skyFlow": 0.6,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-sokak-2-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 8.43,
+      "to": 14.3,
+      "image": "studio/plates/roma-hava-1.jpg",
+      "depth": "studio/plates/roma-hava-1-depth.png",
+      "opacity": [
+        [
+          8.43,
+          0
+        ],
+        [
+          9.33,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          8.43,
+          1.17
+        ],
+        [
+          14.3,
+          1.12
+        ]
+      ],
+      "panX": [
+        [
+          8.43,
+          -0.022
+        ],
+        [
+          14.3,
+          0.02
+        ]
+      ],
+      "panY": [
+        [
+          8.43,
+          0.016
+        ],
+        [
+          14.3,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          8.43,
+          0.0
+        ],
+        [
+          14.3,
+          0.06
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.055,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          8.43,
+          0.34
+        ]
+      ],
+      "hazeColor": "#e9dcc6",
+      "rays": [
+        [
+          8.43,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          8.43,
+          0.5
+        ],
+        [
+          14.3,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.7,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97
+    },
+    {
+      "type": "plate",
+      "from": 13.35,
+      "to": 19.1,
+      "image": "studio/plates/roma-hava-2.jpg",
+      "depth": "studio/plates/roma-hava-2-depth.png",
+      "opacity": [
+        [
+          13.35,
+          0
+        ],
+        [
+          14.25,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          13.35,
+          1.12
+        ],
+        [
+          19.1,
+          1.17
+        ]
+      ],
+      "panX": [
+        [
+          13.35,
+          0.014
+        ],
+        [
+          19.1,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          13.35,
+          -0.016
+        ],
+        [
+          19.1,
+          0.014
+        ]
+      ],
+      "dolly": [
+        [
+          13.35,
+          0.0
+        ],
+        [
+          19.1,
+          0.14
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.32
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          13.35,
+          0.3
+        ]
+      ],
+      "hazeColor": "#e9dcc6",
+      "rays": [
+        [
+          13.35,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          13.35,
+          0.5
+        ],
+        [
+          19.1,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.7,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97
+    },
+    {
+      "type": "plate",
+      "from": 17.75,
+      "to": 22.279999999999998,
+      "image": "studio/plates/roma-modern-1.jpg",
+      "depth": "studio/plates/roma-modern-1-depth.png",
+      "opacity": [
+        [
+          17.75,
+          0
+        ],
+        [
+          19.05,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          17.75,
+          1.18
+        ],
+        [
+          22.279999999999998,
+          1.12
+        ]
+      ],
+      "panX": [
+        [
+          17.75,
+          0.014
+        ],
+        [
+          22.279999999999998,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          17.75,
+          0.03
+        ],
+        [
+          22.279999999999998,
+          -0.008
+        ]
+      ],
+      "dolly": [
+        [
+          17.75,
+          0.0
+        ],
+        [
+          22.279999999999998,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          17.75,
+          0.2
+        ]
+      ],
+      "hazeColor": "#dfe3ea",
+      "rays": [
+        [
+          17.75,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0.7,
+      "blur": 0,
+      "focus": [
+        [
+          17.75,
+          0.5
+        ],
+        [
+          22.279999999999998,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.6,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-modern-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 21.33,
+      "to": 26.56,
+      "image": "studio/plates/roma-modern-2.jpg",
+      "depth": "studio/plates/roma-modern-2-depth.png",
+      "opacity": [
+        [
+          21.33,
+          0
+        ],
+        [
+          22.23,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          21.33,
+          1.12
+        ],
+        [
+          26.56,
+          1.17
+        ]
+      ],
+      "panX": [
+        [
+          21.33,
+          -0.014
+        ],
+        [
+          26.56,
+          0.008
+        ]
+      ],
+      "panY": [
+        [
+          21.33,
+          0.008
+        ],
+        [
+          26.56,
+          -0.006
+        ]
+      ],
+      "dolly": [
+        [
+          21.33,
+          0.0
+        ],
+        [
+          26.56,
+          0.12
+        ]
+      ],
+      "heading": [
+        0.72,
+        0.5
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          21.33,
+          0.22
+        ]
+      ],
+      "hazeColor": "#e6e0d6",
+      "rays": [
+        [
+          21.33,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0.6,
+      "blur": 0,
+      "focus": [
+        [
+          21.33,
+          0.5
+        ],
+        [
+          26.56,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.7,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-modern-2-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 25.61,
+      "to": 30.439999999999998,
+      "image": "studio/plates/roma-tren-1.jpg",
+      "depth": "studio/plates/roma-tren-1-depth.png",
+      "opacity": [
+        [
+          25.61,
+          0
+        ],
+        [
+          26.51,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          25.61,
+          1.16
+        ],
+        [
+          30.439999999999998,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          25.61,
+          0.03
+        ],
+        [
+          30.439999999999998,
+          -0.03
+        ]
+      ],
+      "panY": [
+        [
+          25.61,
+          0.004
+        ],
+        [
+          30.439999999999998,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          25.61,
+          0.04
+        ],
+        [
+          30.439999999999998,
+          0.12
+        ]
+      ],
+      "heading": [
+        0.4,
+        0.6
+      ],
+      "parallax": 0.065,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          25.61,
+          0.14
+        ]
+      ],
+      "hazeColor": "#efe2c8",
+      "rays": [
+        [
+          25.61,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0.6,
+      "blur": 0.15,
+      "focus": [
+        [
+          25.61,
+          0.7
+        ],
+        [
+          30.439999999999998,
+          0.7
+        ]
+      ],
+      "skyFlow": 0.5,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-tren-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 28.8,
+      "to": 33.08,
+      "image": "studio/plates/roma-tren-3.jpg",
+      "depth": "studio/plates/roma-tren-3-depth.png",
+      "opacity": [
+        [
+          28.8,
+          0
+        ],
+        [
+          29.7,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          28.8,
+          1.12
+        ],
+        [
+          33.08,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          28.8,
+          -0.008
+        ],
+        [
+          33.08,
+          0.012
+        ]
+      ],
+      "panY": [
+        [
+          28.8,
+          0.034
+        ],
+        [
+          33.08,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          28.8,
+          0.0
+        ],
+        [
+          33.08,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.3,
+        0.5
+      ],
+      "parallax": 0.055,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          28.8,
+          0.16
+        ]
+      ],
+      "hazeColor": "#efe2c8",
+      "rays": [
+        [
+          28.8,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0.5,
+      "blur": 0,
+      "focus": [
+        [
+          28.8,
+          0.5
+        ],
+        [
+          33.08,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.5,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-tren-3-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 32.13,
+      "to": 38.26,
+      "image": "studio/plates/roma-senato-1.jpg",
+      "depth": "studio/plates/roma-senato-1-depth.png",
+      "opacity": [
+        [
+          32.13,
+          0
+        ],
+        [
+          33.03,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          32.13,
+          1.1
+        ],
+        [
+          38.26,
+          1.14
+        ]
+      ],
+      "panX": [
+        [
+          32.13,
+          0.005
+        ],
+        [
+          38.26,
+          -0.005
+        ]
+      ],
+      "panY": [
+        [
+          32.13,
+          0.012
+        ],
+        [
+          38.26,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          32.13,
+          0.0
+        ],
+        [
+          38.26,
+          0.12
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.38
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          32.13,
+          0.1
+        ]
+      ],
+      "hazeColor": "#f3e3c4",
+      "rays": [
+        [
+          32.13,
+          0.3
+        ]
+      ],
+      "raysFrom": 0.1,
+      "flutter": 0,
+      "blur": 0.3,
+      "focus": [
+        [
+          32.13,
+          0.28
+        ],
+        [
+          38.26,
+          0.28
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-senato-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 37.31,
+      "to": 42.0,
+      "image": "studio/plates/roma-senato-2.jpg",
+      "depth": "studio/plates/roma-senato-2-depth.png",
+      "opacity": [
+        [
+          37.31,
+          0
+        ],
+        [
+          38.21,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          37.31,
+          1.16
+        ],
+        [
+          42.0,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          37.31,
+          -0.026
+        ],
+        [
+          42.0,
+          0.024
+        ]
+      ],
+      "panY": [
+        [
+          37.31,
+          0.004
+        ],
+        [
+          42.0,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          37.31,
+          0.03
+        ],
+        [
+          42.0,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.42
+      ],
+      "parallax": 0.065,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          37.31,
+          0.1
+        ]
+      ],
+      "hazeColor": "#f3e3c4",
+      "rays": [
+        [
+          37.31,
+          0.22
+        ]
+      ],
+      "raysFrom": -0.2,
+      "flutter": 0,
+      "blur": 0.3,
+      "focus": [
+        [
+          37.31,
+          0.3
+        ],
+        [
+          42.0,
+          0.3
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97,
+      "background": "studio/plates/roma-senato-2-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 40.85,
+      "to": 47.12,
+      "image": "studio/plates/roma-gri-1.jpg",
+      "depth": "studio/plates/roma-gri-1-depth.png",
+      "opacity": [
+        [
+          40.85,
+          0
+        ],
+        [
+          41.95,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          40.85,
+          1.17
+        ],
+        [
+          47.12,
+          1.1
+        ]
+      ],
+      "panX": [
+        [
+          40.85,
+          0.006
+        ],
+        [
+          47.12,
+          -0.008
+        ]
+      ],
+      "panY": [
+        [
+          40.85,
+          -0.006
+        ],
+        [
+          47.12,
+          0.01
+        ]
+      ],
+      "dolly": [
+        [
+          40.85,
+          0.1
+        ],
+        [
+          47.12,
+          0.0
+        ]
+      ],
+      "heading": [
+        0.6,
+        0.45
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          40.85,
+          0.3
+        ]
+      ],
+      "hazeColor": "#b4bcc6",
+      "rays": [
+        [
+          40.85,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          40.85,
+          0.5
+        ],
+        [
+          47.12,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.9,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.93,
+      "contrast": 1.06,
+      "saturation": 0.82,
+      "background": "studio/plates/roma-gri-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 46.17,
+      "to": 51.35,
+      "image": "studio/plates/roma-gri-2.jpg",
+      "depth": "studio/plates/roma-gri-2-depth.png",
+      "opacity": [
+        [
+          46.17,
+          0
+        ],
+        [
+          47.07,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          46.17,
+          1.12
+        ],
+        [
+          51.35,
+          1.17
+        ]
+      ],
+      "panX": [
+        [
+          46.17,
+          0.018
+        ],
+        [
+          51.35,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          46.17,
+          0.006
+        ],
+        [
+          51.35,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          46.17,
+          0.0
+        ],
+        [
+          51.35,
+          0.11
+        ]
+      ],
+      "heading": [
+        0.3,
+        0.45
+      ],
+      "parallax": 0.055,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          46.17,
+          0.24
+        ]
+      ],
+      "hazeColor": "#b4bcc6",
+      "rays": [
+        [
+          46.17,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0.5,
+      "blur": 0.3,
+      "focus": [
+        [
+          46.17,
+          0.85
+        ],
+        [
+          51.35,
+          0.85
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.9,
+      "contrast": 1.07,
+      "saturation": 0.78,
+      "background": "studio/plates/roma-gri-2-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 50.1,
+      "to": 54.92,
+      "image": "studio/plates/roma-gunbatimi-1.jpg",
+      "depth": "studio/plates/roma-gunbatimi-1-depth.png",
+      "opacity": [
+        [
+          50.1,
+          0
+        ],
+        [
+          51.3,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          50.1,
+          1.18
+        ],
+        [
+          54.92,
+          1.12
+        ]
+      ],
+      "panX": [
+        [
+          50.1,
+          0.012
+        ],
+        [
+          54.92,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          50.1,
+          0.032
+        ],
+        [
+          54.92,
+          -0.012
+        ]
+      ],
+      "dolly": [
+        [
+          50.1,
+          0.0
+        ],
+        [
+          54.92,
+          0.05
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.055,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          50.1,
+          0.3
+        ]
+      ],
+      "hazeColor": "#f2b377",
+      "rays": [
+        [
+          50.1,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          50.1,
+          0.5
+        ],
+        [
+          54.92,
+          0.5
+        ]
+      ],
+      "skyFlow": 1.0,
+      "twinkle": 0.4,
+      "water": 0.6,
+      "waterFrom": 0.55,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97
+    },
+    {
+      "type": "plate",
+      "from": 53.77,
+      "to": 60,
+      "image": "studio/plates/roma-gunbatimi-2.jpg",
+      "depth": "studio/plates/roma-gunbatimi-2-depth.png",
+      "opacity": [
+        [
+          53.77,
+          0
+        ],
+        [
+          54.87,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          53.77,
+          1.14
+        ],
+        [
+          60,
+          1.18
+        ]
+      ],
+      "panX": [
+        [
+          53.77,
+          -0.014
+        ],
+        [
+          60,
+          0.012
+        ]
+      ],
+      "panY": [
+        [
+          53.77,
+          0.01
+        ],
+        [
+          60,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          53.77,
+          0.0
+        ],
+        [
+          60,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          53.77,
+          0.26
+        ]
+      ],
+      "hazeColor": "#f2b377",
+      "rays": [
+        [
+          53.77,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          53.77,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ]
+      ],
+      "skyFlow": 1.0,
+      "twinkle": 0.5,
+      "water": 0.8,
+      "waterFrom": 0.5,
+      "brightness": 1.0,
+      "contrast": 1.03,
+      "saturation": 0.97
+    },
+    {
+      "type": "motes",
+      "from": 0,
+      "to": 9.38,
+      "count": 70,
+      "seed": "sokak",
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          0.8
+        ],
+        [
+          8.48,
+          0.8
+        ],
+        [
+          9.38,
+          0
+        ]
+      ],
+      "color": "#ffe6ba",
+      "drift": [
+        16,
+        -7
+      ]
+    },
+    {
+      "type": "motes",
+      "from": 32.18,
+      "to": 41.9,
+      "count": 55,
+      "seed": "senato",
+      "opacity": [
+        [
+          32.18,
+          0
+        ],
+        [
+          33.18,
+          0.7
+        ],
+        [
+          41.0,
+          0.7
+        ],
+        [
+          41.9,
+          0
+        ]
+      ],
+      "color": "#ffe9c4",
+      "drift": [
+        6,
+        -10
+      ]
+    },
+    {
+      "type": "birds",
+      "from": 9.48,
+      "to": 17.72,
+      "count": 11,
+      "seed": "antik",
+      "y": 0.2,
+      "size": 13,
+      "tone": "dark",
+      "direction": "left",
+      "opacity": [
+        [
+          9.48,
+          0
+        ],
+        [
+          10.28,
+          0.85
+        ],
+        [
+          16.919999999999998,
+          0.85
+        ],
+        [
+          17.72,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "birds",
+      "from": 50.4,
+      "to": 59.6,
+      "count": 9,
+      "seed": "gunbatimi",
+      "y": 0.24,
+      "size": 12,
+      "tone": "dark",
+      "direction": "right",
+      "opacity": [
+        [
+          50.4,
+          0
+        ],
+        [
+          51.4,
+          0.8
+        ],
+        [
+          58.6,
+          0.8
+        ],
+        [
+          59.6,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "veil",
+      "from": "@n06-0.55",
+      "to": "@n06+1.2",
+      "kind": "glare",
+      "peak": "@n06+0.2",
+      "strength": 0.36
+    },
+    {
+      "type": "veil",
+      "from": "@n15-0.7",
+      "to": "@n15+0.9",
+      "kind": "glare",
+      "peak": "@n15+0.05",
+      "strength": 0.35
+    },
+    {
+      "type": "hookTitle",
+      "from": 0.3,
+      "to": "@n02-0.5",
+      "lines": [
+        "Ya Roma",
+        "İmparatorluğu",
+        "hiç yıkılmasaydı?"
+      ],
+      "emphasis": "İmparatorluğu",
+      "y": 392
+    },
+    {
+      "type": "provenance",
+      "from": "@n02-0.1",
+      "to": "@n16.end+0.2",
+      "kind": "generated",
+      "text": "yapay zekâ görseli"
+    },
+    {
+      "type": "locationTag",
+      "from": "@n04:476-0.15",
+      "to": "@n04.end+0.15",
+      "title": "476",
+      "detail": "BATI ROMA'NIN GELENEKSEL BİTİŞ TARİHİ",
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": "@n05:1453-0.15",
+      "to": "@n05.end+0.2",
+      "title": "1453",
+      "detail": "İSTANBUL'UN FETHİ · DOĞU ROMA'NIN SONU",
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": "@n06+0.1",
+      "to": "@n07:Kolezyum'un-0.2",
+      "title": "VARSAYIM",
+      "detail": "BURADAN SONRASI HAYAL GÜCÜ",
+      "y": 452
+    },
+    {
+      "type": "endCard",
+      "from": "@n16.end+0.35",
+      "to": 60,
+      "lines": [
+        "Ya tarih",
+        "başka bir yoldan",
+        "yürüseydi?"
+      ],
+      "emphasis": "başka",
+      "signatureAt": 58.38,
+      "y": 1010
+    },
+    {
+      "type": "veil",
+      "from": 59.7,
+      "to": 60,
+      "kind": "black",
+      "peak": 60,
+      "strength": 1
+    }
+  ],
+  "music": {
+    "direction": "Tek parça, kesintisiz, özgün orkestral müzik (bu depoda sentezlenir; kayıt ya da hazır müzik değildir). Re minör. Sokakta arp ve çellolarla sade açılır; tarihsel gerçekte yaylılar ve kornolar ağırbaşlıdır; 'varsayım' sözüyle timpani ve yaylı ostinatosu girer, kornolar ezgiyi taşır; senatoda hafifler; 'ama' ile koyulaşır; gün batımında Re majöre açılır. Bölüm sınırlarında yeniden başlamaz; anlatıcı konuşurken geri çekilir.",
+    "sections": [
+      {
+        "from": 0,
+        "to": 8.88,
+        "name": "sokak",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ]
+        ],
+        "barSeconds": 2.22,
+        "intensity": 0.42,
+        "layers": [
+          "celli",
+          "harp",
+          "air"
+        ],
+        "melody": []
+      },
+      {
+        "from": 8.88,
+        "to": 17.8,
+        "name": "tarih",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 2.23,
+        "intensity": 0.5,
+        "layers": [
+          "strings",
+          "celli",
+          "horns"
+        ],
+        "melody": []
+      },
+      {
+        "from": 17.8,
+        "to": 26.06,
+        "name": "varsayım",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ]
+        ],
+        "barSeconds": 2.065,
+        "intensity": 0.8,
+        "layers": [
+          "strings",
+          "celli",
+          "ostinato",
+          "horns",
+          "timpani"
+        ],
+        "melody": [
+          [
+            0,
+            "D4",
+            1
+          ],
+          [
+            1,
+            "F4",
+            1
+          ],
+          [
+            2,
+            "A4",
+            1
+          ],
+          [
+            3,
+            "G4",
+            0.5
+          ],
+          [
+            3.5,
+            "E4",
+            0.5
+          ]
+        ]
+      },
+      {
+        "from": 26.06,
+        "to": 32.58,
+        "name": "raylar",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ]
+        ],
+        "barSeconds": 1.63,
+        "intensity": 0.72,
+        "layers": [
+          "strings",
+          "celli",
+          "ostinato",
+          "harp"
+        ],
+        "melody": []
+      },
+      {
+        "from": 32.58,
+        "to": 40.9,
+        "name": "senato",
+        "chords": [
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ]
+        ],
+        "barSeconds": 2.08,
+        "intensity": 0.5,
+        "layers": [
+          "strings",
+          "celli",
+          "harp"
+        ],
+        "melody": []
+      },
+      {
+        "from": 40.9,
+        "to": 50.1,
+        "name": "gölge",
+        "chords": [
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 2.3,
+        "intensity": 0.48,
+        "layers": [
+          "celli",
+          "strings",
+          "timpani"
+        ],
+        "melody": []
+      },
+      {
+        "from": 50.1,
+        "to": 56.43,
+        "name": "gün batımı",
+        "chords": [
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 2.11,
+        "intensity": 0.7,
+        "layers": [
+          "strings",
+          "celli",
+          "horns",
+          "harp"
+        ],
+        "melody": [
+          [
+            0,
+            "D4",
+            1
+          ],
+          [
+            1,
+            "E4",
+            1
+          ],
+          [
+            2,
+            "F#4",
+            1
+          ]
+        ]
+      },
+      {
+        "from": 56.43,
+        "to": 60,
+        "name": "imza",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3.57,
+        "intensity": 0.55,
+        "layers": [
+          "strings",
+          "celli",
+          "horns",
+          "timpani"
+        ],
+        "melody": []
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "at": 0.05,
+      "type": "impact",
+      "gain": 0.4,
+      "note": "Açılış vuruşu: ilk kareyle birlikte."
+    },
+    {
+      "at": "@n03-0.3",
+      "type": "shimmer",
+      "gain": 0.3,
+      "duration": 2.0,
+      "note": "Odak Kolezyum'a kayar; soru sorulur."
+    },
+    {
+      "at": "@n04-0.7",
+      "type": "whoosh",
+      "gain": 0.3,
+      "duration": 1.6,
+      "note": "Sokaktan havaya yükseliş."
+    },
+    {
+      "at": 14.2,
+      "type": "shimmer",
+      "gain": 0.22,
+      "duration": 2.4,
+      "note": "Ses köprüsü: 15. saniyenin üzerinden sürer."
+    },
+    {
+      "at": 44.3,
+      "type": "rumble",
+      "gain": 0.24,
+      "duration": 2.6,
+      "note": "Ses köprüsü: 45. saniyenin üzerinden sürer."
+    },
+    {
+      "at": "@n06-1.5",
+      "type": "riser",
+      "gain": 0.4,
+      "duration": 1.8,
+      "note": "Varsayıma geçiş hazırlanır."
+    },
+    {
+      "at": "@n06+0.1",
+      "type": "impact",
+      "gain": 0.35,
+      "note": "'Buradan sonrası varsayım': antik Kolezyum modern şehre dönüşür."
+    },
+    {
+      "at": "@n08-0.6",
+      "type": "whoosh",
+      "gain": 0.34,
+      "duration": 1.5,
+      "note": "Raylara geçiş."
+    },
+    {
+      "at": "@n09-0.4",
+      "type": "whoosh",
+      "gain": 0.24,
+      "duration": 1.3,
+      "note": "Kemerlerin altından geçen tren için hava sesi."
+    },
+    {
+      "at": "@n13-0.9",
+      "type": "rumble",
+      "gain": 0.35,
+      "duration": 2.6,
+      "note": "'Ama': ışık kapanır."
+    },
+    {
+      "at": "@n15-0.8",
+      "type": "shimmer",
+      "gain": 0.4,
+      "duration": 2.6,
+      "note": "Gün batımına açılış."
+    },
+    {
+      "at": "@n16.end+0.35",
+      "type": "impact",
+      "gain": 0.32,
+      "note": "Kapanış başlığı."
+    }
+  ],
+  "assets": [
+    {
+      "id": "a-roma-sokak-1",
+      "kind": "generated",
+      "title": "Antik Roma sokağı: lejyoner ve kalabalık, arkada tapınak",
+      "files": [
+        "public/studio/plates/roma-sokak-1.jpg",
+        "public/studio/plates/roma-sokak-1-depth.png",
+        "studio/assets/plates/roma-sokak-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-sokak"
+      ]
+    },
+    {
+      "id": "a-roma-sokak-2",
+      "kind": "generated",
+      "title": "Antik Roma sokağı: togalılar, sancaklar, uzakta Kolezyum",
+      "files": [
+        "public/studio/plates/roma-sokak-2.jpg",
+        "public/studio/plates/roma-sokak-2-depth.png",
+        "studio/assets/plates/roma-sokak-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-sokak"
+      ]
+    },
+    {
+      "id": "a-roma-hava-1",
+      "kind": "generated",
+      "title": "Antik Roma, havadan: Kolezyum ve forum",
+      "files": [
+        "public/studio/plates/roma-hava-1.jpg",
+        "public/studio/plates/roma-hava-1-depth.png",
+        "studio/assets/plates/roma-hava-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s2-antik"
+      ]
+    },
+    {
+      "id": "a-roma-hava-2",
+      "kind": "generated",
+      "title": "Antik Roma, havadan: Kolezyum ve meydan",
+      "files": [
+        "public/studio/plates/roma-hava-2.jpg",
+        "public/studio/plates/roma-hava-2-depth.png",
+        "studio/assets/plates/roma-hava-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s2-antik"
+      ]
+    },
+    {
+      "id": "a-roma-modern-1",
+      "kind": "generated",
+      "title": "Alternatif modern Roma: Kolezyum, tramvay, caddeler",
+      "files": [
+        "public/studio/plates/roma-modern-1.jpg",
+        "public/studio/plates/roma-modern-1-depth.png",
+        "studio/assets/plates/roma-modern-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s2-antik"
+      ]
+    },
+    {
+      "id": "a-roma-modern-2",
+      "kind": "generated",
+      "title": "Alternatif modern Roma: Kolezyum, geniş cadde, cam kuleler",
+      "files": [
+        "public/studio/plates/roma-modern-2.jpg",
+        "public/studio/plates/roma-modern-2-depth.png",
+        "studio/assets/plates/roma-modern-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-modern"
+      ]
+    },
+    {
+      "id": "a-roma-tren-1",
+      "kind": "generated",
+      "title": "Sütunlu yolun yanından geçen hızlı tren",
+      "files": [
+        "public/studio/plates/roma-tren-1.jpg",
+        "public/studio/plates/roma-tren-1-depth.png",
+        "studio/assets/plates/roma-tren-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-tren"
+      ]
+    },
+    {
+      "id": "a-roma-tren-3",
+      "kind": "generated",
+      "title": "İstasyonda tren ve yolcular",
+      "files": [
+        "public/studio/plates/roma-tren-3.jpg",
+        "public/studio/plates/roma-tren-3-depth.png",
+        "studio/assets/plates/roma-tren-3.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-tren"
+      ]
+    },
+    {
+      "id": "a-roma-senato-1",
+      "kind": "generated",
+      "title": "Modern Roma Senatosu: kürsü ve heykel",
+      "files": [
+        "public/studio/plates/roma-senato-1.jpg",
+        "public/studio/plates/roma-senato-1-depth.png",
+        "studio/assets/plates/roma-senato-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-senato"
+      ]
+    },
+    {
+      "id": "a-roma-senato-2",
+      "kind": "generated",
+      "title": "Modern Roma Senatosu: genel görünüm",
+      "files": [
+        "public/studio/plates/roma-senato-2.jpg",
+        "public/studio/plates/roma-senato-2-depth.png",
+        "studio/assets/plates/roma-senato-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-senato"
+      ]
+    },
+    {
+      "id": "a-roma-gri-1",
+      "kind": "generated",
+      "title": "Kapalı havada Kolezyum ve modern cadde",
+      "files": [
+        "public/studio/plates/roma-gri-1.jpg",
+        "public/studio/plates/roma-gri-1-depth.png",
+        "studio/assets/plates/roma-gri-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-golge"
+      ]
+    },
+    {
+      "id": "a-roma-gri-2",
+      "kind": "generated",
+      "title": "Yağmur sonrası sokakta lejyonerler",
+      "files": [
+        "public/studio/plates/roma-gri-2.jpg",
+        "public/studio/plates/roma-gri-2-depth.png",
+        "studio/assets/plates/roma-gri-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-golge"
+      ]
+    },
+    {
+      "id": "a-roma-gunbatimi-1",
+      "kind": "generated",
+      "title": "Gün batımında alternatif Roma: kubbe ve Tiber",
+      "files": [
+        "public/studio/plates/roma-gunbatimi-1.jpg",
+        "public/studio/plates/roma-gunbatimi-1-depth.png",
+        "studio/assets/plates/roma-gunbatimi-1.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-roma-gunbatimi-2",
+      "kind": "generated",
+      "title": "Gün batımında Tiber ve köprüler",
+      "files": [
+        "public/studio/plates/roma-gunbatimi-2.jpg",
+        "public/studio/plates/roma-gunbatimi-2-depth.png",
+        "studio/assets/plates/roma-gunbatimi-2.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli; kolajın tamamı filmde görünmez. Panel kesildi, Real-ESRGAN x4plus ile dört kat büyütüldü (ayrıntı yeniden üretilmiştir), Depth Anything V2 Small ile derinlik haritası çıkarıldı. Fotoğraf değildir; derinlik haritasıyla hareket ettirilen bir görseldir, video değildir.",
+      "licence": "Görsel kanal sahibinden gelir; kullanım hakkı onun beyanına dayanır. Real-ESRGAN: BSD-3-Clause. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-air",
+      "kind": "procedural",
+      "title": "Pus, ışık hüzmeleri, toz, kuş sürüsü, kumaş ve su hareketi",
+      "files": [
+        "src/studio/film/overlays/media.tsx"
+      ],
+      "origin": "Bu depoda yazılan canlandırma katmanları. Görsellerdeki insanlar ve araçlar hareket etmez.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-sokak",
+        "s2-antik",
+        "s3-modern",
+        "s4-tren",
+        "s5-senato",
+        "s6-golge",
+        "s7-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-font",
+      "kind": "font",
+      "title": "Inter Variable",
+      "files": [
+        "public/fonts/InterVariable.woff2"
+      ],
+      "origin": "rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter",
+      "usedIn": [
+        "s1-sokak",
+        "s2-antik",
+        "s3-modern",
+        "s4-tren",
+        "s5-senato",
+        "s6-golge",
+        "s7-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-voice",
+      "kind": "voice",
+      "title": "Anlatım kaydı: Atakan (ElevenLabs)",
+      "files": [
+        "studio/productions/ep-002-roma/anlatim.mp3"
+      ],
+      "origin": "Kanal sahibinin ElevenLabs hesabında ürettiği ve bu film için verdiği tek parça kayıt. Stüdyoda üretilmez. Olduğu gibi kullanılır: süzgeç, hız değişikliği ya da cümle bazında seviye ayarı yoktur; yalnızca paragraf aralarındaki sessizliklerden bölünür.",
+      "licence": "ElevenLabs ses kütüphanesi sesi. Yayın hakkı kanal sahibinin ElevenLabs planına bağlıdır (ücretsiz planda ticari kullanım yoktur); bu depoda doğrulanmadı, kanal sahibinin beyanına dayanır.",
+      "url": "https://elevenlabs.io/terms-of-use",
+      "usedIn": [
+        "s1-sokak",
+        "s2-antik",
+        "s3-modern",
+        "s4-tren",
+        "s5-senato",
+        "s6-golge",
+        "s7-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-score",
+      "kind": "music",
+      "title": "Özgün orkestral film müziği ve ses efektleri",
+      "files": [
+        "scripts/studio/score.ts",
+        "scripts/lib/synth.mjs"
+      ],
+      "origin": "Bu depoda sentezlenir (yaylılar, kornolar, timpani ve arp toplamalı sentezle üretilir); kayıt, örnek ses ya da hazır müzik kullanılmaz.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-sokak",
+        "s2-antik",
+        "s3-modern",
+        "s4-tren",
+        "s5-senato",
+        "s6-golge",
+        "s7-gunbatimi"
+      ]
+    }
+  ],
+  "continuity": {
+    "rules": [
+      "15, 30 ve 45. saniyeler render parçası sınırıdır; bu anlarda açılış, kapanış, logo, kararma ya da görüntü değişimi yoktur.",
+      "Müzik, anlatım ve altyazı tek zaman çizelgesindedir; hiçbiri parça başında yeniden başlamaz.",
+      "Bir görüntüden ötekine yalnızca yavaş çözülmeyle geçilir; iki görüntünün kamera hareketi aynı yönde sürer.",
+      "Renk düzeni, gren ve yazı konumları film boyunca aynıdır.",
+      "Görüntü, seslendirmenin ölçülen zamanlarına göre yerleştirilir; ses görüntüye uydurulmaz."
+    ],
+    "limits": {
+      "maxTurnPerFrame": 6,
+      "maxExposureStep": 1.12,
+      "maxFovStep": 1.2
+    }
+  },
+  "publish": {
+    "coverAt": 23.83,
+    "coverTitle": [
+      "Roma",
+      "İmparatorluğu",
+      "hiç",
+      "yıkılmasaydı?"
+    ],
+    "coverAccent": 3,
+    "caption": "Roma İmparatorluğu hiç yıkılmasaydı, bugün nasıl bir dünyada yaşardık? 🏛️\n\nTarihsel gerçek: Batı Roma'nın sonu 476 kabul edilir; Doğu Roma 1453'te İstanbul'un fethiyle sona erdi. Gerisi bir düşünce deneyi: belki Kolezyum'un çevresinde cam kuleler yükselir, Roma yolları tren hatlarına dönüşür, Latince yaşayan bir dünya dili olurdu.\n\nAma süren bir imparatorluk, daha özgür bir dünya demek değil. Roma aynı zamanda köleliğin ve fetihlerin imparatorluğuydu.\n\nSence en çok ne değişirdi? Yorumlara yaz. 👇\n\nGörüntüler yapay zekâ ile üretilmiş canlandırmalardır; gerçek fotoğraf değildir.\nKaynaklar: EBSCO Research Starters, World History Encyclopedia, University of Georgia, Scheidel (Journal of Roman Studies, 2005).",
+    "hashtags": [
+      "#yaşöyleolsaydı",
+      "#tarih",
+      "#roma",
+      "#romaimparatorluğu",
+      "#alternatiftarih",
+      "#bizans",
+      "#istanbul",
+      "#belgesel",
+      "#merakedilenler",
+      "#bilgi",
+      "#keşfet"
+    ]
+  }
+}

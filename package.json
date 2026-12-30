@@ -50,6 +50,7 @@
     "studio:narrate": "python scripts/studio/narrate.py",
     "studio:conform": "tsx scripts/studio/conform.ts",
     "studio:handoff": "tsx scripts/studio/handoff.ts",
+    "studio:subtitles": "tsx scripts/studio/subtitles.ts",
     "studio:voices": "python scripts/studio/voice-samples.py",
     "studio:continuity": "tsx scripts/studio/continuity.ts",
     "studio:qc": "tsx scripts/studio/qc.ts",

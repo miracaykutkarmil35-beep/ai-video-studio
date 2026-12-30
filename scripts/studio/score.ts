@@ -93,6 +93,110 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
           }
         });
       }
+      if (layers.has("strings")) {
+        // Violins and violas hold the harmony; each bar's bow runs a little
+        // into the next, so the chords join.
+        synth.strings({
+          from: at,
+          to: end,
+          notes: chord.slice(1).map((n) => transpose(n, 12)),
+          gain: 0.085 * level,
+          attack: 0.5,
+          release: 1.1,
+          seed: seed++,
+        });
+      }
+      if (layers.has("celli")) {
+        synth.strings({
+          from: at,
+          to: end,
+          notes: [transpose(chord[0], 12), chord[1]],
+          gain: 0.1 * level,
+          attack: 0.35,
+          release: 0.9,
+          players: 3,
+          cutoff: 1500,
+          wet: 0.4,
+          seed: seed++,
+        });
+      }
+      if (layers.has("ostinato")) {
+        // Eight short strokes a bar on root, fifth and octave.
+        const root = transpose(chord[0], 12);
+        const figure = [0, 7, 12, 7, 0, 7, 12, 7];
+        const step = section.barSeconds / 8;
+        figure.forEach((interval, i) => {
+          if (at + i * step < end - 0.03) {
+            synth.spiccato({
+              at: at + i * step,
+              note: transpose(root, interval),
+              gain: (i % 4 === 0 ? 0.16 : 0.1) * level,
+              pan: i % 2 === 0 ? -0.25 : 0.2,
+              length: Math.min(0.22, step * 0.7),
+            });
+          }
+        });
+      }
+      if (layers.has("horns") && section.melody.length === 0) {
+        synth.horn({
+          from: at,
+          to: end - 0.1,
+          note: transpose(chord[0], 12),
+          gain: 0.07 * level,
+          attack: 0.5,
+          release: 0.8,
+          pan: -0.2,
+        });
+        synth.horn({
+          from: at,
+          to: end - 0.1,
+          note: transpose(chord[1], 12),
+          gain: 0.05 * level,
+          attack: 0.6,
+          release: 0.8,
+          pan: 0.25,
+        });
+      }
+      if (layers.has("timpani")) {
+        synth.timpani({
+          at,
+          note: transpose(chord[0], 12),
+          gain: 0.3 * level,
+          seed: seed++,
+        });
+        if (section.intensity > 0.7 && at + section.barSeconds * 0.875 < end) {
+          synth.timpani({
+            at: at + section.barSeconds * 0.875,
+            note: transpose(chord[0], 12),
+            gain: 0.14 * level,
+            decay: 0.6,
+            seed: seed++,
+          });
+        }
+      }
+      if (layers.has("harp")) {
+        const tones = [
+          chord[0],
+          chord[1],
+          chord[2],
+          chord[3] ?? transpose(chord[0], 12),
+          transpose(chord[1], 12),
+          transpose(chord[2], 12),
+        ].map((n) => transpose(n, 12));
+        const step = section.barSeconds / 8;
+        tones.forEach((note, i) => {
+          if (at + i * step < end - 0.05) {
+            synth.pluck({
+              at: at + i * step + 0.01,
+              notes: [note],
+              gain: 0.06 * level,
+              pan: -0.5 + i * 0.2,
+              decay: 1.1,
+              wet: 0.75,
+            });
+          }
+        });
+      }
       if (layers.has("air")) {
         synth.whoosh({
           from: at,
@@ -104,6 +208,41 @@ export const writeScore = (plan: MasterFilmPlan, file: string) => {
           panTo: 0.5,
           peak: 0.5,
           wet: 0.6,
+          seed: seed++,
+        });
+      }
+    }
+  }
+
+  // The tune, where a section has one: horns if the section has them,
+  // otherwise the upper strings.
+  for (const section of plan.music.sections) {
+    const level = 0.5 + 0.5 * section.intensity;
+    for (const [bar, note, bars] of section.melody) {
+      const from = section.from + bar * section.barSeconds;
+      const to = Math.min(section.to + 0.4, from + bars * section.barSeconds);
+      if (from >= section.to) {
+        continue;
+      }
+      if (section.layers.includes("horns")) {
+        synth.horn({
+          from,
+          to: to - 0.08,
+          note,
+          gain: 0.12 * level,
+          pan: -0.15,
+        });
+      }
+      if (section.layers.includes("strings")) {
+        synth.strings({
+          from,
+          to: to - 0.05,
+          notes: [transpose(note, section.layers.includes("horns") ? 12 : 0)],
+          gain: 0.07 * level,
+          attack: 0.18,
+          release: 0.6,
+          players: 5,
+          cutoff: 3400,
           seed: seed++,
         });
       }

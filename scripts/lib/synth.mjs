@@ -299,6 +299,178 @@ export const createSynth = ({ duration }) => {
     return out;
   };
 
+  // --- Orchestral voices ------------------------------------------------------
+  // All of them are additive synthesis: sums of harmonics with the envelopes
+  // and small irregularities of the instrument family they stand for. They
+  // are not recordings and are not meant to pass for a particular orchestra.
+
+  /** Harmonic levels of a bowed string, rolled off above `cutoff` Hz. */
+  const bowed = (f, cutoff) => {
+    const levels = [];
+    for (let k = 1; k * f < 9000 && k <= 22; k++) {
+      levels.push((1 / k) * Math.exp(-(k * f) / cutoff));
+    }
+    return levels;
+  };
+
+  /**
+   * A string section holding notes: several players per note, each slightly
+   * out of tune with the others and with a vibrato of their own that starts
+   * a moment after the bow does.
+   */
+  const strings = ({
+    from,
+    to,
+    notes,
+    gain,
+    attack = 0.45,
+    release = 0.9,
+    wet = 0.55,
+    players = 4,
+    cutoff = 2600,
+    seed = 3,
+  }) => {
+    const rand = mulberry32(seed * 7919 + Math.floor(from * 1000));
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor((to + release) * SR));
+    notes.forEach((name, n) => {
+      const f = hz(name);
+      const levels = bowed(f, cutoff);
+      const weight = f < 110 ? 0.6 : f < 180 ? 0.85 : 1;
+      for (let p = 0; p < players; p++) {
+        const detune = 2 ** (((rand() - 0.5) * 16) / 1200);
+        const vibRate = 5.1 + rand() * 0.9;
+        const vibDepth = (4 + rand() * 5) / 1200;
+        const vibPhase = rand() * 6.28;
+        const pan = (p / (players - 1) - 0.5) * 1.1 + (n % 2 ? 0.12 : -0.12);
+        const phases = levels.map(() => rand() * 6.28);
+        let phase = 0;
+        for (let i = start; i < end; i++) {
+          const t = i / SR;
+          const env =
+            smooth((t - from) / attack) * (1 - smooth((t - to) / release));
+          const vib =
+            smooth((t - from - 0.25) / 0.6) *
+            vibDepth *
+            Math.sin(2 * Math.PI * vibRate * t + vibPhase);
+          phase += (2 * Math.PI * f * detune * (1 + vib * 0.693)) / SR;
+          let v = 0;
+          for (let k = 0; k < levels.length; k++) {
+            v += levels[k] * Math.sin((k + 1) * phase + phases[k]);
+          }
+          const swell = 0.9 + 0.1 * Math.sin(2 * Math.PI * 0.21 * t + p);
+          emit(i, (v * env * swell * gain * weight) / players, pan, wet);
+        }
+      }
+    });
+  };
+
+  /** A short bowed stroke, for moving figures in the low strings. */
+  const spiccato = ({ at, note, gain, pan = 0, length = 0.2, wet = 0.4 }) => {
+    const f = hz(note);
+    const levels = bowed(f, 2200);
+    const start = Math.floor(at * SR);
+    const count = Math.floor((length * 3 + 0.2) * SR);
+    for (let v = 0; v < 3; v++) {
+      const detune = 2 ** (((v - 1) * 7) / 1200);
+      for (let i = 0; i < count; i++) {
+        const t = i / SR;
+        const env = Math.min(1, t / 0.012) * Math.exp(-t / length);
+        let sum = 0;
+        const w = 2 * Math.PI * f * detune * t;
+        for (let k = 0; k < levels.length; k++) {
+          sum += levels[k] * Math.sin((k + 1) * w + v);
+        }
+        emit(start + i, (sum * env * gain) / 3, pan + (v - 1) * 0.25, wet);
+      }
+    }
+  };
+
+  /**
+   * Horns: a round tone whose upper harmonics open as the note swells, the
+   * way brass brightens when it is played louder.
+   */
+  const horn = ({
+    from,
+    to,
+    note,
+    gain,
+    attack = 0.16,
+    release = 0.5,
+    pan = 0,
+    wet = 0.6,
+  }) => {
+    const f = hz(note);
+    const start = Math.floor(from * SR);
+    const end = Math.min(N, Math.floor((to + release) * SR));
+    for (let v = 0; v < 3; v++) {
+      const detune = 2 ** (((v - 1) * 5) / 1200);
+      let phase = v * 1.7;
+      for (let i = start; i < end; i++) {
+        const t = i / SR;
+        const env =
+          smooth((t - from) / attack) * (1 - smooth((t - to) / release));
+        const arc = Math.sin(
+          Math.PI * Math.min(1, Math.max(0, (t - from) / (to - from + 0.001))),
+        );
+        const bright = 0.42 + 0.22 * env * (0.6 + 0.4 * arc);
+        const vib =
+          smooth((t - from - 0.3) / 0.5) *
+          0.0025 *
+          Math.sin(2 * Math.PI * 4.6 * t + v);
+        phase += (2 * Math.PI * f * detune * (1 + vib)) / SR;
+        let sum = 0;
+        let level = 1;
+        for (let k = 1; k <= 9 && k * f < 6000; k++) {
+          sum += level * Math.sin(k * phase);
+          level *= bright;
+        }
+        emit(
+          i,
+          (sum * env * (0.8 + 0.2 * arc) * gain) / 3,
+          pan + (v - 1) * 0.3,
+          wet,
+        );
+      }
+    }
+  };
+
+  /** A kettledrum stroke: the drum's own overtone ladder and a soft mallet. */
+  const timpani = ({ at, note, gain, decay = 1.1, wet = 0.5, seed = 5 }) => {
+    const f = hz(note);
+    const rand = mulberry32(seed + Math.floor(at * 100));
+    const start = Math.floor(at * SR);
+    const count = Math.floor(decay * 5 * SR);
+    const partials = [
+      [1, 1.0, 1.0],
+      [1.5, 0.55, 0.7],
+      [1.99, 0.38, 0.5],
+      [2.44, 0.2, 0.35],
+      [2.89, 0.12, 0.25],
+    ];
+    let low = 0;
+    for (let i = 0; i < count; i++) {
+      const t = i / SR;
+      const bend = 1 + 0.018 * Math.exp(-t / 0.05);
+      let v = 0;
+      for (const [ratio, amp, d] of partials) {
+        v +=
+          amp *
+          Math.exp(-t / (decay * d)) *
+          Math.sin(2 * Math.PI * f * ratio * bend * t);
+      }
+      // The mallet: a very short, dull thud.
+      low += 0.12 * (rand() * 2 - 1 - low);
+      const mallet = low * Math.exp(-t / 0.018) * 2.2;
+      emit(
+        start + i,
+        (v * 0.5 + mallet) * Math.min(1, t / 0.003) * gain,
+        0,
+        wet,
+      );
+    }
+  };
+
   /** Mixes down through the reverb and a soft limiter and writes a WAV. */
   const write = (file, { gain = 1, fadeOut = 0.7, reverbMix = 0.9 } = {}) => {
     const out = resolve(file);
@@ -364,6 +536,10 @@ export const createSynth = ({ duration }) => {
     impact,
     clock,
     bell,
+    strings,
+    spiccato,
+    horn,
+    timpani,
     write,
   };
 };

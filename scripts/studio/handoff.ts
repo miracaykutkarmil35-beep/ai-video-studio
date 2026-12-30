@@ -77,6 +77,11 @@ export const handoff = (id: string) => {
   }
   add(
     `- Reels kapağı: \`${path.relative(ROOT, paths.cover)}\``,
+    ...(existsSync(path.join(paths.dir, "altyazi.srt"))
+      ? [
+          `- Altyazı dosyası (SRT): \`${path.relative(ROOT, path.join(paths.dir, "altyazi.srt"))}\``,
+        ]
+      : []),
     `- Kare tablosu: \`${path.relative(ROOT, paths.sheet)}\``,
     `- 15/30/45. saniye birleşimleri: \`${path.relative(ROOT, paths.joins)}\``,
     "",
@@ -126,7 +131,11 @@ export const handoff = (id: string) => {
       .join(", ");
     add(`- ${fact.text} _(${short})_`);
   }
-  add("", "**Çıkarımlar (kaynakta doğrudan yazmaz; filmde varsayım olarak sunulur)**", "");
+  add(
+    "",
+    "**Çıkarımlar (kaynakta doğrudan yazmaz; filmde varsayım olarak sunulur)**",
+    "",
+  );
   for (const inference of plan.research.inferences) {
     add(`- ${inference.text}`);
   }

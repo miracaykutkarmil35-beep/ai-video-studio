@@ -92,7 +92,7 @@ Motor, sıfır maliyetle gerçekten çalışan dört görüntü türünü tek za
 | --- | --- | --- |
 | `footage` | Gerçek kayıt. `scripts/studio/assets/build-sdo-clip.py`, NASA SDO uydusunun gerçek pozlamalarını açık veri deposundan indirir, renklendirir ve optik akışla ara kare üreterek hızlandırılmış çekime çevirir. | GERÇEK GÖRÜNTÜ |
 | `render3d` | WebGL2 ışın izleme: NASA Blue/Black Marble dokulu Dünya, atmosfer saçılması, bulut, yıldız, kutup ışığı kabuğu. | — |
-| `plate25d` | Derinlik haritasıyla hareket ettirilen fotoğraf (`build-plate.py`: LaMa ile yazı silme, Depth Anything V2 Small ile derinlik). Gökyüzü, ışık titreşimi ve kuşlar ayrıca çizilir. **Video değildir.** | CANLANDIRMA |
+| `plate25d` | Derinlik haritasıyla hareket ettirilen fotoğraf (`build-plate.py`: LaMa ile yazı silme, Depth Anything V2 Small ile derinlik). Gökyüzü, ışık titreşimi ve kuşlar ayrıca çizilir. Kolaj panelinden kesme (`crop`) ve Real-ESRGAN ile dört kat büyütme (`upscale`) aynı betiktedir. Kamera ileri gidecekse `depthMode: "march"` (derinlik haritasında ışın yürütme) ve `nearFrom` ile iki katman kullanılır: yakındaki nesnelerin arkası doldurulur, kamera hareketi görüntüyü germek yerine arkayı açar. Pus, ışık hüzmesi, odak, kumaş ve su hareketi katmanın kendi ayarlarıdır. İnsanlar ve araçlar hareket etmez. **Video değildir.** | CANLANDIRMA |
 | `visualisation` | Görünmeyenin görselleştirmesi: alan çizgileri, Güneş rüzgârı parçacıkları, uydu yörüngeleri. | BİLİMSEL GÖRSELLEŞTİRME |
 
 Hangi kaynakların açık olduğu ve render kalitesi `studio/config/visual.json`
@@ -274,6 +274,7 @@ npm run studio:narrate -- <id> [--voice <ses>]      # yalnızca seslendirme
 npm run studio:conform -- <id>                      # görüntüyü ölçülen sese yerleştir
 python scripts/studio/assets/build-sdo-clip.py studio/assets/clips/<ad>.json   # gerçek Güneş çekimi
 python scripts/studio/assets/build-plate.py studio/assets/plates/<ad>.json     # fotoğraftan derinlikli katman
+npx tsx scripts/studio/subtitles.ts <id>                                       # ölçülen altyazılardan altyazi.srt
 npm run studio:continuity -- <id>                   # plan sürekliliği
 npm run studio:qc -- <id>                           # teslim dosyasını denetle
 npm run studio:frames -- <id> --count 24 --safe     # kare tablosu

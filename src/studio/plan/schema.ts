@@ -98,6 +98,11 @@ const cameraTake = z.object({
 });
 
 const world = z.object({
+  /**
+   * "none": the film is made of plates and footage only, so the ray-traced
+   * planet is not drawn at all.
+   */
+  stage: z.enum(["earth", "none"]).default("earth"),
   ringSeed: z.string(),
   camera: z.object({ takes: z.array(cameraTake).min(1) }),
   tracks: z.object({
@@ -303,6 +308,40 @@ const overlay = z.discriminatedUnion("type", [
     brightness: z.number().default(1),
     contrast: z.number().default(1),
     saturation: z.number().default(1),
+    /**
+     * Camera travel into the picture: near things grow faster than far
+     * ones, around the point the camera heads for (image coordinates 0..1).
+     */
+    dolly: track.default([[0, 0]]),
+    heading: z.tuple([z.number(), z.number()]).default([0.5, 0.5]),
+    /** Depth the lens is focused on (1 near, 0 far) and how soft the rest is. */
+    focus: track.default([[0, 0.5]]),
+    blur: z.number().min(0).max(1).default(0),
+    /** Air between camera and distance: drifting haze in this colour. */
+    haze: track.default([[0, 0]]),
+    hazeColor: z.string().default("#d9c9ae"),
+    /** Shafts of light from the top of the frame, hidden by near objects. */
+    rays: track.default([[0, 0]]),
+    raysFrom: z.number().min(-1).max(1).default(-0.6),
+    /**
+     * How depth moves the picture. "displace" shifts each pixel by its own
+     * depth (fine for a slow drift); "march" walks the view ray through the
+     * depth map, so near things cover far ones during larger moves.
+     */
+    depthMode: z.enum(["displace", "march"]).default("displace"),
+    /**
+     * The picture with its near things painted out (build-plate.py,
+     * "nearFrom"). With it the plate is drawn as two layers and a camera
+     * move uncovers this instead of stretching the picture.
+     */
+    background: z.string().optional(),
+    /** Small unsteadiness of a hand-held or airborne camera, 0..1. */
+    handheld: z.number().min(0).max(1).default(0),
+    /** Cloth in the wind: saturated red banners sway a little. */
+    flutter: z.number().min(0).max(1).default(0),
+    /** Light glinting on water below this image row (0..1); 0 is none. */
+    waterFrom: z.number().min(0).max(1).default(0),
+    water: z.number().min(0).max(1).default(0),
   }),
   z.object({
     type: z.literal("birds"),
@@ -314,6 +353,20 @@ const overlay = z.discriminatedUnion("type", [
     /** Apparent size of a bird in pixels. */
     size: z.number().positive().default(16),
     opacity: track.default([[0, 1]]),
+    /** "dark": silhouettes against a day sky. "lit": lit from below at night. */
+    tone: z.enum(["lit", "dark"]).default("lit"),
+    direction: z.enum(["left", "right"]).default("left"),
+  }),
+  z.object({
+    /** Dust in the light, close to the lens. */
+    type: z.literal("motes"),
+    ...span,
+    count: z.number().int().positive().default(60),
+    seed: z.string(),
+    opacity: track.default([[0, 1]]),
+    color: z.string().default("#ffe2b0"),
+    /** Drift in pixels per second. */
+    drift: z.tuple([z.number(), z.number()]).default([14, -6]),
   }),
   /** Says what the viewer is looking at: footage, visualisation, render. */
   z.object({
@@ -384,7 +437,24 @@ const musicSection = z.object({
   chords: z.array(z.array(z.string()).min(1)).min(1),
   barSeconds: z.number().positive(),
   intensity: z.number().min(0).max(1),
-  layers: z.array(z.enum(["pad", "pulse", "arp", "bass", "air"])),
+  layers: z.array(
+    z.enum([
+      "pad",
+      "pulse",
+      "arp",
+      "bass",
+      "air",
+      // Orchestral voices, all synthesised.
+      "strings",
+      "celli",
+      "horns",
+      "ostinato",
+      "timpani",
+      "harp",
+    ]),
+  ),
+  /** A tune over the chords: [bar in the section, note, length in bars]. */
+  melody: z.array(z.tuple([z.number(), z.string(), z.number()])).default([]),
 });
 
 const sfx = z.object({
@@ -517,6 +587,8 @@ export const masterFilmPlanSchema = z.object({
   publish: z.object({
     coverAt: seconds,
     coverTitle: z.array(z.string()).min(1),
+    /** Which title line takes the accent colour; the one before last if unset. */
+    coverAccent: z.number().int().min(0).optional(),
     caption: z.string(),
     hashtags: z.array(z.string()),
   }),

@@ -53,6 +53,46 @@ export function createSynth(options: { duration: number }): {
       wet?: number;
     } & Pan,
   ): void;
+  strings(o: {
+    from: number;
+    to: number;
+    notes: string[];
+    gain: number;
+    attack?: number;
+    release?: number;
+    wet?: number;
+    players?: number;
+    cutoff?: number;
+    seed?: number;
+  }): void;
+  spiccato(
+    o: {
+      at: number;
+      note: string;
+      gain: number;
+      length?: number;
+      wet?: number;
+    } & Pan,
+  ): void;
+  horn(
+    o: {
+      from: number;
+      to: number;
+      note: string;
+      gain: number;
+      attack?: number;
+      release?: number;
+      wet?: number;
+    } & Pan,
+  ): void;
+  timpani(o: {
+    at: number;
+    note: string;
+    gain: number;
+    decay?: number;
+    wet?: number;
+    seed?: number;
+  }): void;
   write(
     file: string,
     o?: { gain?: number; fadeOut?: number; reverbMix?: number },
