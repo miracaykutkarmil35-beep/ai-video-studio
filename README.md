@@ -47,13 +47,13 @@ halkaları olsaydı?_ Tek kesintisiz çekim, 60 sn, 1080×1920, 30 fps, H.264 +
 AAC. Dört kare aralığı olarak render edilip yeniden kodlanmadan birleştirildi.
 **İnceleme bekliyor** — onaylanana kadar günlük otomatik üretim kapalıdır.
 
-| Dosya                                                                                            | Açıklama                                               |
-| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------ |
-| [`renders/ya-soyle-olsaydi-02.mp4`](renders/ya-soyle-olsaydi-02.mp4)                             | 60 sn'lik film (seslendirme + müzik)                   |
-| [`renders/ya-soyle-olsaydi-02-kapak.png`](renders/ya-soyle-olsaydi-02-kapak.png)                 | Reels kapak görseli                                    |
-| [`renders/ya-soyle-olsaydi-02-kareler.jpg`](renders/ya-soyle-olsaydi-02-kareler.jpg)             | Filmden eşit aralıklı 24 kare                          |
-| [`renders/ya-soyle-olsaydi-02-birlesimler.jpg`](renders/ya-soyle-olsaydi-02-birlesimler.jpg)     | 15/30/45. saniye birleşimlerinin iki yanındaki kareler |
-| [`studio/productions/ep-002-dunyanin-halkalari/`](studio/productions/ep-002-dunyanin-halkalari/) | Film planı, kaynaklar, süreklilik ve kalite raporları  |
+| Dosya                                                                                                                          | Açıklama                                               |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ |
+| [`renders/ya-soyle-olsaydi-02.mp4`](renders/ya-soyle-olsaydi-02.mp4)                                                           | 60 sn'lik film (seslendirme + müzik)                   |
+| [`studio/productions/ep-002-dunyanin-halkalari/kapak.jpg`](studio/productions/ep-002-dunyanin-halkalari/kapak.jpg)             | Reels kapak görseli                                    |
+| [`studio/productions/ep-002-dunyanin-halkalari/kareler.jpg`](studio/productions/ep-002-dunyanin-halkalari/kareler.jpg)         | Filmden eşit aralıklı 24 kare                          |
+| [`studio/productions/ep-002-dunyanin-halkalari/birlesimler.jpg`](studio/productions/ep-002-dunyanin-halkalari/birlesimler.jpg) | 15/30/45. saniye birleşimlerinin iki yanındaki kareler |
+| [`studio/productions/ep-002-dunyanin-halkalari/`](studio/productions/ep-002-dunyanin-halkalari/)                               | Film planı, kaynaklar, süreklilik ve kalite raporları  |
 
 ## Hızlı başlangıç
 

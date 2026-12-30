@@ -1,7 +1,9 @@
 /**
- * Serves films, covers and review sheets from the local repository, with
- * byte-range support so video can be scrubbed. Only used in local mode; on
- * GitHub the browser loads media from the release or raw address directly.
+ * Serves films, covers and review sheets that live in the repository, with
+ * byte-range support so video can be scrubbed: from disk in local mode,
+ * passed through from GitHub otherwise (GitHub serves raw files as generic
+ * binary, which browsers will not play). Films uploaded to a release are
+ * loaded from the release directly and never pass through here.
  * The session is checked by middleware before a request gets here.
  */
 import { createReadStream, existsSync, statSync } from "node:fs";
@@ -21,12 +23,44 @@ export const GET = async (request: NextRequest) => {
   const file = request.nextUrl.searchParams.get("file") ?? "";
   const type = TYPES[path.extname(file)];
   const full = path.resolve(LOCAL_ROOT, file);
+  const store = getStore();
   if (
-    getStore().mode !== "local" ||
     !type ||
-    !ALLOWED.some((dir) => full.startsWith(path.join(LOCAL_ROOT, dir))) ||
-    !existsSync(full)
+    !ALLOWED.some((dir) => full.startsWith(path.join(LOCAL_ROOT, dir)))
   ) {
+    return new NextResponse("Not found", { status: 404 });
+  }
+  const disposition: Record<string, string> = request.nextUrl.searchParams.has(
+    "download",
+  )
+    ? { "Content-Disposition": `attachment; filename="${path.basename(full)}"` }
+    : {};
+  if (store.fetchRaw) {
+    const upstream = await store.fetchRaw(
+      path.relative(LOCAL_ROOT, full),
+      request.headers.get("range"),
+    );
+    if (!upstream.ok || !upstream.body) {
+      return new NextResponse("Not found", { status: 404 });
+    }
+    const pass: Record<string, string> = {};
+    for (const name of ["content-range", "content-length", "accept-ranges"]) {
+      const value = upstream.headers.get(name);
+      if (value) {
+        pass[name] = value;
+      }
+    }
+    return new NextResponse(upstream.body, {
+      status: upstream.status,
+      headers: {
+        ...pass,
+        ...disposition,
+        "Content-Type": type,
+        "Cache-Control": "private, max-age=60",
+      },
+    });
+  }
+  if (!existsSync(full)) {
     return new NextResponse("Not found", { status: 404 });
   }
   const size = statSync(full).size;

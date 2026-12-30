@@ -24,8 +24,9 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
   const store = getStore();
   const video = mediaUrl(record.video?.file, record.video?.url);
   const cover = mediaUrl(record.cover?.file, record.cover?.url);
-  const download =
-    video && store.mode === "local" ? `${video}&download=1` : video;
+  const local = (url: string | null) =>
+    url?.startsWith("/api/media") ? `${url}&download=1` : url;
+  const download = local(video);
   const caption = plan
     ? `${plan.publish.caption}\n\n${plan.publish.hashtags.join(" ")}`
     : "";
@@ -82,11 +83,7 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
           </span>
         )}
         {cover ? (
-          <a
-            className="btn"
-            href={store.mode === "local" ? `${cover}&download=1` : cover}
-            download
-          >
+          <a className="btn" href={local(cover) ?? cover} download>
             Kapağı indir
           </a>
         ) : (
@@ -204,13 +201,18 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
 
           <Section title="Senaryo">
             <div className="card">
-              <Row title={plan.script.logline} />
-              {plan.script.arc.map((beat) => (
+              <div className="pad stack">
+                <p style={{ fontWeight: 600 }}>{plan.script.logline}</p>
+                <p className="prose" style={{ color: "var(--muted)" }}>
+                  {plan.script.arc}
+                </p>
+              </div>
+              {plan.scenes.map((scene) => (
                 <Row
-                  key={beat.beat}
-                  title={beat.beat}
-                  sub={beat.summary}
-                  value={`${beat.from}–${beat.to} sn`}
+                  key={scene.id}
+                  title={scene.title}
+                  sub={scene.purpose}
+                  value={`${scene.from}–${scene.to} sn`}
                 />
               ))}
               <Link
@@ -264,7 +266,7 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
                     {s.title}
                     <span className="sub">
                       {s.publisher}
-                      {s.note ? ` · ${s.note}` : ""}
+                      {s.accessed ? ` · erişim ${s.accessed}` : ""}
                     </span>
                   </span>
                 </a>
@@ -274,12 +276,16 @@ const Detail = async ({ params }: { params: Promise<{ id: string }> }) => {
               {plan.research.facts.map((f) => (
                 <Row
                   key={f.id}
-                  title={f.statement}
+                  title={f.text}
                   sub={`Gerçek · kaynak: ${f.sourceIds.join(", ")}`}
                 />
               ))}
               {plan.research.inferences.map((f) => (
-                <Row key={f.id} title={f.statement} sub="Varsayımsal çıkarım" />
+                <Row
+                  key={f.id}
+                  title={f.text}
+                  sub={`Varsayımsal çıkarım · ${f.basis}`}
+                />
               ))}
             </div>
           </Section>

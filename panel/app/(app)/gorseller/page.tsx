@@ -59,7 +59,7 @@ const Assets = async () => {
                     title={a.title}
                     sub={
                       <>
-                        {KIND[a.kind] ?? a.kind} · {a.source}
+                        {KIND[a.kind] ?? a.kind} · {a.origin}
                         <br />
                         Lisans: {a.licence}
                         {a.depictsHypothetical

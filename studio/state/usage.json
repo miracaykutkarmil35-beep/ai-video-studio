@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-30T00:38:05.442Z",
+  "items": [
+    {
+      "id": "actions",
+      "label": "GitHub Actions dakikaları",
+      "status": "ok",
+      "note": "Açık depo: standart çalıştırıcılarda dakika sınırı ve ücret yok."
+    },
+    {
+      "id": "repository",
+      "label": "Depo boyutu",
+      "status": "ok",
+      "used": 122,
+      "limit": 1000,
+      "unit": "MB",
+      "note": "GitHub'ın önerdiği üst sınır 1 GB. Filmler depoya değil Releases'a yüklenir."
+    },
+    {
+      "id": "file",
+      "label": "Film dosyası boyutu",
+      "status": "ok",
+      "used": 58,
+      "limit": 95,
+      "unit": "MB",
+      "note": "GitHub depoya 100 MB'tan büyük dosya kabul etmez; Releases'ta dosya başına sınır 2 GB."
+    },
+    {
+      "id": "paid",
+      "label": "Ücretli servisler",
+      "status": "ok",
+      "note": "Etkin ücretli servis yok. Seslendirme, müzik, görüntü ve render tamamen yerel ve ücretsiz."
+    }
+  ]
+}

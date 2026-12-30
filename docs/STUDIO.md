@@ -185,6 +185,8 @@ yapılır, 3 saatten fazla geciken saat atlanır. Bu kurallar
 
 ## 4. Yönetim paneli
 
+![Panel önizlemesi](panel-onizleme.jpg)
+
 `panel/` — Next.js 15, mobil öncelikli, karanlık/aydınlık tema. Bölümler:
 Özet, Konu havuzu, Üretim takvimi, Video kütüphanesi, Video detayı
 (oynatıcı, MP4 ve kapak indirme, paylaşım metni ve etiketler, senaryo,
@@ -236,3 +238,84 @@ npm run panel                                       # yönetim paneli
 
 Seslendirme için bir kez: `python -m venv .venv && .venv/bin/pip install -r scripts/studio/requirements.txt`
 (modeller ilk çalıştırmada `.cache/` altına iner, ~560 MB).
+
+## 6. Test edilenler
+
+| Ne                                | Nasıl                                                                                                                                                                     | Sonuç                                                                                                                                                              |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 60 sn'lik film, dört kare aralığı | `produce.ts` ile gerçek üretim                                                                                                                                            | 1800 kare, 60,000 sn, yeniden kodlamasız birleşim                                                                                                                  |
+| Parça sınırlarında süreklilik     | Teslim dosyasında kare farkı + parçasız render'la karşılaştırma                                                                                                           | 15/30/45. sn'de sıçrama yok (rapor: `qc.json`)                                                                                                                     |
+| Plan sürekliliği                  | `continuity.ts`                                                                                                                                                           | Geçti; geliştirme sırasında gerçek hatalar yakaladı                                                                                                                |
+| Seslendirme doğruluğu             | Whisper ile geri okuma                                                                                                                                                    | 15/15 satır                                                                                                                                                        |
+| Ses                               | EBU R128 ölçümü                                                                                                                                                           | −14,0 LUFS, tepe −2,6 dBFS, sessiz boşluk yok                                                                                                                      |
+| Zamanlama kuralları               | `npm run studio:test`                                                                                                                                                     | 14/14                                                                                                                                                              |
+| Zamanlanmış akışın kararları      | `run-slot.ts`, gerçek dosyalarla                                                                                                                                          | Kapalıyken, onay yokken, plan yokken ve duraklatılmışken doğru davranıyor                                                                                          |
+| Panel                             | Playwright, iPhone görünümü, üretim derlemesi                                                                                                                             | 38/38: giriş, yetkisiz erişim ve sahte çerez reddi, 13 sayfa, video oynatma/sarma/indirme, yol kaçırma reddi, gerçek yazma işlemi, otomasyonun onaysız açılamaması |
+| Parça düzeyinde yeniden render    | Kalite kontrol 47,1. sn'de tek karelik bir parlaklık sıçraması yakaladı (Güneş halka düzlemini geçerken); neden düzeltildi, yalnızca 3. ve 4. parça yeniden render edildi | Yeni film 24/24                                                                                                                                                    |
+| Panelin GitHub bağlantısı         | Bu depoya karşı okuma ve listeleme                                                                                                                                        | Çalışıyor                                                                                                                                                          |
+
+## 7. Ölçümler
+
+4 çekirdek, 15 GB bellek, GPU'suz bir bulut makinesinde, test filmi için
+ölçüldü (GitHub'ın açık depolara verdiği çalıştırıcılar da 4 çekirdeklidir;
+orada ayrıca ölçülmedi).
+
+| Adım                                            | Süre            |
+| ----------------------------------------------- | --------------- |
+| Seslendirme (15 satır, geri okuma dahil)        | 3 dk 45 sn      |
+| Müzik ve miks                                   | 15 sn           |
+| Render: 1800 kare, 4 parça 4 tarayıcıda paralel | 8 dk 42 sn      |
+| Birleştirme, kapak                              | 6 sn            |
+| Kalite kontrol                                  | 1 dk 39 sn      |
+| **Toplam**                                      | **14 dk 42 sn** |
+
+Aynı film tek tarayıcıda, dörtte bir boyutta bile 17 dk 54 sn sürdü: görüntüyü
+tarayıcı başına tek süreç çizdiği için parçaları ayrı tarayıcılarda aynı anda
+render etmek süreyi yarıdan fazla kısaltıyor.
+
+| Kalem                                       | Değer                                                 |
+| ------------------------------------------- | ----------------------------------------------------- |
+| Film dosyası                                | 58,2 MB (7,8 Mbit/sn tavanlı H.264, AAC 256 kbit/sn)  |
+| Depoya eklenen kayıt ve inceleme görselleri | film başına ~1 MB                                     |
+| Günde 4 film                                | ~1 saat işlem                                         |
+| Ayda 120 film                               | ~29 saat işlem, ~7 GB film (Releases), depoda ~120 MB |
+| Aylık maliyet                               | **0 ₺** (açık depo, ücretli servis yok)               |
+
+Depo şu an 122 MB. Ayda ~120 MB büyümeyle GitHub'ın önerdiği 1 GB sınırına
+yaklaşık 7 ayda ulaşılır; o noktadan önce inceleme görsellerinin de Releases'a
+taşınması gerekir. Üretim hattı 950 MB'ta kendini durdurur.
+
+## Çalışmayanlar ve sizden beklenenler
+
+Açık söylemek gerekirse sistem bugün **tam otonom değildir**. Eksikler:
+
+1. **Yapay zekâ yönetmeni yok.** Bir konuyu Master Film Plan'a çeviren adım
+   (araştırma, kaynak bulma, senaryo, kamera ve sahne tasarımı) bu filmde
+   elle yapıldı. Bunu otomatikleştirmek için bir dil modeli API'sine erişim
+   gerekir; bu oturumda öyle bir erişim yoktu, bu yüzden denenmemiş bir modül
+   yazıp "çalışıyor" demek yerine yeri boş bırakıldı. Otomasyon açıldığında
+   planı olmayan ilk konuda duraklar ve bunu panelde söyler. Aday: GitHub
+   Models (ücretsiz katman, depo içinden `models: read` izniyle). Karar ve
+   anahtar sizden; modelin uydurma kaynak üretme riski nedeniyle her filmde
+   kaynak onayı zorunlu kalmalıdır.
+2. **Tek görsel set var.** 200 konunun 50'si çekilebilir. İnsan, teknoloji,
+   tarih gibi konular için yeni setler (ör. veri/harita, soyut insan figürü,
+   şehir) yazılmalıdır.
+3. **Zamanlanmış iş akışı GitHub'da hiç çalışmadı.** Betikleri burada
+   çalıştırıldı ve sınandı, ancak iş akışı dosyası yalnızca varsayılan dalda
+   tetiklenir; bu dal birleştirilmeden GitHub üzerinde denenemez. İlk
+   çalıştırmada kurulum adımlarında düzeltme gerekebilir.
+4. **Releases'a yükleme denenmedi** (`publish.ts`); herkese açık bir sürüm
+   oluşturduğu için onayınız olmadan çalıştırılmadı. Test filmi bunun yerine
+   `renders/` altına eklendi.
+5. **Panelin GitHub üzerinden yazması ve "Yeniden üret" düğmesi** gerçek bir
+   belirteçle denenmedi (okuma denendi). Yerel kipte yazma işlemleri denendi.
+6. **Vercel'e dağıtım yapılmadı.** Hesap ve ortam değişkenleri sizde; ayrıca
+   ticari kullanımda Hobby planı uygun değildir (bkz. Bölüm 2).
+7. **Anlatıcı sesi** açık kaynaklı bir sentez sesidir; anlaşılır ama bir
+   seslendirme sanatçısı kadar doğal değildir.
+8. **Otomatik kalite kontrol** biçimi ve sürekliliği ölçer; filmin iyi olup
+   olmadığına karar veremez.
+
+Sizden beklenen ilk adım: test filmini izleyip onaylamak ya da düzeltme
+istemek. Onaydan önce günlük üretim açılmaz.

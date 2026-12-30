@@ -91,15 +91,13 @@ export type Plan = {
       title: string;
       publisher: string;
       url: string;
-      note?: string;
+      accessed?: string;
+      short?: string;
     }[];
-    facts: { id: string; statement: string; sourceIds: string[] }[];
-    inferences: { id: string; statement: string }[];
+    facts: { id: string; text: string; sourceIds: string[] }[];
+    inferences: { id: string; text: string; basis: string }[];
   };
-  script: {
-    logline: string;
-    arc: { beat: string; from: number; to: number; summary: string }[];
-  };
+  script: { logline: string; arc: string };
   narration: {
     voice: string;
     direction: string;
@@ -131,10 +129,10 @@ export type Plan = {
     id: string;
     kind: string;
     title: string;
-    source: string;
+    origin: string;
     licence: string;
     url?: string;
-    file?: string;
+    files?: string[];
     depictsHypothetical?: boolean;
     usedIn: string[];
   }[];
@@ -249,19 +247,13 @@ export const getProduction = async (id: string) => {
   return { record, plan, qc, narration };
 };
 
-/** Address the browser loads a film, cover or sheet from. */
-export const mediaUrl = (file: string | undefined, url?: string) => {
-  if (url) {
-    return url;
-  }
-  if (!file) {
-    return null;
-  }
-  const store = getStore();
-  return store.mode === "github"
-    ? store.publicUrl(file)
-    : `/api/media?file=${encodeURIComponent(file)}`;
-};
+/**
+ * Address the browser loads a film, cover or sheet from: the release address
+ * when the film was uploaded to one, otherwise the panel's own media route
+ * (which checks the session and never exposes the repository token).
+ */
+export const mediaUrl = (file: string | undefined, url?: string) =>
+  url ?? (file ? `/api/media?file=${encodeURIComponent(file)}` : null);
 
 export const STATUS_LABEL: Record<string, string> = {
   producing: "Üretiliyor",

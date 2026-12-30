@@ -281,7 +281,10 @@ void main() {
         // so the dense rings go dark and the thin ones glow.
         float reflected = (1.0 - exp(-tau * (1.0 / muS + 1.0 / muV))) * muS / (muS + muV);
         float through = abs(exp(-tau / muS) - exp(-tau / muV)) * muS / max(abs(muS - muV), 0.02);
-        float brightness = ro.y * uSun.y > 0.0 ? reflected : min(through, 1.0) * 0.8;
+        // Which face the camera sees changes as the Sun crosses the ring
+        // plane. Blend across a few degrees: a hard switch pops in one frame.
+        float sunSide = (ro.y >= 0.0 ? 1.0 : -1.0) * uSun.y;
+        float brightness = mix(min(through, 1.0) * 0.8, reflected, smoothstep(-0.07, 0.07, sunSide));
         float forward = pow(max(dot(rd, uSun), 0.0), 8.0);
         ringColor = profile.rgb * SUN_INTENSITY * (0.2 * brightness * (1.0 + 1.2 * forward)) * lit
           + profile.rgb * 0.012;

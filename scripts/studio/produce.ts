@@ -4,6 +4,7 @@
  *   npx tsx scripts/studio/produce.ts <production-id> [options]
  *
  *   --keep-narration   reuse the narration takes from the previous run
+ *   --rerender 3,4     render only these segments again; keep the others
  *   --segments N       override the number of render segments
  *   --scale 0.5        draft: render at reduced size (never for delivery)
  *   --crf 21           x264 quality (lower is better and larger)
@@ -33,6 +34,8 @@ import {
   writeJson,
 } from "./lib/production";
 import { openSession, ROOT } from "./lib/render";
+import { checkQuotas } from "./lib/quota";
+import { loadAutomation } from "./lib/state";
 import { mixFilm } from "./mix";
 import { runQc } from "./qc";
 import { writeScore } from "./score";
@@ -82,7 +85,7 @@ const main = async () => {
   const { fps, durationSeconds: duration } = plan.format;
   const frames = Math.round(duration * fps);
   const scale = Number(option("scale") ?? "1");
-  const crf = Number(option("crf") ?? "21");
+  const crf = Number(option("crf") ?? "23");
   const segments = Number(option("segments") ?? plan.format.renderSegments);
   const draft = scale !== 1;
   mkdirSync(paths.work, { recursive: true });
@@ -244,7 +247,21 @@ const main = async () => {
       }
     }
   };
-  const pending = [...ranges];
+  // After a defect in one stretch of the film, only the segments it touches
+  // are rendered again; the others are reused as they are.
+  const rerender = option("rerender")?.split(",").map(Number);
+  const reusable = (range: (typeof ranges)[number]) =>
+    Boolean(rerender) &&
+    !rerender?.includes(range.index + 1) &&
+    existsSync(range.part) &&
+    Number(probe(range.part).streams[0].nb_read_frames) ===
+      range.to - range.from + 1;
+  const pending = ranges.filter((range) => !reusable(range));
+  ranges
+    .filter((range) => !pending.includes(range))
+    .forEach((range) =>
+      log(`Parça ${range.index + 1}/${segments} yeniden kullanıldı`),
+    );
   try {
     await Promise.all(
       browsers.map(async (browser) => {
@@ -336,7 +353,14 @@ const main = async () => {
   await session.close();
   metrics.totalSeconds = Number(((Date.now() - total) / 1000).toFixed(1));
   metrics.megabytes = Number((statSync(paths.output).size / 1e6).toFixed(1));
-  record.metrics = metrics;
+  // A partial re-render says nothing about how long a film takes.
+  record.metrics = rerender
+    ? {
+        ...record.metrics,
+        rerenderSeconds: metrics.renderSeconds,
+        megabytes: metrics.megabytes,
+      }
+    : metrics;
   record.qc = { automated: qc.automated, ...qc.summary };
   record.video = {
     file: path.relative(ROOT, paths.output),
@@ -349,6 +373,8 @@ const main = async () => {
       .map((c) => c.title);
     fail(`Otomatik kalite kontrol başarısız: ${failed.join(", ")}`);
   }
+  // Measure the free limits after every film, for the panel.
+  checkQuotas(loadAutomation());
   record.status = "review";
   log(
     "Otomatik kalite kontrol geçti",
@@ -364,5 +390,20 @@ const main = async () => {
 
 main().catch((error) => {
   console.error(error.message ?? error);
+  // Whatever stopped the run, the record must not stay "producing".
+  const file = productionPaths(id).record;
+  if (existsSync(file)) {
+    const record = readJson<ProductionRecord>(file);
+    if (record.status === "producing") {
+      record.status = "failed";
+      record.updatedAt = new Date().toISOString();
+      record.history.push({
+        at: record.updatedAt,
+        event: "Üretim durdu",
+        detail: String(error.message ?? error).slice(0, 400),
+      });
+      writeJson(file, record);
+    }
+  }
   process.exit(1);
 });

@@ -118,7 +118,7 @@ export const runQc = async (id: string, session?: Session) => {
   add(
     "format.size",
     "Dosya boyutu",
-    megabytes < 100 ? "pass" : "warn",
+    megabytes < 95 ? "pass" : "fail",
     `${megabytes.toFixed(1)} MB, ${((megabytes * 8) / duration).toFixed(1)} Mbit/sn`,
   );
 
@@ -200,13 +200,20 @@ export const runQc = async (id: string, session?: Session) => {
       const local = median(diff.slice(Math.max(0, frame - 7), frame + 6));
       return value > 6 * Math.max(local, typical, 0.05) && value > 2.5;
     });
+  // A sudden change is only acceptable where the plan cuts the camera.
+  const plannedCuts = plan.world.camera.takes
+    .slice(1)
+    .map((take) => take.keys[0].t);
+  const unplanned = spikes.filter(
+    (s) => !plannedCuts.some((t) => Math.abs(t - s.frame / fps) <= 2 / fps),
+  );
   add(
     "picture.cuts",
     "Beklenmeyen sıçrama",
-    spikes.length === 0 ? "pass" : "warn",
-    spikes.length === 0
-      ? `Film boyunca ani sıçrama yok (tipik kare farkı ${typical.toFixed(2)}, en büyük ${Math.max(...diff).toFixed(2)})`
-      : `Ani değişim: ${spikes
+    unplanned.length === 0 ? "pass" : "fail",
+    unplanned.length === 0
+      ? `Film boyunca plansız ani değişim yok (tipik kare farkı ${typical.toFixed(2)}, en büyük ${Math.max(...diff).toFixed(2)}; planlı kesme: ${plannedCuts.length})`
+      : `Plansız ani değişim: ${unplanned
           .slice(0, 6)
           .map((s) => `${(s.frame / fps).toFixed(2)}. sn`)
           .join(", ")}`,
@@ -216,8 +223,11 @@ export const runQc = async (id: string, session?: Session) => {
   const own = session ?? (await openSession(filmProps(id)));
   const work = path.join(paths.work, "qc");
   mkdirSync(work, { recursive: true });
-  const psnrs: number[] = [];
-  for (const frame of boundaries.flatMap((b) => [b - 1, b])) {
+  // Compression alone makes a delivered frame differ from a fresh render
+  // of it, more so in fast motion. So the frames at each join are judged
+  // against frames a few steps away from it, which were encoded the same
+  // way but have no join next to them.
+  const psnr = async (frame: number) => {
     const direct = path.join(work, `direct-${frame}.png`);
     const delivered = path.join(work, `delivered-${frame}.png`);
     await own.still(frame, direct);
@@ -241,14 +251,29 @@ export const runQc = async (id: string, session?: Session) => {
       "null",
       "-",
     ]);
-    psnrs.push(Number(report.match(/average:([\d.]+|inf)/)?.[1] ?? 0));
+    const value = Number(report.match(/average:([\d.]+|inf)/)?.[1] ?? 0);
+    return Number.isFinite(value) ? value : 99;
+  };
+  const equivalence: { seconds: number; join: number; reference: number }[] =
+    [];
+  for (const b of boundaries) {
+    const join = Math.min(await psnr(b - 1), await psnr(b));
+    const reference = Math.min(await psnr(b - 7), await psnr(b + 6));
+    equivalence.push({ seconds: b / fps, join, reference });
   }
-  const worst = Math.min(...psnrs.map((v) => (Number.isFinite(v) ? v : 99)));
+  const broken = equivalence.filter(
+    (e) => e.join < e.reference - 3 || e.join < 24,
+  );
   add(
     "boundary.equivalence",
     "Parçalı render = tek parça render",
-    worst >= 30 ? "pass" : "fail",
-    `Birleşim noktalarındaki ${psnrs.length} kare, aynı karelerin doğrudan (parçasız) render'ıyla karşılaştırıldı: en düşük PSNR ${worst.toFixed(1)} dB (fark yalnızca video sıkıştırmasından)`,
+    broken.length === 0 ? "pass" : "fail",
+    `Birleşim kareleri, aynı karelerin doğrudan (parçasız) render'ıyla karşılaştırıldı. ${equivalence
+      .map(
+        (e) =>
+          `${e.seconds}. sn: ${e.join.toFixed(1)} dB (birleşimden uzak karelerde ${e.reference.toFixed(1)} dB)`,
+      )
+      .join("; ")}. Fark yalnızca video sıkıştırmasından.`,
   );
 
   // --- Sound ----------------------------------------------------------------------

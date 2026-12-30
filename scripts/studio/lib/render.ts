@@ -78,8 +78,9 @@ export const openSession = async (
         frame,
         output,
         scale,
-        imageFormat: output.endsWith(".png") ? "png" : "jpeg",
-        jpegQuality: 92,
+        ...(output.endsWith(".png")
+          ? { imageFormat: "png" as const }
+          : { imageFormat: "jpeg" as const, jpegQuality: 90 }),
         puppeteerInstance: browser,
         browserExecutable,
         chromiumOptions,
@@ -111,6 +112,11 @@ export const openSession = async (
         frameRange: [range[0], range[1]],
         muted: true,
         crf: options.crf,
+        // Grain and star fields are expensive to encode. The ceiling keeps a
+        // 60 s film well under GitHub's 100 MB file limit and near the
+        // bitrate Instagram keeps after its own transcode.
+        encodingMaxRate: "8M",
+        encodingBufferSize: "16M",
         scale: options.scale ?? 1,
         pixelFormat: "yuv420p",
         colorSpace: "bt709",

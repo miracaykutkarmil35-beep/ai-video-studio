@@ -18,8 +18,8 @@ export type Store = {
   read(file: string): Promise<string | null>;
   list(dir: string): Promise<string[]>;
   write(file: string, content: string, message: string): Promise<void>;
-  /** Address a browser can load a repository file from, or null. */
-  publicUrl(file: string): string | null;
+  /** Raw bytes of a repository file (GitHub only), optionally a byte range. */
+  fetchRaw?(file: string, range: string | null): Promise<Response>;
   /** Starts the production workflow. Absent when it cannot be started from here. */
   dispatch?(inputs: Record<string, string>): Promise<void>;
 };
@@ -44,7 +44,6 @@ const local = (): Store => ({
     await mkdir(path.dirname(full), { recursive: true });
     await writeFile(full, content);
   },
-  publicUrl: () => null,
 });
 
 const github = (repo: string, branch: string, token: string): Store => {
@@ -120,8 +119,17 @@ const github = (repo: string, branch: string, token: string): Store => {
         throw new Error(`GitHub ${response.status}: ${file} kaydedilemedi`);
       }
     },
-    publicUrl: (file) =>
-      `https://raw.githubusercontent.com/${repo}/${encodeURIComponent(branch)}/${encode(file)}`,
+    fetchRaw: (file, range) =>
+      fetch(
+        `https://raw.githubusercontent.com/${repo}/${encode(branch)}/${encode(file)}`,
+        {
+          cache: "no-store",
+          headers: {
+            Authorization: `Bearer ${token}`,
+            ...(range ? { Range: range } : {}),
+          },
+        },
+      ),
     dispatch: async (inputs) => {
       const response = await api("actions/workflows/studio.yml/dispatches", {
         method: "POST",
