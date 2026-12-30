@@ -1,0 +1,840 @@
+{
+  "voice": "elevenlabs-atakan",
+  "durationSeconds": 60.0,
+  "stats": {
+    "mode": "supplied",
+    "words": 93,
+    "speechSeconds": 38.51,
+    "wordsPerMinute": 144.9,
+    "syllablesPerSecond": 8.5,
+    "endsAtSeconds": 57.11,
+    "timeStretch": 1,
+    "wordTiming": "listened"
+  },
+  "lines": [
+    {
+      "id": "n01",
+      "startMs": 800.0,
+      "endMs": 3190,
+      "verified": true,
+      "heard": "Roma İmparatorluğu hiç yıkılmasaydı.",
+      "sourceMs": 50.0
+    },
+    {
+      "id": "n02",
+      "startMs": 3430.0,
+      "endMs": 5510,
+      "verified": true,
+      "heard": "Bugün nasıl bir dünyada yaşıyor olurduk?",
+      "sourceMs": 2680.0
+    },
+    {
+      "id": "n03",
+      "startMs": 7600.0,
+      "endMs": 10180,
+      "verified": true,
+      "heard": "Baturoma 476 yılında yıkıldı.",
+      "sourceMs": 5750.0
+    },
+    {
+      "id": "n04",
+      "startMs": 10600.0,
+      "endMs": 14080,
+      "verified": true,
+      "heard": "Doğur Omaysa 1453 yılına kadar varlığını sürdürdü.",
+      "sourceMs": 8750.0
+    },
+    {
+      "id": "n05",
+      "startMs": 15500.0,
+      "endMs": 17570,
+      "verified": true,
+      "heard": "Peki tarih farklı ilerleseydi?",
+      "sourceMs": 12750.0
+    },
+    {
+      "id": "n06",
+      "startMs": 19000.0,
+      "endMs": 20470,
+      "verified": true,
+      "heard": "Buradan sonrası bir varsayım.",
+      "sourceMs": 15760.0
+    },
+    {
+      "id": "n07",
+      "startMs": 24600.0,
+      "endMs": 29050,
+      "verified": true,
+      "heard": "Belki de bugün, mermer sütünların arasından elektrikli trenler geçiyor olurdu.",
+      "sourceMs": 17760.0
+    },
+    {
+      "id": "n08",
+      "startMs": 32300.0,
+      "endMs": 34430,
+      "verified": true,
+      "heard": "Roma Senatosu hala kararlar alıyor.",
+      "sourceMs": 22650.0
+    },
+    {
+      "id": "n09",
+      "startMs": 34670.0,
+      "endMs": 39020,
+      "verified": true,
+      "heard": "Latincayse dünyanın en etkili dillerinden biri olmayı sürdürüyor olabilirdi.",
+      "sourceMs": 25020.0
+    },
+    {
+      "id": "n10",
+      "startMs": 41600.0,
+      "endMs": 41980,
+      "verified": true,
+      "heard": "Ancak...",
+      "sourceMs": 29960.0
+    },
+    {
+      "id": "n11",
+      "startMs": 42160.0,
+      "endMs": 43950,
+      "verified": true,
+      "heard": "İmparatorluğun ayakta kalması,",
+      "sourceMs": 30520.0
+    },
+    {
+      "id": "n12",
+      "startMs": 44090.0,
+      "endMs": 46160,
+      "verified": true,
+      "heard": "Daha iyi bir dünya anlamına gelmezdi.",
+      "sourceMs": 32450.0
+    },
+    {
+      "id": "n13",
+      "startMs": 46590.0,
+      "endMs": 49260,
+      "verified": true,
+      "heard": "Kölelik, fetihler ve güç mücadeleleri",
+      "sourceMs": 34950.0
+    },
+    {
+      "id": "n14",
+      "startMs": 49420.0,
+      "endMs": 52020,
+      "verified": true,
+      "heard": "Tarihin akışını bambaşka yönlere taşıyabilirdi.",
+      "sourceMs": 37780.0
+    },
+    {
+      "id": "n15",
+      "startMs": 52900.0,
+      "endMs": 53300,
+      "verified": true,
+      "heard": "Peki.",
+      "sourceMs": 40990.0
+    },
+    {
+      "id": "n16",
+      "startMs": 53510.0,
+      "endMs": 57110,
+      "verified": true,
+      "heard": "2000 yıllık bir imparatorluğun vatandaşı olmak ister miydiniz?",
+      "sourceMs": 41600.0
+    }
+  ],
+  "pages": [
+    {
+      "lineId": "n01",
+      "text": "Roma İmparatorluğu",
+      "startMs": 800,
+      "endMs": 1884,
+      "words": [
+        {
+          "text": "Roma",
+          "startMs": 800,
+          "endMs": 1064
+        },
+        {
+          "text": "İmparatorluğu",
+          "startMs": 1064,
+          "endMs": 1884
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "hiç yıkılmasaydı,",
+      "startMs": 1884,
+      "endMs": 3190,
+      "words": [
+        {
+          "text": "hiç",
+          "startMs": 1884,
+          "endMs": 2182
+        },
+        {
+          "text": "yıkılmasaydı,",
+          "startMs": 2182,
+          "endMs": 3190
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "bugün nasıl bir dünyada",
+      "startMs": 3430,
+      "endMs": 4754,
+      "words": [
+        {
+          "text": "bugün",
+          "startMs": 3430,
+          "endMs": 3761
+        },
+        {
+          "text": "nasıl",
+          "startMs": 3761,
+          "endMs": 4092
+        },
+        {
+          "text": "bir",
+          "startMs": 4092,
+          "endMs": 4273
+        },
+        {
+          "text": "dünyada",
+          "startMs": 4273,
+          "endMs": 4754
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "yaşıyor olurduk?",
+      "startMs": 4754,
+      "endMs": 5510,
+      "words": [
+        {
+          "text": "yaşıyor",
+          "startMs": 4754,
+          "endMs": 5252
+        },
+        {
+          "text": "olurduk?",
+          "startMs": 5252,
+          "endMs": 5510
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "Batı Roma,",
+      "startMs": 7600,
+      "endMs": 8290,
+      "words": [
+        {
+          "text": "Batı",
+          "startMs": 7600,
+          "endMs": 7885
+        },
+        {
+          "text": "Roma,",
+          "startMs": 7885,
+          "endMs": 8290
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "476 yılında yıkıldı.",
+      "startMs": 8390,
+      "endMs": 10180,
+      "words": [
+        {
+          "text": "476",
+          "startMs": 8390,
+          "endMs": 9385
+        },
+        {
+          "text": "yılında",
+          "startMs": 9385,
+          "endMs": 9753
+        },
+        {
+          "text": "yıkıldı.",
+          "startMs": 9753,
+          "endMs": 10180
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Doğu Roma ise",
+      "startMs": 10600,
+      "endMs": 11515,
+      "words": [
+        {
+          "text": "Doğu",
+          "startMs": 10600,
+          "endMs": 10855
+        },
+        {
+          "text": "Roma",
+          "startMs": 10855,
+          "endMs": 11111
+        },
+        {
+          "text": "ise",
+          "startMs": 11111,
+          "endMs": 11515
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "1453 yılına kadar",
+      "startMs": 11515,
+      "endMs": 13099,
+      "words": [
+        {
+          "text": "1453",
+          "startMs": 11515,
+          "endMs": 12412
+        },
+        {
+          "text": "yılına",
+          "startMs": 12412,
+          "endMs": 12808
+        },
+        {
+          "text": "kadar",
+          "startMs": 12808,
+          "endMs": 13099
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "varlığını sürdürdü.",
+      "startMs": 13099,
+      "endMs": 14080,
+      "words": [
+        {
+          "text": "varlığını",
+          "startMs": 13099,
+          "endMs": 13581
+        },
+        {
+          "text": "sürdürdü.",
+          "startMs": 13581,
+          "endMs": 14080
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Peki tarih",
+      "startMs": 15500,
+      "endMs": 16357,
+      "words": [
+        {
+          "text": "Peki",
+          "startMs": 15500,
+          "endMs": 15908
+        },
+        {
+          "text": "tarih",
+          "startMs": 15908,
+          "endMs": 16357
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "farklı ilerleseydi?",
+      "startMs": 16357,
+      "endMs": 17570,
+      "words": [
+        {
+          "text": "farklı",
+          "startMs": 16357,
+          "endMs": 16800
+        },
+        {
+          "text": "ilerleseydi?",
+          "startMs": 16800,
+          "endMs": 17570
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "Buradan sonrası",
+      "startMs": 19000,
+      "endMs": 19795,
+      "words": [
+        {
+          "text": "Buradan",
+          "startMs": 19000,
+          "endMs": 19338
+        },
+        {
+          "text": "sonrası",
+          "startMs": 19338,
+          "endMs": 19795
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "bir varsayım.",
+      "startMs": 19795,
+      "endMs": 20470,
+      "words": [
+        {
+          "text": "bir",
+          "startMs": 19795,
+          "endMs": 20031
+        },
+        {
+          "text": "varsayım.",
+          "startMs": 20031,
+          "endMs": 20470
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Belki de bugün,",
+      "startMs": 24600,
+      "endMs": 25450,
+      "words": [
+        {
+          "text": "Belki",
+          "startMs": 24600,
+          "endMs": 24946
+        },
+        {
+          "text": "de",
+          "startMs": 24946,
+          "endMs": 25164
+        },
+        {
+          "text": "bugün,",
+          "startMs": 25164,
+          "endMs": 25450
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "mermer sütunların arasından",
+      "startMs": 25630,
+      "endMs": 27140,
+      "words": [
+        {
+          "text": "mermer",
+          "startMs": 25630,
+          "endMs": 26019
+        },
+        {
+          "text": "sütunların",
+          "startMs": 26019,
+          "endMs": 26503
+        },
+        {
+          "text": "arasından",
+          "startMs": 26503,
+          "endMs": 27140
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "elektrikli trenler",
+      "startMs": 27260,
+      "endMs": 28238,
+      "words": [
+        {
+          "text": "elektrikli",
+          "startMs": 27260,
+          "endMs": 27815
+        },
+        {
+          "text": "trenler",
+          "startMs": 27815,
+          "endMs": 28238
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "geçiyor olurdu.",
+      "startMs": 28238,
+      "endMs": 29050,
+      "words": [
+        {
+          "text": "geçiyor",
+          "startMs": 28238,
+          "endMs": 28777
+        },
+        {
+          "text": "olurdu.",
+          "startMs": 28777,
+          "endMs": 29050
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "Roma Senatosu",
+      "startMs": 32300,
+      "endMs": 33128,
+      "words": [
+        {
+          "text": "Roma",
+          "startMs": 32300,
+          "endMs": 32576
+        },
+        {
+          "text": "Senatosu",
+          "startMs": 32576,
+          "endMs": 33128
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "hâlâ kararlar alıyor,",
+      "startMs": 33128,
+      "endMs": 34430,
+      "words": [
+        {
+          "text": "hâlâ",
+          "startMs": 33128,
+          "endMs": 33438
+        },
+        {
+          "text": "kararlar",
+          "startMs": 33438,
+          "endMs": 34025
+        },
+        {
+          "text": "alıyor,",
+          "startMs": 34025,
+          "endMs": 34430
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "Latince ise",
+      "startMs": 34670,
+      "endMs": 35410,
+      "words": [
+        {
+          "text": "Latince",
+          "startMs": 34670,
+          "endMs": 35144
+        },
+        {
+          "text": "ise",
+          "startMs": 35144,
+          "endMs": 35410
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "dünyanın en etkili dillerinden biri",
+      "startMs": 35540,
+      "endMs": 37482,
+      "words": [
+        {
+          "text": "dünyanın",
+          "startMs": 35540,
+          "endMs": 36012
+        },
+        {
+          "text": "en",
+          "startMs": 36012,
+          "endMs": 36270
+        },
+        {
+          "text": "etkili",
+          "startMs": 36270,
+          "endMs": 36627
+        },
+        {
+          "text": "dillerinden",
+          "startMs": 36627,
+          "endMs": 37265
+        },
+        {
+          "text": "biri",
+          "startMs": 37265,
+          "endMs": 37482
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "olmayı sürdürüyor olabilirdi.",
+      "startMs": 37482,
+      "endMs": 39020,
+      "words": [
+        {
+          "text": "olmayı",
+          "startMs": 37482,
+          "endMs": 37854
+        },
+        {
+          "text": "sürdürüyor",
+          "startMs": 37854,
+          "endMs": 38460
+        },
+        {
+          "text": "olabilirdi.",
+          "startMs": 38460,
+          "endMs": 39020
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "Ancak,",
+      "startMs": 41600,
+      "endMs": 41980,
+      "words": [
+        {
+          "text": "Ancak,",
+          "startMs": 41600,
+          "endMs": 41980
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "imparatorluğun ayakta kalması,",
+      "startMs": 42160,
+      "endMs": 43950,
+      "words": [
+        {
+          "text": "imparatorluğun",
+          "startMs": 42160,
+          "endMs": 42949
+        },
+        {
+          "text": "ayakta",
+          "startMs": 42949,
+          "endMs": 43375
+        },
+        {
+          "text": "kalması,",
+          "startMs": 43375,
+          "endMs": 43950
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "daha iyi bir dünya",
+      "startMs": 44090,
+      "endMs": 45051,
+      "words": [
+        {
+          "text": "daha",
+          "startMs": 44090,
+          "endMs": 44237
+        },
+        {
+          "text": "iyi",
+          "startMs": 44237,
+          "endMs": 44537
+        },
+        {
+          "text": "bir",
+          "startMs": 44537,
+          "endMs": 44697
+        },
+        {
+          "text": "dünya",
+          "startMs": 44697,
+          "endMs": 45051
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "anlamına gelmezdi.",
+      "startMs": 45051,
+      "endMs": 46160,
+      "words": [
+        {
+          "text": "anlamına",
+          "startMs": 45051,
+          "endMs": 45470
+        },
+        {
+          "text": "gelmezdi.",
+          "startMs": 45470,
+          "endMs": 46160
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "Kölelik, fetihler",
+      "startMs": 46590,
+      "endMs": 47901,
+      "words": [
+        {
+          "text": "Kölelik,",
+          "startMs": 46590,
+          "endMs": 47225
+        },
+        {
+          "text": "fetihler",
+          "startMs": 47225,
+          "endMs": 47901
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "ve güç mücadeleleri",
+      "startMs": 47901,
+      "endMs": 49260,
+      "words": [
+        {
+          "text": "ve",
+          "startMs": 47901,
+          "endMs": 48066
+        },
+        {
+          "text": "güç",
+          "startMs": 48066,
+          "endMs": 48385
+        },
+        {
+          "text": "mücadeleleri",
+          "startMs": 48385,
+          "endMs": 49260
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "tarihin akışını",
+      "startMs": 49420,
+      "endMs": 50159,
+      "words": [
+        {
+          "text": "tarihin",
+          "startMs": 49420,
+          "endMs": 49878
+        },
+        {
+          "text": "akışını",
+          "startMs": 49878,
+          "endMs": 50159
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "bambaşka yönlere taşıyabilirdi.",
+      "startMs": 50159,
+      "endMs": 52020,
+      "words": [
+        {
+          "text": "bambaşka",
+          "startMs": 50159,
+          "endMs": 50773
+        },
+        {
+          "text": "yönlere",
+          "startMs": 50773,
+          "endMs": 51239
+        },
+        {
+          "text": "taşıyabilirdi.",
+          "startMs": 51239,
+          "endMs": 52020
+        }
+      ]
+    },
+    {
+      "lineId": "n15",
+      "text": "Peki,",
+      "startMs": 52900,
+      "endMs": 53300,
+      "words": [
+        {
+          "text": "Peki,",
+          "startMs": 52900,
+          "endMs": 53300
+        }
+      ]
+    },
+    {
+      "lineId": "n16",
+      "text": "iki bin yıllık bir imparatorluğun",
+      "startMs": 53510,
+      "endMs": 55202,
+      "words": [
+        {
+          "text": "iki",
+          "startMs": 53510,
+          "endMs": 53684
+        },
+        {
+          "text": "bin",
+          "startMs": 53684,
+          "endMs": 53900
+        },
+        {
+          "text": "yıllık",
+          "startMs": 53900,
+          "endMs": 54273
+        },
+        {
+          "text": "bir",
+          "startMs": 54273,
+          "endMs": 54489
+        },
+        {
+          "text": "imparatorluğun",
+          "startMs": 54489,
+          "endMs": 55202
+        }
+      ]
+    },
+    {
+      "lineId": "n16",
+      "text": "vatandaşı olmak ister miydiniz?",
+      "startMs": 55202,
+      "endMs": 57110,
+      "words": [
+        {
+          "text": "vatandaşı",
+          "startMs": 55202,
+          "endMs": 55750
+        },
+        {
+          "text": "olmak",
+          "startMs": 55750,
+          "endMs": 56040
+        },
+        {
+          "text": "ister",
+          "startMs": 56040,
+          "endMs": 56389
+        },
+        {
+          "text": "miydiniz?",
+          "startMs": 56389,
+          "endMs": 57110
+        }
+      ]
+    }
+  ]
+}
