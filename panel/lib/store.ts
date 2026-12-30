@@ -119,17 +119,19 @@ const github = (repo: string, branch: string, token: string): Store => {
         throw new Error(`GitHub ${response.status}: ${file} kaydedilemedi`);
       }
     },
-    fetchRaw: (file, range) =>
-      fetch(
-        `https://raw.githubusercontent.com/${repo}/${encode(branch)}/${encode(file)}`,
-        {
-          cache: "no-store",
-          headers: {
-            Authorization: `Bearer ${token}`,
-            ...(range ? { Range: range } : {}),
-          },
-        },
-      ),
+    fetchRaw: async (file, range) => {
+      const url = `https://raw.githubusercontent.com/${repo}/${encode(branch)}/${encode(file)}`;
+      const headers: Record<string, string> = range ? { Range: range } : {};
+      const withToken = await fetch(url, {
+        cache: "no-store",
+        headers: { ...headers, Authorization: `Bearer ${token}` },
+      });
+      // A token that may read the API is not always accepted for raw files;
+      // a public repository serves them without one.
+      return withToken.ok
+        ? withToken
+        : fetch(url, { cache: "no-store", headers });
+    },
     dispatch: async (inputs) => {
       const response = await api("actions/workflows/studio.yml/dispatches", {
         method: "POST",
