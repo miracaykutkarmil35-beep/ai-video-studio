@@ -297,7 +297,7 @@ plan=dict(version=1,standard=2,id=PID,series=dict(name="YA ŞÖYLE OLSAYDI?",epi
   "Renk düzeni, gren ve yazı konumları film boyunca aynıdır.",
   "Görüntü, seslendirmenin ölçülen zamanlarına göre yerleştirilir; ses görüntüye uydurulmaz."],
   limits=old['continuity']['limits']),
- publish=dict(coverAt=round(at("roma-modern-2")['_in']+1.6,2),coverTitle=["Roma","İmparatorluğu","hiç","yıkılmasaydı?"],coverAccent=3,caption=caption,
+ publish=dict(coverAt=round(at("roma-modern-1")['_in']+1.5,2),coverTitle=["Roma","İmparatorluğu","hiç","yıkılmasaydı?"],coverAccent=3,caption=caption,
   hashtags=["#yaşöyleolsaydı","#tarih","#roma","#romaimparatorluğu","#alternatiftarih","#bizans","#istanbul","#belgesel","#merakedilenler","#bilgi","#keşfet"]),
 )
 json.dump(plan,open(f'{DIR}/plan.src.json','w'),ensure_ascii=False,indent=2)

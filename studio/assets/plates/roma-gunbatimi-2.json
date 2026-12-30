@@ -11,6 +11,5 @@
   "upscale": 4,
   "keepPlain": 0.2,
   "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
-  "depthBlur": 3.5,
-  "depthDilate": 6
+  "depthBlur": 12
 }

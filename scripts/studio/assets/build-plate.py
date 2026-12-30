@@ -182,7 +182,9 @@ def behind(image: np.ndarray, raw: np.ndarray, near: float) -> tuple[np.ndarray,
     far = cv2.resize(far, (w, h), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
     back_depth = raw * (1 - strip[..., 0]) + far * strip[..., 0]
     matte = cv2.GaussianBlur(cv2.dilate(mask, disc(1)), (0, 0), 0.8 * unit).astype(np.float32) / 255
-    return back, cv2.GaussianBlur(back_depth, (0, 0), 0.9 * unit), matte
+    # The background's depth is kept soft: many small steps (trees, roofs)
+    # would tear when the camera moves; a slope only stretches a little.
+    return back, cv2.GaussianBlur(back_depth, (0, 0), 3.0 * unit), matte
 
 
 def main() -> None:
