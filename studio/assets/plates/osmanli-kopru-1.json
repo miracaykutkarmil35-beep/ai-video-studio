@@ -1,0 +1,19 @@
+{
+  "id": "osmanli-kopru-1",
+  "title": "Galata Köprüsü, eski şehre bakış (fotokrom, y. 1890-1900)",
+  "source": ".cache/reference/osmanli/loc/ppmsc-06061.tif",
+  "crop": [
+    420,
+    45,
+    1694,
+    2310
+  ],
+  "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection",
+  "reference": "LC-DIG-ppmsc-06061",
+  "url": "https://www.loc.gov/pictures/item/2001699426/",
+  "licence": "No known restrictions on reproduction (kamu malı sayılır)",
+  "note": "Arşiv taraması; kaynak dosya depoda tutulmaz, yukarıdaki adresten indirilir (master TIFF). Yalnızca dikey kadraj kesildi; görüntü yeniden boyanmadı.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.6
+}

@@ -1,0 +1,17 @@
+{
+  "id": "osmanli-meclis-1",
+  "title": "Meclis-i Mebusan üyeleri salonda (Bain News Service, 1912)",
+  "source": ".cache/reference/osmanli/loc/04028.tif",
+  "crop": [
+    3000,
+    450,
+    4969,
+    3950
+  ],
+  "origin": "Library of Congress, Prints & Photographs Division, George Grantham Bain Collection",
+  "reference": "LC-DIG-ggbain-04028",
+  "url": "https://www.loc.gov/pictures/item/2014684022/",
+  "licence": "No known restrictions on publication",
+  "note": "Arşiv taraması; kaynak dosya depoda tutulmaz, yukarıdaki adresten indirilir (master TIFF). Yalnızca dikey kadraj kesildi; görüntü yeniden boyanmadı.",
+  "depthBlur": 12
+}

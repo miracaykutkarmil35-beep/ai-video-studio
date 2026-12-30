@@ -1,0 +1,17 @@
+{
+  "id": "osmanli-sultan",
+  "title": "Sultan VI. Mehmed İstanbul sokaklarında, saltanat arabasında (1920)",
+  "source": ".cache/reference/osmanli/loc/3c39304.tif",
+  "crop": [
+    2100,
+    800,
+    4012,
+    4200
+  ],
+  "origin": "Library of Congress, Prints & Photographs Division",
+  "reference": "LC-USZ62-139304",
+  "url": "https://www.loc.gov/pictures/item/2010650583/",
+  "licence": "No known restrictions on publication",
+  "note": "Arşiv taraması; kaynak dosya depoda tutulmaz, yukarıdaki adresten indirilir (master TIFF). Yalnızca dikey kadraj kesildi; görüntü yeniden boyanmadı.",
+  "depthBlur": 12
+}
