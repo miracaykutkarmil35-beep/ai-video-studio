@@ -449,12 +449,130 @@ export const runQc = async (id: string, session?: Session) => {
       !untouched
         ? "fail"
         : ratio === null
-          ? "warn"
+          ? stats.mode === "supplied"
+            ? "pass"
+            : "warn"
           : ratio > 1.15
             ? "fail"
             : "pass",
-      `${stats.mode === "take" ? "Tek parça okuma" : "Cümle cümle okuma"}; kayıttan sonra hız değiştirme yok. Ölçülen hız ${stats.syllablesPerSecond} birim/sn${reference ? `, aynı sesin örnek metindeki hızı ${reference} (oran ${ratio?.toFixed(2)})` : "; bu ses için örnek ölçümü yok"}`,
+      `${stats.mode === "supplied" ? "Kanal sahibinin verdiği kayıt" : stats.mode === "take" ? "Tek parça okuma" : "Cümle cümle okuma"}; kayıttan sonra hız değiştirme yok. Ölçülen hız ${stats.syllablesPerSecond} birim/sn${reference ? `, aynı sesin örnek metindeki hızı ${reference} (oran ${ratio?.toFixed(2)})` : "; bu ses için örnek ölçümü yok"}`,
     );
+    // A supplied recording has to be in the film as it was handed over:
+    // every line is compared, sample by sample, with the same stretch of
+    // the file. Any change of speed, pitch or tone would break the match.
+    if (stats.mode === "supplied" && plan.narration.recording) {
+      const FULL = 48000;
+      const source = samples(path.join(ROOT, plan.narration.recording), FULL);
+      const placedVoice = samples(paths.voice, FULL);
+      let worst = 1;
+      let worstLine = "";
+      for (const line of narration.lines) {
+        if (line.sourceMs === undefined) {
+          continue;
+        }
+        const from = Math.round((line.sourceMs / 1000) * FULL);
+        const to = Math.round((line.startMs / 1000) * FULL);
+        const length = Math.round(((line.endMs - line.startMs) / 1000) * FULL);
+        // Times are stored in milliseconds; allow the rounding a few samples.
+        let best = -1;
+        for (let lag = -4; lag <= 4; lag++) {
+          let dot = 0;
+          let a2 = 0;
+          let b2 = 0;
+          for (let i = 0; i < length; i++) {
+            const a = source[from + i] ?? 0;
+            const b = placedVoice[to + lag + i] ?? 0;
+            dot += a * b;
+            a2 += a * a;
+            b2 += b * b;
+          }
+          best = Math.max(best, dot / Math.sqrt(a2 * b2 || 1));
+        }
+        if (best < worst) {
+          worst = best;
+          worstLine = line.id;
+        }
+      }
+      add(
+        "voice.untouched",
+        "Verilen kayıt değiştirilmedi",
+        worst >= 0.999 ? "pass" : "fail",
+        worst >= 0.999
+          ? `Filmin anlatım kanalı, verilen kayıtla örnek örnek karşılaştırıldı: en düşük benzerlik ${worst.toFixed(5)} (1 = birebir). Hız, perde ve tını aynı; yalnızca genel seviye ve paragraf aralarındaki sessizlik değişti`
+          : `${worstLine} satırı verilen kayıtla eşleşmiyor (benzerlik ${worst.toFixed(4)})`,
+      );
+      // The finished mix passes one peak limiter. How much it takes off the
+      // voice is measured from the mix before and after it, so the report
+      // does not claim more than "unchanged up to the final limiter".
+      const preFile = paths.mix.replace(/\.wav$/, ".pre.wav");
+      if (existsSync(preFile) && existsSync(paths.mix)) {
+        const pre = samples(preFile, FULL);
+        const post = samples(paths.mix, FULL);
+        const probe = Math.round((narration.lines[0].startMs / 1000) * FULL);
+        let delay = 0;
+        let bestDot = -Infinity;
+        for (let lag = 0; lag <= 480; lag++) {
+          let dot = 0;
+          for (let i = 0; i < FULL; i++) {
+            dot += (pre[probe + i] ?? 0) * (post[probe + lag + i] ?? 0);
+          }
+          if (dot > bestDot) {
+            bestDot = dot;
+            delay = lag;
+          }
+        }
+        const WINDOW = 96; // 2 ms
+        const ratios: { db: number; level: number; speech: boolean }[] = [];
+        const speaking = (seconds: number) =>
+          narration.lines.some(
+            (l) => seconds >= l.startMs / 1000 && seconds <= l.endMs / 1000,
+          );
+        for (let at = 0; at + WINDOW + delay < post.length; at += WINDOW) {
+          let before = 0;
+          let after = 0;
+          for (let i = 0; i < WINDOW; i++) {
+            before = Math.max(before, Math.abs(pre[at + i] ?? 0));
+            after = Math.max(after, Math.abs(post[at + delay + i] ?? 0));
+          }
+          if (before > 0.05 && after > 0) {
+            ratios.push({
+              db: 20 * Math.log10(after / before),
+              level: before,
+              speech: speaking(at / FULL),
+            });
+          }
+        }
+        // Quiet windows pass the limiter untouched: they give the plain gain.
+        const plain = median(
+          ratios.filter((r) => r.level < 0.25).map((r) => r.db),
+        );
+        const spoken = ratios.filter((r) => r.speech);
+        const reduced = spoken.map((r) => plain - r.db);
+        const most = Math.max(0, ...reduced);
+        const share =
+          (100 * reduced.filter((d) => d > 1).length) /
+          Math.max(1, spoken.length);
+        add(
+          "voice.peaks",
+          "Son kattaki tepe sınırlayıcı",
+          most <= 3 && share <= 2 ? "pass" : "warn",
+          `Filmin son ses katında tek bir tepe sınırlayıcı vardır. Konuşma sırasında 2 ms'lik pencerelerin %${share.toFixed(1)}'inde 1 dB'den fazla, en çok ${most.toFixed(1)} dB indirme yaptı; geri kalan her yerde anlatım ${plain >= 0 ? "+" : ""}${plain.toFixed(1)} dB sabit kazançla geçti`,
+        );
+      }
+    }
+    const catalogue = readJson<{
+      voices: { id: string; licenceBasis?: string; licence: string }[];
+    }>(path.join(ROOT, "studio/config/voices.json")).voices.find(
+      (v) => v.id === narration.voice,
+    );
+    if (catalogue?.licenceBasis === "owner") {
+      add(
+        "voice.licence",
+        "Ses lisansı",
+        "warn",
+        `Bu sesin yayın hakkı depoda doğrulanamaz; kanal sahibinin beyanına dayanır. ${catalogue.licence}`,
+      );
+    }
     add(
       "voice.length",
       "Metin uzunluğu ve bitiş",

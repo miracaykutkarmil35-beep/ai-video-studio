@@ -1,0 +1,2562 @@
+{
+  "version": 1,
+  "standard": 2,
+  "id": "ep-002-manyetik-kalkan-v2",
+  "series": {
+    "name": "YA ŞÖYLE OLSAYDI?",
+    "episode": 2
+  },
+  "topic": {
+    "id": "uzay-manyetik-alan",
+    "category": "Uzay",
+    "question": "Dünya'nın manyetik alanı 24 saatliğine yok olsaydı?"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 60,
+    "renderSegments": 4
+  },
+  "research": {
+    "notes": [
+      "Senaryo varsayımsaldır: NASA'ya göre manyetik alanın tümüyle yok olduğuna dair bir bulgu yoktur; kutup tersinmelerinde alan zayıflar ama kaybolmaz.",
+      "Güneş rüzgârı sürekli bir parçacık akışıdır (400-800 km/s); Güneş patlaması ise ışımadır. Astronotlar için asıl risk, fırtınalarla gelen enerjik parçacıklardır.",
+      "Manyetik alan olmadan da atmosfer yeryüzünü korur: Mars ve Venüs'te Güneş rüzgârı doğrudan üst atmosferle etkileşir, yüzeye inmez. Atmosfer kaybı milyarlarca yıl ölçeğindedir.",
+      "Kutup ışıkları: halka biçimi alan çizgilerinden gelir. Alan yokken halkalar oluşmaz; dağınık, soluk bir parıltı beklenir. Filmdeki görüntü canlandırmadır.",
+      "Yeryüzündeki elektrik şebekeleri için kesin bir kesinti öngörüsü yoktur; film göstermez. Uydu haberleşmesi ve konum belirleme için 'aksayabilir' denir.",
+      "Kuşlar manyetik alanın yanında Güneş'i, yıldızları ve yer işaretlerini de kullanır; bu yüzden 'şaşırabilirdi' denir.",
+      "Seslendirme metni, kanal sahibinin verdiği kayıtta söylenen metindir; kayıt yazıya dökülerek satır satır karşılaştırıldı. Ses hızlandırılmadı, yavaşlatılmadı."
+    ],
+    "sources": [
+      {
+        "id": "nasa-magnetosphere",
+        "title": "Earth's Magnetosphere: Protecting Our Planet from Harmful Space Energy",
+        "publisher": "NASA Science",
+        "url": "https://science.nasa.gov/earth/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy",
+        "accessed": "2026-12-30",
+        "short": "NASA"
+      },
+      {
+        "id": "noaa-solar-wind",
+        "title": "Solar Wind",
+        "publisher": "NOAA Space Weather Prediction Center",
+        "url": "https://www.swpc.noaa.gov/phenomena/solar-wind",
+        "accessed": "2026-12-30",
+        "short": "NOAA"
+      },
+      {
+        "id": "esa-magnetospheres",
+        "title": "Terrestrial planet magnetospheres",
+        "publisher": "ESA",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2018/02/Terrestrial_planet_magnetospheres",
+        "accessed": "2026-12-30",
+        "short": "ESA"
+      },
+      {
+        "id": "nas-iss-radiation",
+        "title": "Radiation and the International Space Station (Chapter 2)",
+        "publisher": "National Academies Press",
+        "url": "https://nap.nationalacademies.org/read/9725/chapter/3",
+        "accessed": "2026-12-30",
+        "short": "Ulusal Akademiler"
+      },
+      {
+        "id": "usgs-seu",
+        "title": "Landsat: Single Event Upset",
+        "publisher": "U.S. Geological Survey",
+        "url": "https://www.usgs.gov/landsat-missions/single-event-upset",
+        "accessed": "2026-12-30",
+        "short": "USGS"
+      },
+      {
+        "id": "noaa-gps",
+        "title": "Space Weather and GPS Systems",
+        "publisher": "NOAA Space Weather Prediction Center",
+        "url": "https://www.swpc.noaa.gov/impacts/space-weather-and-gps-systems",
+        "accessed": "2026-12-30",
+        "short": "NOAA"
+      },
+      {
+        "id": "nasa-reversal",
+        "title": "2012: Magnetic Pole Reversal Happens All The (Geologic) Time",
+        "publisher": "NASA Goddard (ScienceDaily üzerinden)",
+        "url": "https://www.sciencedaily.com/releases/2011/11/111130171105.htm",
+        "accessed": "2026-12-30",
+        "short": "NASA"
+      },
+      {
+        "id": "nasa-maven",
+        "title": "NASA Mission Reveals Speed of Solar Wind Stripping Martian Atmosphere",
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-mission-reveals-speed-of-solar-wind-stripping-martian-atmosphere",
+        "accessed": "2026-12-30",
+        "short": "NASA"
+      },
+      {
+        "id": "mouritsen-2018",
+        "title": "Long-distance navigation and magnetoreception in migratory animals",
+        "publisher": "Nature (H. Mouritsen)",
+        "url": "https://doi.org/10.1038/s41586-018-0176-1",
+        "accessed": "2026-12-30",
+        "short": "Nature 2018"
+      },
+      {
+        "id": "mukhopadhyay-2025",
+        "title": "Wandering of the auroral oval 41,000 years ago",
+        "publisher": "Science Advances (Mukhopadhyay vd.)",
+        "url": "https://doi.org/10.1126/sciadv.adq7275",
+        "accessed": "2026-12-30",
+        "short": "Science Advances 2025"
+      },
+      {
+        "id": "sdo-data",
+        "title": "Solar Dynamics Observatory AIA Level 2 data (HelioCloud)",
+        "publisher": "NASA / SDO ve AIA bilim ekibi",
+        "url": "https://gov-nasa-hdrl-data1.s3.amazonaws.com/index.html",
+        "accessed": "2026-12-30",
+        "short": "NASA SDO"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-shield",
+        "text": "Dünya'nın manyetik alanı (manyetosfer), Güneş rüzgârındaki yüklü parçacıkların büyük bölümünü gezegenin çevresinden saptırır.",
+        "sourceIds": [
+          "nasa-magnetosphere",
+          "noaa-solar-wind"
+        ]
+      },
+      {
+        "id": "f-standoff",
+        "text": "Güneş rüzgârı bugün, gündüz tarafında yaklaşık 10 Dünya yarıçapı (≈ 65.000 km) uzaklıkta manyetosferle karşılaşır.",
+        "sourceIds": [
+          "nasa-magnetosphere"
+        ]
+      },
+      {
+        "id": "f-wind",
+        "text": "Güneş rüzgârı, Güneş'ten sürekli akan yüklü parçacık akışıdır; hızı tipik olarak saniyede 400-800 km'dir. Güneş patlaması (ışıma) ile aynı şey değildir.",
+        "sourceIds": [
+          "noaa-solar-wind"
+        ]
+      },
+      {
+        "id": "f-iss",
+        "text": "Uluslararası Uzay İstasyonu yaklaşık 400 km yükseklikte, büyük ölçüde manyetosferin koruması altında döner; bu koruma astronotların aldığı radyasyon dozunu azaltır.",
+        "sourceIds": [
+          "nas-iss-radiation"
+        ]
+      },
+      {
+        "id": "f-seu",
+        "text": "Yüklü parçacıklar uydu elektroniğinde tekil olay hatalarına (single event upset) yol açabilir.",
+        "sourceIds": [
+          "usgs-seu"
+        ]
+      },
+      {
+        "id": "f-gps",
+        "text": "Uzay havası, uydu haberleşmesini ve uydu konum belirleme (GNSS) sinyallerini bozabilir.",
+        "sourceIds": [
+          "noaa-gps"
+        ]
+      },
+      {
+        "id": "f-birds",
+        "text": "Göçmen kuşlar dahil birçok hayvan yön bulmak için Dünya'nın manyetik alanından yararlanır.",
+        "sourceIds": [
+          "mouritsen-2018"
+        ]
+      },
+      {
+        "id": "f-reversal",
+        "text": "Manyetik alan jeolojik geçmişte defalarca zayıflamış ve yön değiştirmiştir; NASA'ya göre alanın tümüyle yok olduğuna dair bir bulgu yoktur ve bu dönemler kitlesel yok oluşlarla eşleşmez.",
+        "sourceIds": [
+          "nasa-reversal"
+        ]
+      },
+      {
+        "id": "f-atmosphere",
+        "text": "Atmosfer kaybı çok yavaş bir süreçtir: Mars, küresel manyetik alanı olmadan atmosferini milyarlarca yılda yitirmiştir. Yeryüzünü kozmik ve Güneş kaynaklı parçacıklardan asıl olarak atmosferin kalınlığı korur.",
+        "sourceIds": [
+          "nasa-maven",
+          "nasa-magnetosphere"
+        ]
+      },
+      {
+        "id": "f-aurora",
+        "text": "Kutup ışıkları, manyetik alanın yönlendirdiği parçacıkların manyetik kutuplar çevresindeki halkalarda (auroral oval) atmosfere girmesiyle oluşur. Alanın çok zayıfladığı Laschamps olayında (≈ 41.000 yıl önce) bu halkaların yer değiştirdiği modellenmiştir.",
+        "sourceIds": [
+          "nasa-magnetosphere",
+          "mukhopadhyay-2025"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "id": "i-wind",
+        "text": "Manyetik alan olmasaydı Güneş rüzgârı on binlerce kilometre ötede saptırılmaz, doğrudan üst atmosfere (iyonosfere) kadar ulaşırdı.",
+        "basis": "f-standoff, f-wind; manyetik alanı olmayan Venüs ve Mars'ta Güneş rüzgârı doğrudan üst atmosferle etkileşir (esa-magnetospheres). Atmosfer yine de bir engel oluşturur; parçacıklar yeryüzüne inmez."
+      },
+      {
+        "id": "i-aurora",
+        "text": "Kutup ışıkları kutuplar çevresindeki düzenli halkalarını yitirir; yerini her enlemde görülebilen soluk, dağınık bir parıltı alabilirdi.",
+        "basis": "f-aurora; halkaları oluşturan şey alan çizgilerinin parçacıkları kutuplara yönlendirmesidir. Mars'taki dağınık proton aurorası benzer bir örnektir. Filmdeki görüntü bir canlandırmadır, gözlem değildir."
+      },
+      {
+        "id": "i-radiation",
+        "text": "Alçak yörüngedeki astronotlar ve uydular, özellikle güçlü bir Güneş fırtınasında (Güneş kaynaklı enerjik parçacık olayı) daha yüksek radyasyona maruz kalırdı.",
+        "basis": "f-iss, f-seu; istasyonun yörüngesi bugün manyetosferin korumasından yararlanır. Risk artışı fırtına olup olmamasına bağlıdır; sıradan bir günde etkisi sınırlı kalabilirdi."
+      },
+      {
+        "id": "i-comms",
+        "text": "Uydu haberleşmesinde ve konum belirleme sistemlerinde aksamalar yaşanabilirdi.",
+        "basis": "f-gps, f-seu; iyonosferin bozulması sinyalleri, parçacıklar uydu elektroniğini etkiler. Yeryüzünde kesin elektrik kesintisi öngörülmez; film bunu göstermez."
+      },
+      {
+        "id": "i-animals",
+        "text": "Manyetik alanla yön bulan göçmen kuşlar rotalarını izlemekte zorlanabilirdi.",
+        "basis": "f-birds; kuşlar Güneş, yıldızlar ve yer işaretleri gibi başka ipuçlarını da kullandığından etki kesin değildir."
+      },
+      {
+        "id": "i-oneday",
+        "text": "Dünya bir günde yaşanmaz hale gelmezdi; atmosfer yerinde kalır ve yeryüzündeki yaşamı korumayı sürdürürdü.",
+        "basis": "f-atmosphere, f-reversal; atmosfer kaybı milyonlarca-milyarlarca yıl ölçeğindedir, 24 saatte ölçülebilir bir kayıp beklenmez."
+      }
+    ]
+  },
+  "script": {
+    "logline": "Görmediğimiz bir kalkanı bir günlüğüne kaldırıyoruz: Güneş rüzgârı nereye kadar gelir, kimler etkilenir - ve neden yine de hayatta kalırız?",
+    "arc": "Dört bölüm, tek zaman çizelgesi. 1) Kalkan: Dünya ve alan çizgileri; soru sorulur, çizgiler çözülür, kamera Güneş'e döner. 2) Güneş'in gücü: gerçek Güneş görüntüsü, ardından parçacıklarla birlikte Dünya'ya; kutup ışıkları dağılır, yörüngeye inilir. 3) Teknolojinin sınavı: astronotlar, uydular, İstanbul'un üzerinde göçmen kuşlar. 4) Denge: gökyüzüne yükseliş, atmosferin ince çizgisi, kalkanın dönüşü ve açılış kadrajında kapanış."
+  },
+  "narration": {
+    "voice": "elevenlabs-atakan",
+    "recording": "studio/productions/ep-002-manyetik-kalkan-v2/anlatim.mp3",
+    "lines": [
+      {
+        "id": "n01",
+        "at": 0.6,
+        "pages": [
+          "Şu anda görünmez bir kalkan",
+          "bizi koruyor."
+        ],
+        "emphasis": [
+          "kalkan"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-shield"
+        ],
+        "scene": "s1-kalkan"
+      },
+      {
+        "id": "n02",
+        "at": 0.6,
+        "pages": [
+          "Dünya'nın manyetik alanı,",
+          "Güneş'ten gelen yüklü parçacıkların",
+          "büyük bölümünü gezegenimizden uzaklaştırıyor."
+        ],
+        "emphasis": [
+          "manyetik",
+          "alanı"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-shield"
+        ],
+        "scene": "s1-kalkan"
+      },
+      {
+        "id": "n03",
+        "at": 0.6,
+        "pages": [
+          "Peki bu kalkan,",
+          "sadece yirmi dört saatliğine",
+          "ortadan kalksaydı?"
+        ],
+        "emphasis": [
+          "yirmi",
+          "dört",
+          "saatliğine"
+        ],
+        "claim": "question",
+        "basis": [],
+        "scene": "s1-kalkan"
+      },
+      {
+        "id": "n04",
+        "at": 15.9,
+        "pages": [
+          "Güneş rüzgârı,",
+          "üst atmosferimizle çok daha farklı biçimde",
+          "etkileşime girerdi."
+        ],
+        "emphasis": [
+          "Güneş",
+          "rüzgârı"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-wind",
+          "f-standoff"
+        ],
+        "scene": "s2-gunes"
+      },
+      {
+        "id": "n05",
+        "at": 15.9,
+        "pages": [
+          "Kutup ışıkları,",
+          "alıştığımız görünümünü kaybedebilirdi."
+        ],
+        "emphasis": [
+          "Kutup",
+          "ışıkları"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-aurora"
+        ],
+        "scene": "s2-ruzgar"
+      },
+      {
+        "id": "n06",
+        "at": 15.9,
+        "pages": [
+          "Güçlü bir Güneş fırtınasındaysa,",
+          "uzaydaki radyasyon riski artabilirdi."
+        ],
+        "emphasis": [
+          "radyasyon"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-radiation",
+          "f-iss"
+        ],
+        "scene": "s2-ruzgar"
+      },
+      {
+        "id": "n07",
+        "at": 30.3,
+        "pages": [
+          "Bundan en çok etkilenenler arasında,",
+          "yörüngedeki astronotlar ve uydular olurdu."
+        ],
+        "emphasis": [
+          "astronotlar",
+          "uydular"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-radiation",
+          "f-seu"
+        ],
+        "scene": "s3-astronot"
+      },
+      {
+        "id": "n08",
+        "at": 30.3,
+        "pages": [
+          "Haberleşme ve konum belirleme sistemlerinde",
+          "aksamalar yaşanabilirdi."
+        ],
+        "emphasis": [
+          "aksamalar"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-comms",
+          "f-gps"
+        ],
+        "scene": "s3-uydular"
+      },
+      {
+        "id": "n09",
+        "at": 30.3,
+        "pages": [
+          "Yönünü manyetik alan sayesinde bulan",
+          "göçmen kuşlar, rotalarını şaşırabilirdi."
+        ],
+        "emphasis": [
+          "göçmen",
+          "kuşlar"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-animals",
+          "f-birds"
+        ],
+        "scene": "s3-istanbul"
+      },
+      {
+        "id": "n10",
+        "at": 44.9,
+        "pages": [
+          "Ama Dünya, bir günde",
+          "yaşanmaz hale gelmezdi."
+        ],
+        "emphasis": [
+          "gelmezdi"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-oneday",
+          "f-reversal"
+        ],
+        "scene": "s4-atmosfer"
+      },
+      {
+        "id": "n11",
+        "at": 44.9,
+        "pages": [
+          "Atmosferimiz bizi korumaya",
+          "devam ederdi."
+        ],
+        "emphasis": [
+          "Atmosferimiz"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-oneday",
+          "f-atmosphere"
+        ],
+        "scene": "s4-atmosfer"
+      },
+      {
+        "id": "n12",
+        "at": 44.9,
+        "pages": [
+          "Yine de hayatımız,",
+          "çoğu zaman farkında bile olmadığımız",
+          "doğal dengelere bağlı."
+        ],
+        "emphasis": [
+          "doğal",
+          "dengelere"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-shield"
+        ],
+        "scene": "s4-denge"
+      }
+    ],
+    "language": "tr",
+    "direction": "Tok, doğal ve güven veren belgesel anlatıcısı; akıcı İstanbul Türkçesi. Varsayım cümleleri kesinlik tonuyla okunmaz. Anlatım, kanal sahibinin verdiği tek parça kayıttır; olduğu gibi kullanılır, hızı ve tınısı değiştirilmez."
+  },
+  "visualBible": {
+    "realism": "Fotogerçekçi sinematik belgesel. Önce gerçek görüntü (NASA SDO), sonra gerçek uydu verisiyle kaplanmış ışın izlemeli Dünya, sonra derinlik haritasıyla hareket ettirilen fotoğraf katmanları. Çizgi film, ikon, vektör grafik yoktur. Görünmeyen şeyler (alan çizgileri, parçacıklar) bilimsel görselleştirme olarak etiketlenir.",
+    "cinematography": "Dört kamera çekimi; aralarındaki her geçiş bir nedene bağlıdır (Güneş'in parlaması, ufuk eşleşmesi, bulut katmanı, gökyüzüne bakış). Kamera kütlesi olan bir uzay aracı gibi davranır.",
+    "lens": "Uzayda 40° dikey görüş açısı; alçak yörüngede ve yerde 50-56°.",
+    "lighting": "Tek ışık kaynağı: Güneş, film boyunca aynı yönde (Büyük Okyanus üzerinde). Avrupa ve Türkiye film boyunca gecedir.",
+    "grade": "Derin lacivert-siyah uzay, soğuk mavi görselleştirme çizgileri, tek sıcak vurgu rengi (amber): Güneş ve vurgulanan sözcükler. Bütün katmanlar aynı gren ve vinyetten geçer.",
+    "grain": 0.22,
+    "vignette": 0.42,
+    "atmosphere": "Sakin, büyük, meraklı. Felaket tonu yok: şehirler ayakta, ışıklar yanıyor.",
+    "motionLanguage": "Her hareketin anlatısal nedeni var: yaklaşma = tanıma, Güneş'e dönüş = tehdidin kaynağı, iniş = sonuç, yükseliş ve geri çekilme = büyük resim. Fotoğrafa yalnızca yakınlaşma uygulanmaz: katmanlar derinliğe göre ayrı hareket eder, gökyüzü ve kuşlar ayrıca canlandırılır.",
+    "palette": {
+      "night": "#050B1A",
+      "ice": "#EEF3FB",
+      "muted": "#8FA3BF",
+      "accent": "#F5C26B",
+      "accentDeep": "#E08A3C",
+      "cool": "#8EC5FF"
+    },
+    "typography": {
+      "family": "Inter Variable (SIL OFL), depoda gömülü",
+      "rules": [
+        "Başlıklar 740-760 ağırlık, sıkı harf aralığı; etiketler büyük harf, geniş harf aralığı.",
+        "Her yazı Reels güvenli alanının içinde: üstte 270, altta 672, yanlarda 90 piksel boşluk.",
+        "Ekrandaki her sayı kaynağıyla aynı anda görünür.",
+        "Altyazı en çok iki satır; sığmazsa punto küçülür, taşmaz."
+      ]
+    },
+    "characters": [
+      {
+        "id": "astronauts",
+        "design": "Beyaz uzay giysili iki astronot; yüzleri görünmez. Tek sahnede, tek görselden gelir."
+      }
+    ],
+    "locations": [
+      {
+        "id": "orbit",
+        "name": "Dünya yörüngesi",
+        "properties": "NASA Blue Marble gündüz ve gece dokuları, prosedürel bulut örtüsü, fiziksel atmosfer saçılması; manyetik kutup 80,7° K, 72,7° B."
+      },
+      {
+        "id": "sun",
+        "name": "Güneş",
+        "properties": "Gerçek SDO/AIA görüntüsü; altın (171 Å) ve kor (304 Å) renklendirme."
+      },
+      {
+        "id": "istanbul",
+        "name": "İstanbul",
+        "properties": "Galata Kulesi ve Boğaz'ı gösteren yapay zekâ görseli; gökyüzü film tarafından çizilir."
+      }
+    ],
+    "rules": [
+      "Güneş yönü film boyunca değişmez; Türkiye her sahnede gecedir.",
+      "Gerçek görüntü, 3B canlandırma, yapay zekâ görseli ve bilimsel görselleştirme ekranda etiketlenir; hiçbiri diğeri gibi sunulmaz.",
+      "Varsayımsal sahnelerde kesin elektrik kesintisi, yıkım ya da kitlesel felaket gösterilmez.",
+      "Güneş rüzgârı (sürekli parçacık akışı) ile Güneş patlaması (ışıma) karıştırılmaz.",
+      "Vurgu rengi yalnızca anlam taşıyan öğelerde kullanılır.",
+      "Referans görsellerdeki başlık yazıları filmde yer almaz."
+    ],
+    "consistency": "Dünya, Güneş yönü, atmosfer ve görselleştirme katmanları deterministik bir çizim motorundan gelir: aynı plan her zaman aynı kareyi verir. İki sahne yapay zekâ üretimi fotoğrafa dayanır; bunlar tek görselden geldiği için kendi içinde tutarlıdır, ama başka açıdan yeniden üretilemez. Üretken video modeli kullanılmamıştır (bu ortamda GPU yoktur)."
+  },
+  "world": {
+    "ringSeed": "ep-002-kalkan",
+    "camera": {
+      "takes": [
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 0,
+              "lat": 20,
+              "lon": -14,
+              "alt": 14,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": -0.06
+            },
+            {
+              "t": 6,
+              "lat": 16,
+              "lon": -25,
+              "alt": 12.4,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.06
+            },
+            {
+              "t": 9.6,
+              "lat": 13,
+              "lon": -33,
+              "alt": 9.6,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.1
+            },
+            {
+              "t": 12.4,
+              "lat": 11,
+              "lon": -40,
+              "alt": 5.4,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.1
+            },
+            {
+              "t": 13.2,
+              "lat": 10.7,
+              "lon": -41,
+              "alt": 5.35,
+              "look": {
+                "lat": 8,
+                "lon": -110,
+                "alt": 1.4
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.07
+            },
+            {
+              "t": 13.9,
+              "lat": 10.4,
+              "lon": -42,
+              "alt": 5.3,
+              "look": {
+                "lat": 12,
+                "lon": -120,
+                "alt": 5.3
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.05
+            },
+            {
+              "t": 14.6,
+              "lat": 10.1,
+              "lon": -43,
+              "alt": 5.25,
+              "look": {
+                "lat": 12,
+                "lon": -120,
+                "alt": 22
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.02
+            },
+            {
+              "t": 15.3,
+              "lat": 10,
+              "lon": -44,
+              "alt": 5.2,
+              "look": {
+                "lat": 12,
+                "lon": -120,
+                "alt": 400
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0
+            },
+            {
+              "t": 17.4,
+              "lat": 10,
+              "lon": -45,
+              "alt": 5.2,
+              "look": {
+                "lat": 12,
+                "lon": -120,
+                "alt": 400
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0
+            }
+          ]
+        },
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 17.5,
+              "lat": 14,
+              "lon": -106,
+              "alt": 8.2,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.1
+            },
+            {
+              "t": 19.1,
+              "lat": 17,
+              "lon": -102,
+              "alt": 7.4,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.1
+            },
+            {
+              "t": 20.49,
+              "lat": 52,
+              "lon": -70,
+              "alt": 3.4,
+              "look": {
+                "lat": 70,
+                "lon": -40,
+                "alt": 0
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.06
+            },
+            {
+              "t": 21.63,
+              "lat": 74,
+              "lon": 40,
+              "alt": 1.75,
+              "look": {
+                "lat": 80,
+                "lon": -60,
+                "alt": 0
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.04
+            },
+            {
+              "t": 23.74,
+              "lat": 70,
+              "lon": 62,
+              "alt": 1.55,
+              "look": {
+                "lat": 78,
+                "lon": -40,
+                "alt": 0
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.04
+            },
+            {
+              "t": 26.32,
+              "lat": 56,
+              "lon": 48,
+              "alt": 0.45,
+              "look": {
+                "lat": 60,
+                "lon": 10,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 0,
+              "shift": 0.02
+            },
+            {
+              "t": 30,
+              "lat": 46,
+              "lon": 38,
+              "alt": 0.075,
+              "look": {
+                "az": 262,
+                "el": -17
+              },
+              "fov": 50,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 32,
+              "lat": 45,
+              "lon": 33,
+              "alt": 0.07,
+              "look": {
+                "az": 262,
+                "el": -17
+              },
+              "fov": 50,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            }
+          ]
+        },
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 32.1,
+              "lat": 29,
+              "lon": 53,
+              "alt": 2.3,
+              "look": {
+                "lat": 44,
+                "lon": 18,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 0,
+              "shift": 0
+            },
+            {
+              "t": 35,
+              "lat": 30,
+              "lon": 50,
+              "alt": 2.1,
+              "look": {
+                "lat": 44,
+                "lon": 18,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 0,
+              "shift": 0
+            },
+            {
+              "t": 38.6,
+              "lat": 34,
+              "lon": 40,
+              "alt": 1.5,
+              "look": {
+                "lat": 43,
+                "lon": 22,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 0,
+              "shift": 0.02
+            },
+            {
+              "t": 39.55,
+              "lat": 38.5,
+              "lon": 31,
+              "alt": 0.5,
+              "look": {
+                "lat": 41,
+                "lon": 29,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 0,
+              "shift": 0.04
+            },
+            {
+              "t": 40.3,
+              "lat": 40.8,
+              "lon": 29.2,
+              "alt": 0.01,
+              "look": {
+                "az": 200,
+                "el": -30
+              },
+              "fov": 52,
+              "roll": 0,
+              "shift": 0.01,
+              "up": "zenith"
+            },
+            {
+              "t": 43,
+              "lat": 41,
+              "lon": 29,
+              "alt": 0.004,
+              "look": {
+                "az": 200,
+                "el": 4
+              },
+              "fov": 56,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            }
+          ]
+        },
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 43.1,
+              "lat": 41,
+              "lon": 29,
+              "alt": 0.03,
+              "look": {
+                "az": 268,
+                "el": 10
+              },
+              "fov": 52,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 46.2,
+              "lat": 41,
+              "lon": 28,
+              "alt": 0.07,
+              "look": {
+                "az": 268,
+                "el": -6
+              },
+              "fov": 50,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 48.05,
+              "lat": 40.5,
+              "lon": 16,
+              "alt": 0.26,
+              "look": {
+                "az": 266,
+                "el": -40
+              },
+              "fov": 48,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 49,
+              "lat": 38,
+              "lon": 4,
+              "alt": 0.5,
+              "look": {
+                "az": 264,
+                "el": -50
+              },
+              "fov": 46,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 50.51,
+              "lat": 33,
+              "lon": -8,
+              "alt": 1.5,
+              "look": {
+                "lat": 20,
+                "lon": -40,
+                "alt": 0
+              },
+              "fov": 42,
+              "roll": 0,
+              "shift": 0.06
+            },
+            {
+              "t": 53.6,
+              "lat": 20,
+              "lon": -22,
+              "alt": 7.6,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.22
+            },
+            {
+              "t": 60,
+              "lat": 19,
+              "lon": -30,
+              "alt": 9.2,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 0,
+              "shift": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    "tracks": {
+      "sunLat": [
+        [
+          0,
+          12
+        ]
+      ],
+      "sunLon": [
+        [
+          0,
+          -120
+        ]
+      ],
+      "ringInner": [
+        [
+          0,
+          1.25
+        ]
+      ],
+      "ringOuter": [
+        [
+          0,
+          2.35
+        ]
+      ],
+      "ringOpacity": [
+        [
+          0,
+          0
+        ]
+      ],
+      "skin": [
+        [
+          0,
+          0
+        ]
+      ],
+      "air": [
+        [
+          0,
+          1
+        ]
+      ],
+      "scaleHeight": [
+        [
+          0,
+          0.003
+        ]
+      ],
+      "exposure": [
+        [
+          0,
+          0.3
+        ],
+        [
+          0.6,
+          0.62
+        ]
+      ],
+      "nightLights": [
+        [
+          0,
+          1
+        ]
+      ],
+      "clouds": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stars": [
+        [
+          0,
+          1
+        ]
+      ],
+      "warmth": [
+        [
+          0,
+          0
+        ]
+      ],
+      "contrast": [
+        [
+          0,
+          1.04
+        ]
+      ],
+      "saturation": [
+        [
+          0,
+          1.05
+        ]
+      ],
+      "moonLat": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonLon": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonDistance": [
+        [
+          0,
+          60
+        ]
+      ],
+      "moonRadius": [
+        [
+          0,
+          0
+        ]
+      ],
+      "aurora": [
+        [
+          0,
+          0.85
+        ],
+        [
+          23.84,
+          0.7
+        ],
+        [
+          27.92,
+          1
+        ],
+        [
+          46,
+          0.6
+        ],
+        [
+          50.52,
+          0.6
+        ],
+        [
+          55.05,
+          0.85
+        ]
+      ],
+      "auroraSpread": [
+        [
+          0,
+          0
+        ],
+        [
+          12.34,
+          0
+        ],
+        [
+          13.78,
+          0.22
+        ],
+        [
+          21.63,
+          0.22
+        ],
+        [
+          23.81,
+          1
+        ],
+        [
+          50.52,
+          1
+        ],
+        [
+          55.05,
+          0
+        ]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1-kalkan",
+      "from": 0,
+      "to": 14.4,
+      "role": "hook",
+      "title": "Görünmez kalkan",
+      "purpose": "Bizi koruyan ama görmediğimiz şeyi göstermek, sonra soruyu sormak: ya yok olsaydı?",
+      "shot": "Uzaydan Dünya, gün-gece çizgisi kadrajda; gece yarısında şehir ışıkları ve kutup ışıkları.",
+      "motion": "Ağır yaklaşma ve yana kayma; alan çizgileri kutuplardan büyür. Soruyla birlikte çizgiler çözülür ve kamera Güneş'e döner.",
+      "transitionIn": {
+        "type": "opening",
+        "motivation": "Siyahtan açılış; filmin tek açılışı.",
+        "sound": "none"
+      },
+      "medium": "render3d"
+    },
+    {
+      "id": "s2-gunes",
+      "from": 14.4,
+      "to": 19.1,
+      "role": "premise",
+      "title": "Güneş",
+      "purpose": "Tehdidin kaynağını gerçek görüntüyle göstermek.",
+      "shot": "Güneş'in batı kenarı; patlama sonrası plazma ilmekleri (NASA SDO, 10 Eylül 2017, morötesi).",
+      "motion": "Görüntünün içindeki hareket gerçektir: 5,3 saat, 8 saniyede. Kadraj çok hafif yaklaşır.",
+      "transitionIn": {
+        "type": "matchCut",
+        "motivation": "Kamera Güneş'e döner; Güneş'in parlaması kadrajı doldurur ve gerçek Güneş görüntüsüne açılır. Geçiş 15. saniyeden önce biter; 15. saniye Güneş çekiminin ortasında kalır.",
+        "sound": "bridge"
+      },
+      "medium": "footage"
+    },
+    {
+      "id": "s2-ruzgar",
+      "from": 19.1,
+      "to": 30.45,
+      "role": "explanation",
+      "title": "Güneş'in gücü",
+      "purpose": "Kalkan yokken Güneş rüzgârının nereye kadar geldiğini ve kutup ışıklarının nasıl değiştiğini göstermek.",
+      "shot": "Güneş tarafından Dünya; parçacıklar kameranın yanından gezegene akar. Sonra kuzey kutbunun gece yüzü.",
+      "motion": "Güneş rüzgârıyla birlikte Dünya'ya doğru uçuş, kutbun üzerinden gece tarafına geçiş, alçak yörüngeye iniş.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Güneş'in ışığından dönüp parçacıklarla aynı yöne, Dünya'ya bakarız.",
+        "sound": "bridge"
+      },
+      "medium": "visualisation"
+    },
+    {
+      "id": "s3-astronot",
+      "from": 30.45,
+      "to": 35,
+      "role": "consequences",
+      "title": "Yörüngedeki insanlar",
+      "purpose": "Riski insan ölçeğine indirmek.",
+      "shot": "Uzay istasyonunda iki astronot; altlarında gece Dünya'sı.",
+      "motion": "Derinlik haritasıyla hareket ettirilen fotoğraf katmanı: yavaş kayma ve geri çekilme. Video değildir.",
+      "transitionIn": {
+        "type": "graphicMatch",
+        "motivation": "Alçak yörüngeden görülen Dünya ufku, astronotların arkasındaki ufukla eşleşir.",
+        "sound": "lCut"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s3-uydular",
+      "from": 35,
+      "to": 39.2,
+      "role": "consequences",
+      "title": "Teknolojinin sınavı",
+      "purpose": "Haberleşme ve konum uydularının ne kadar çok olduğunu ve risk altında kaldığını göstermek.",
+      "shot": "Gece Dünya'sı ve çevresindeki uydu yörüngeleri.",
+      "motion": "Yörüngelerin dışından ağır bir yay; sonra İstanbul'a iniş.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Astronotların baktığı yere, uyduların dolaştığı uzaya çekiliriz.",
+        "sound": "bridge"
+      },
+      "medium": "visualisation"
+    },
+    {
+      "id": "s3-istanbul",
+      "from": 39.2,
+      "to": 45.8,
+      "role": "consequences",
+      "title": "İstanbul, gece",
+      "purpose": "Sonucu yeryüzüne ve canlılara indirmek; felaket değil, sakin bir gece.",
+      "shot": "Galata Kulesi ve Boğaz; gökyüzünde soluk, dağınık bir parıltı ve göç eden bir kuş sürüsü.",
+      "motion": "Derinlik haritasıyla hareket ettirilen fotoğraf katmanı; kuşlar ve gökyüzü ayrı çizilir. Sonda kamera gökyüzüne kalkar.",
+      "transitionIn": {
+        "type": "seamlessZoom",
+        "motivation": "Uydulardan yeryüzüne tek hamlede iniş; bulut katmanı dalışı şehre bağlar.",
+        "sound": "jCut"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s4-atmosfer",
+      "from": 45.8,
+      "to": 50.4,
+      "role": "insight",
+      "title": "Atmosfer",
+      "purpose": "Asıl korumanın yerinde kaldığını göstermek.",
+      "shot": "Gece ufkunun üzerinde ince mavi atmosfer çizgisi; parçacıklar üst atmosferde söner.",
+      "motion": "İstanbul'un gökyüzünden yükseliş ve ufuk boyunca batıya uçuş.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Kamera şehirden gökyüzüne kalkar ve yükselmeyi sürdürür.",
+        "sound": "bridge"
+      },
+      "medium": "render3d"
+    },
+    {
+      "id": "s4-denge",
+      "from": 50.4,
+      "to": 60,
+      "role": "question",
+      "title": "Doğal denge",
+      "purpose": "Kalkanı geri getirmek ve filmi açılış kadrajında kapatmak.",
+      "shot": "Açılıştaki kadraj: gün-gece çizgisinde Dünya; alan çizgileri yeniden büyür.",
+      "motion": "Geri çekilme; çizgiler kutuplardan büyür, parçacıklar yeniden gezegenin çevresinden dolanır.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Aynı çekim sürer.",
+        "sound": "none"
+      },
+      "medium": "render3d"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "solarWind",
+      "from": 0,
+      "to": 60,
+      "count": 1500,
+      "density": [
+        [
+          0,
+          0
+        ],
+        [
+          4.61,
+          0
+        ],
+        [
+          5.9,
+          0.9
+        ],
+        [
+          13.9,
+          0.9
+        ],
+        [
+          14.5,
+          0
+        ],
+        [
+          18.8,
+          0
+        ],
+        [
+          19.6,
+          1
+        ],
+        [
+          23.84,
+          1
+        ],
+        [
+          26.32,
+          1.5
+        ],
+        [
+          29.6,
+          1.3
+        ],
+        [
+          30.3,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          35.8,
+          0.55
+        ],
+        [
+          39.1,
+          0.55
+        ],
+        [
+          39.9,
+          0
+        ],
+        [
+          46.4,
+          0
+        ],
+        [
+          47.6,
+          0.8
+        ],
+        [
+          60,
+          0.75
+        ]
+      ],
+      "deflect": [
+        [
+          0,
+          1
+        ],
+        [
+          12.34,
+          1
+        ],
+        [
+          13.78,
+          0
+        ],
+        [
+          50.32,
+          0
+        ],
+        [
+          53.6,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "fieldLines",
+      "from": 3.29,
+      "to": 14.5,
+      "amount": [
+        [
+          3.39,
+          0
+        ],
+        [
+          5.9,
+          1
+        ]
+      ],
+      "disorder": [
+        [
+          0,
+          0
+        ],
+        [
+          11.84,
+          0
+        ],
+        [
+          13.68,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "fieldLines",
+      "from": 50.12,
+      "to": 60,
+      "amount": [
+        [
+          50.22,
+          0
+        ],
+        [
+          54.2,
+          1
+        ]
+      ],
+      "disorder": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "satellites",
+      "from": 34.4,
+      "to": 40.4,
+      "amount": [
+        [
+          34.4,
+          0
+        ],
+        [
+          35.6,
+          1
+        ],
+        [
+          39.6,
+          1
+        ],
+        [
+          40.3,
+          0
+        ]
+      ],
+      "stress": [
+        [
+          34.4,
+          0
+        ],
+        [
+          37.54,
+          0.08
+        ],
+        [
+          38.83,
+          0.5
+        ]
+      ],
+      "orbits": [
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 0,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 60,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 120,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 180,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 240,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 4.17,
+          "inclination": 55,
+          "node": 300,
+          "count": 4,
+          "period": 300,
+          "trail": true
+        },
+        {
+          "radius": 6.62,
+          "inclination": 0,
+          "node": 0,
+          "count": 26,
+          "period": 100000,
+          "trail": false
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 0,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 30,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 60,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 90,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 120,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 150,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 180,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 210,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 240,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 270,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 300,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        },
+        {
+          "radius": 1.09,
+          "inclination": 53,
+          "node": 330,
+          "count": 14,
+          "period": 80,
+          "trail": true
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from": 14,
+      "to": 19.5,
+      "file": "studio/clips/sdo-2017-09-10-limb.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          14,
+          0
+        ],
+        [
+          14.4,
+          1
+        ],
+        [
+          18.7,
+          1
+        ],
+        [
+          19.5,
+          0
+        ]
+      ],
+      "scale": [
+        [
+          14,
+          1
+        ],
+        [
+          19.5,
+          1.08
+        ]
+      ],
+      "x": [
+        [
+          14,
+          0
+        ],
+        [
+          19.5,
+          -22
+        ]
+      ],
+      "y": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "plate",
+      "from": 29.7,
+      "to": 35.4,
+      "image": "studio/plates/magnetic-astronauts.jpg",
+      "depth": "studio/plates/magnetic-astronauts-depth.png",
+      "opacity": [
+        [
+          29.7,
+          0
+        ],
+        [
+          30.5,
+          1
+        ],
+        [
+          34.6,
+          1
+        ],
+        [
+          35.4,
+          0
+        ]
+      ],
+      "zoom": [
+        [
+          29.7,
+          1.17
+        ],
+        [
+          35.4,
+          1.05
+        ]
+      ],
+      "panX": [
+        [
+          29.7,
+          -0.022
+        ],
+        [
+          35.4,
+          0.026
+        ]
+      ],
+      "panY": [
+        [
+          29.7,
+          0.02
+        ],
+        [
+          35.4,
+          -0.012
+        ]
+      ],
+      "parallax": 0.04,
+      "skyFlow": 0,
+      "twinkle": 0.5,
+      "aurora": [
+        [
+          0,
+          0
+        ]
+      ],
+      "brightness": 0.96,
+      "contrast": 1.04,
+      "saturation": 0.94
+    },
+    {
+      "type": "plate",
+      "from": 39.65,
+      "to": 46.7,
+      "image": "studio/plates/magnetic-istanbul.png",
+      "depth": "studio/plates/magnetic-istanbul-depth.png",
+      "opacity": [
+        [
+          39.65,
+          0
+        ],
+        [
+          40.35,
+          1
+        ],
+        [
+          45.9,
+          1
+        ],
+        [
+          46.7,
+          0
+        ]
+      ],
+      "zoom": [
+        [
+          39.65,
+          1.5
+        ],
+        [
+          43,
+          1.36
+        ],
+        [
+          46.7,
+          1.3
+        ]
+      ],
+      "panX": [
+        [
+          39.65,
+          0.035
+        ],
+        [
+          46.7,
+          -0.03
+        ]
+      ],
+      "panY": [
+        [
+          39.65,
+          0.14
+        ],
+        [
+          44.6,
+          0.1
+        ],
+        [
+          46.7,
+          -0.16
+        ]
+      ],
+      "parallax": 0.04,
+      "skyFlow": 0,
+      "twinkle": 0.6,
+      "aurora": [
+        [
+          0,
+          0.8
+        ]
+      ],
+      "brightness": 0.95,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "birds",
+      "from": 40.4,
+      "to": 46,
+      "count": 13,
+      "seed": "gocmen",
+      "y": 0.38,
+      "size": 21,
+      "opacity": [
+        [
+          40.4,
+          0
+        ],
+        [
+          41.1,
+          0.9
+        ],
+        [
+          45.3,
+          0.9
+        ],
+        [
+          46,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "veil",
+      "from": 13.7,
+      "to": 14.9,
+      "kind": "glare",
+      "peak": 14.25,
+      "strength": 0.8
+    },
+    {
+      "type": "veil",
+      "from": 18.5,
+      "to": 19.9,
+      "kind": "glare",
+      "peak": 19.1,
+      "strength": 0.45
+    },
+    {
+      "type": "veil",
+      "from": 39.55,
+      "to": 40.7,
+      "kind": "cloud",
+      "peak": 40.05,
+      "strength": 0.85
+    },
+    {
+      "type": "hookTitle",
+      "from": 0.25,
+      "to": 3.39,
+      "lines": [
+        "Ya Dünya'nın",
+        "manyetik alanı",
+        "bir gün yok olsaydı?"
+      ],
+      "emphasis": "manyetik",
+      "y": 392
+    },
+    {
+      "type": "provenance",
+      "from": 4.19,
+      "to": 9.68,
+      "kind": "visualisation",
+      "text": "manyetik alan çizgileri"
+    },
+    {
+      "type": "provenance",
+      "from": 14.7,
+      "to": 18.6,
+      "kind": "real",
+      "text": "NASA SDO · 10 Eylül 2017"
+    },
+    {
+      "type": "provenance",
+      "from": 19.8,
+      "to": 23.51,
+      "kind": "visualisation",
+      "text": "varsayımsal senaryo"
+    },
+    {
+      "type": "provenance",
+      "from": 30.7,
+      "to": 34.6,
+      "kind": "generated",
+      "text": "yapay zekâ görseli"
+    },
+    {
+      "type": "provenance",
+      "from": 35.8,
+      "to": 38.9,
+      "kind": "visualisation",
+      "text": "uydular büyütülmüş"
+    },
+    {
+      "type": "provenance",
+      "from": 40.6,
+      "to": 45.6,
+      "kind": "generated",
+      "text": "yapay zekâ görseli"
+    },
+    {
+      "type": "provenance",
+      "from": 51.02,
+      "to": 55.05,
+      "kind": "visualisation",
+      "text": "manyetik alan çizgileri"
+    },
+    {
+      "type": "stat",
+      "from": 16.72,
+      "to": 20.48,
+      "prefix": "≈ ",
+      "value": 65000,
+      "countFrom": 0,
+      "suffix": "km",
+      "label": "Kalkanın Güneş rüzgârını bugün karşıladığı uzaklık",
+      "y": 452,
+      "align": "left"
+    },
+    {
+      "type": "stat",
+      "from": 32.06,
+      "to": 34.96,
+      "prefix": "≈ ",
+      "value": 400,
+      "suffix": "km",
+      "label": "Uluslararası Uzay İstasyonu'nun yüksekliği",
+      "y": 452,
+      "align": "left"
+    },
+    {
+      "type": "locationTag",
+      "from": 40.8,
+      "to": 43.73,
+      "title": "İSTANBUL",
+      "detail": "41° KUZEY · VARSAYIMSAL GECE",
+      "y": 452
+    },
+    {
+      "type": "endCard",
+      "from": 55.35,
+      "to": 60,
+      "lines": [
+        "Dünya'nın",
+        "görünmez kalkanı."
+      ],
+      "emphasis": "kalkanı",
+      "signatureAt": 58,
+      "y": 1010
+    },
+    {
+      "type": "veil",
+      "from": 59.7,
+      "to": 60,
+      "kind": "black",
+      "peak": 60,
+      "strength": 1
+    }
+  ],
+  "music": {
+    "direction": "Tek parça, kesintisiz, özgün sentez müzik. Re minör. Sakin ve geniş açılır; kalkan çözülürken gerilir, Güneş rüzgârıyla nabız kazanır, yörüngede hafifler, İstanbul'da durulur, kalkan dönerken Re majöre açılır. Hiçbir bölümde yeniden başlamaz; anlatıcı konuşurken geri çekilir.",
+    "sections": [
+      {
+        "from": 0,
+        "to": 12.4,
+        "name": "kalkan",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ]
+        ],
+        "barSeconds": 3.1,
+        "intensity": 0.45,
+        "layers": [
+          "pad",
+          "air"
+        ]
+      },
+      {
+        "from": 12.4,
+        "to": 19,
+        "name": "kırılma",
+        "chords": [
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 3.3,
+        "intensity": 0.62,
+        "layers": [
+          "pad",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 19,
+        "to": 30.4,
+        "name": "rüzgâr",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "D2",
+            "A2",
+            "E3",
+            "G3"
+          ],
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 2.85,
+        "intensity": 0.7,
+        "layers": [
+          "pad",
+          "pulse",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 30.4,
+        "to": 39.1,
+        "name": "yörünge",
+        "chords": [
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ]
+        ],
+        "barSeconds": 2.175,
+        "intensity": 0.52,
+        "layers": [
+          "pad",
+          "arp",
+          "bass"
+        ]
+      },
+      {
+        "from": 39.1,
+        "to": 45.7,
+        "name": "şehir",
+        "chords": [
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 3.3,
+        "intensity": 0.4,
+        "layers": [
+          "pad",
+          "air"
+        ]
+      },
+      {
+        "from": 45.7,
+        "to": 55.3,
+        "name": "denge",
+        "chords": [
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.68,
+        "layers": [
+          "pad",
+          "arp",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 55.3,
+        "to": 60,
+        "name": "imza",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 4.7,
+        "intensity": 0.5,
+        "layers": [
+          "pad",
+          "air"
+        ]
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "at": 0.05,
+      "type": "impact",
+      "gain": 0.5,
+      "note": "Açılış vuruşu: ilk kareyle birlikte."
+    },
+    {
+      "at": 3.9,
+      "type": "shimmer",
+      "gain": 0.4,
+      "duration": 2.4,
+      "note": "Alan çizgileri kutuplardan büyür."
+    },
+    {
+      "at": 12.04,
+      "type": "riser",
+      "gain": 0.45,
+      "duration": 1.7,
+      "note": "Kalkan çözülmeye başlar."
+    },
+    {
+      "at": 13.78,
+      "type": "rumble",
+      "gain": 0.4,
+      "duration": 2.4,
+      "note": "Çizgiler kaybolur; kamera Güneş'e döner."
+    },
+    {
+      "at": 14.2,
+      "type": "whoosh",
+      "gain": 0.35,
+      "duration": 1.5,
+      "note": "Güneş'e dönüş; ses köprüsü 15. saniyeyi aşar."
+    },
+    {
+      "at": 14.4,
+      "type": "rumble",
+      "gain": 0.45,
+      "duration": 4.6,
+      "note": "Güneş'in yüzeyi; 15. saniyenin üzerinden sürer."
+    },
+    {
+      "at": 18.8,
+      "type": "whoosh",
+      "gain": 0.4,
+      "duration": 1.7,
+      "note": "Parçacıklarla birlikte Dünya'ya dönüş."
+    },
+    {
+      "at": 22.53,
+      "type": "shimmer",
+      "gain": 0.35,
+      "duration": 2.2,
+      "note": "Kutup ışığı halkası dağılır."
+    },
+    {
+      "at": 24.72,
+      "type": "riser",
+      "gain": 0.35,
+      "duration": 2.6,
+      "note": "Fırtına güçlenir; yörüngeye iniş."
+    },
+    {
+      "at": 29.3,
+      "type": "shimmer",
+      "gain": 0.3,
+      "duration": 2.2,
+      "note": "Ses köprüsü: yörüngeye varış 30. saniyeyi aşar."
+    },
+    {
+      "at": 37.54,
+      "type": "tick",
+      "gain": 0.3,
+      "note": "Uydu sinyalinde ilk aksama."
+    },
+    {
+      "at": 38.09,
+      "type": "tick",
+      "gain": 0.22,
+      "note": "İkinci aksama."
+    },
+    {
+      "at": 38.9,
+      "type": "whoosh",
+      "gain": 0.5,
+      "duration": 1.7,
+      "note": "İstanbul'a iniş."
+    },
+    {
+      "at": 44.6,
+      "type": "whoosh",
+      "gain": 0.32,
+      "duration": 3,
+      "note": "Ses köprüsü: gökyüzüne yükseliş 45. saniyeyi aşar."
+    },
+    {
+      "at": 50.32,
+      "type": "shimmer",
+      "gain": 0.45,
+      "duration": 3.2,
+      "note": "Kalkan geri döner."
+    },
+    {
+      "at": 55.35,
+      "type": "impact",
+      "gain": 0.38,
+      "note": "Kapanış başlığı."
+    }
+  ],
+  "continuity": {
+    "rules": [
+      "15, 30 ve 45. saniyeler render parçası sınırıdır; bu anlarda açılış, kapanış, logo, kararma ya da kamera kesmesi yoktur. Geçişler sınırın üzerinden akar.",
+      "Müzik, anlatım ve altyazı tek zaman çizelgesindedir; hiçbiri parça başında yeniden başlamaz.",
+      "Kamera çekimi yalnızca kadraj başka bir görüntüyle tümüyle kaplıyken değişir.",
+      "Güneş yönü, renk düzeni, gren ve yazı konumları film boyunca aynıdır.",
+      "Görüntü, seslendirmenin ölçülen zamanlarına göre yerleştirilir; ses görüntüye uydurulmaz."
+    ],
+    "limits": {
+      "maxTurnPerFrame": 6,
+      "maxExposureStep": 1.12,
+      "maxFovStep": 1.2
+    }
+  },
+  "assets": [
+    {
+      "id": "a-earth-day",
+      "kind": "texture",
+      "title": "Blue Marble: Dünya gündüz haritası",
+      "files": [
+        "public/studio/world/earth-day.jpg"
+      ],
+      "origin": "NASA Earth Observatory / Visible Earth (Blue Marble). three-globe npm paketinin örnek dosyalarından alındı.",
+      "licence": "NASA görselleri telif hakkıyla korunmaz (kamu malı); kaynak gösterimi önerilir. three-globe: MIT.",
+      "url": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-earth-night",
+      "kind": "texture",
+      "title": "Black Marble: Dünya gece ışıkları",
+      "files": [
+        "public/studio/world/earth-night.jpg"
+      ],
+      "origin": "NASA Earth Observatory (Earth at Night). three-globe npm paketinin örnek dosyalarından alındı.",
+      "licence": "NASA görselleri telif hakkıyla korunmaz (kamu malı). three-globe: MIT.",
+      "url": "https://earthobservatory.nasa.gov/features/NightLights",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-earth-water",
+      "kind": "texture",
+      "title": "Su maskesi",
+      "files": [
+        "public/studio/world/earth-water.jpg"
+      ],
+      "origin": "three-globe npm paketinin örnek dosyası (NASA Blue Marble verisinden türetilmiş).",
+      "licence": "three-globe: MIT.",
+      "url": "https://github.com/vasturiano/three-globe",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-clouds",
+      "kind": "procedural",
+      "title": "Bulut örtüsü",
+      "files": [
+        "public/studio/world/clouds.jpg",
+        "scripts/studio/build-clouds.py"
+      ],
+      "origin": "Bu depoda üretildi (küre üzerinde gradyan gürültüsü).",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-world",
+      "kind": "procedural",
+      "title": "Işın izlemeli Dünya, atmosfer, yıldızlar ve kutup ışığı katmanı",
+      "files": [
+        "src/studio/world/shader.ts"
+      ],
+      "origin": "Bu depoda yazılan ışın izleme gölgelendiricisi. Dağınık kutup ışığı varsayımsal bir canlandırmadır.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-sdo",
+      "kind": "video",
+      "title": "Güneş'in batı kenarı, X8.2 patlaması sonrası plazma ilmekleri (10 Eylül 2017, 16:48-22:04 UT)",
+      "files": [
+        "public/studio/clips/sdo-2017-09-10-limb.mp4",
+        "scripts/studio/assets/build-sdo-clip.py",
+        "studio/assets/clips/sdo-2017-09-10-limb.json"
+      ],
+      "origin": "NASA Solar Dynamics Observatory, AIA aygıtı: 171 Å ve 304 Å morötesi kanallarında 80'er gerçek pozlama (4 dakikada bir). Bu depoda renklendirildi, birleştirildi; kareler arası optik akışla 3 kat ara kare üretildi. Renkler gerçek renk değildir.",
+      "licence": "Kamu malı (NASA). Kaynak gösterimi: NASA/SDO ve AIA, EVE, HMI bilim ekipleri. NASA onayı ima edilmez; NASA logosu kullanılmaz.",
+      "url": "https://sdo.gsfc.nasa.gov/data/rules.php",
+      "usedIn": [
+        "s2-gunes"
+      ]
+    },
+    {
+      "id": "a-plate-astronauts",
+      "kind": "generated",
+      "title": "Uzay istasyonunda iki astronot",
+      "files": [
+        "public/studio/plates/magnetic-astronauts.jpg",
+        "public/studio/plates/magnetic-astronauts-depth.png",
+        "studio/assets/plates/magnetic-astronauts.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi referans görsel. Üzerindeki başlık ve ölçeksiz Güneş LaMa ile silindi; derinlik haritası Depth Anything V2 Small ile çıkarıldı. Gerçek fotoğraf değildir; filmde 'Canlandırma' etiketiyle gösterilir.",
+      "licence": "Kanal sahibi tarafından sağlandı. LaMa: Apache-2.0. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-astronot"
+      ]
+    },
+    {
+      "id": "a-plate-istanbul",
+      "kind": "generated",
+      "title": "İstanbul gece silueti",
+      "files": [
+        "public/studio/plates/magnetic-istanbul.png",
+        "public/studio/plates/magnetic-istanbul-depth.png",
+        "studio/assets/plates/magnetic-istanbul.json"
+      ],
+      "origin": "Kanal sahibinin yüklediği yapay zekâ üretimi referans görselin yalnızca şehir bölümü. Gökyüzü (yıldızlar, soluk parıltı) ve kuş sürüsü bu depoda çizilir. Gerçek fotoğraf değildir; filmde 'Canlandırma' etiketiyle gösterilir.",
+      "licence": "Kanal sahibi tarafından sağlandı. Depth Anything V2 Small: Apache-2.0.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-istanbul"
+      ]
+    },
+    {
+      "id": "a-vis",
+      "kind": "procedural",
+      "title": "Alan çizgileri, Güneş rüzgârı parçacıkları, uydu yörüngeleri, kuş sürüsü",
+      "files": [
+        "src/studio/film/overlays/space.tsx",
+        "src/studio/film/overlays/media.tsx"
+      ],
+      "origin": "Bu depoda yazılan bilimsel görselleştirme katmanları. Alan çizgileri ve parçacıklar gerçekte görünmez; ölçekler anlatım için büyütülmüştür.",
+      "licence": "Özgün.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-kalkan",
+        "s2-ruzgar",
+        "s3-uydular",
+        "s3-istanbul",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-font",
+      "kind": "font",
+      "title": "Inter Variable",
+      "files": [
+        "public/fonts/InterVariable.woff2"
+      ],
+      "origin": "rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-gunes",
+        "s2-ruzgar",
+        "s3-astronot",
+        "s3-uydular",
+        "s3-istanbul",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-voice",
+      "kind": "voice",
+      "title": "Anlatım kaydı: Atakan (ElevenLabs)",
+      "files": [
+        "studio/productions/ep-002-manyetik-kalkan-v2/anlatim.mp3"
+      ],
+      "origin": "Kanal sahibinin ElevenLabs hesabında ürettiği ve bu film için verdiği tek parça kayıt (49,8 sn). Stüdyoda üretilmedi. Olduğu gibi kullanıldı: süzgeç, hız değişikliği ya da cümle bazında seviye ayarı yok; yalnızca paragraf aralarındaki sessizliklerden bölündü.",
+      "licence": "ElevenLabs ses kütüphanesi sesi. Yayın hakkı kanal sahibinin ElevenLabs planına bağlıdır (ücretsiz planda ticari kullanım yoktur); bu depoda doğrulanmadı, kanal sahibinin beyanına dayanır.",
+      "url": "https://elevenlabs.io/terms-of-use",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-gunes",
+        "s2-ruzgar",
+        "s3-astronot",
+        "s3-uydular",
+        "s3-istanbul",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    },
+    {
+      "id": "a-score",
+      "kind": "music",
+      "title": "Özgün film müziği ve ses efektleri",
+      "files": [
+        "scripts/studio/score.ts",
+        "scripts/lib/synth.mjs"
+      ],
+      "origin": "Bu depoda sentezlenir; örnek ses ya da hazır müzik kullanılmaz.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-kalkan",
+        "s2-gunes",
+        "s2-ruzgar",
+        "s3-astronot",
+        "s3-uydular",
+        "s3-istanbul",
+        "s4-atmosfer",
+        "s4-denge"
+      ]
+    }
+  ],
+  "publish": {
+    "coverAt": 7.2,
+    "coverTitle": [
+      "Dünya'nın",
+      "kalkanı",
+      "yok olsaydı?"
+    ],
+    "caption": "Dünya'nın manyetik alanı bir günlüğüne yok olsaydı ne olurdu? 🧲🌍\n\nBu varsayımsal bir bilim senaryosu: NASA'ya göre manyetik alanın tümüyle yok olduğuna dair bir bulgu yok. Ama düşünmek, görmediğimiz bir kalkanın değerini anlatıyor.\n\nKısa cevap: Güneş rüzgârı üst atmosferimize kadar ulaşır, kutup ışıkları bildiğimiz halkalarını yitirir, astronotlar ve uydular için risk artardı. Yeryüzünde ise atmosferimiz bizi korumayı sürdürürdü; Dünya bir günde yaşanmaz hale gelmezdi.\n\nSence 24 saatin sonunda en çok neyi fark ederdik? Yorumlara yaz. 👇\n\nGörüntüler: Güneş sahnesi gerçek NASA SDO görüntüsüdür (10 Eylül 2017, morötesi, renklendirilmiş). Diğer sahneler bilimsel canlandırma ve yapay zekâ görselidir; gerçek fotoğraf değildir.\nKaynaklar: NASA, NOAA Uzay Havası Tahmin Merkezi, ESA, USGS; Mouritsen, Nature 2018.",
+    "hashtags": [
+      "#yaşöyleolsaydı",
+      "#uzay",
+      "#bilim",
+      "#dünya",
+      "#manyetikalan",
+      "#güneş",
+      "#kutupışıkları",
+      "#astronomi",
+      "#belgesel",
+      "#merakedilenler",
+      "#bilgi",
+      "#keşfet"
+    ]
+  }
+}

@@ -115,6 +115,14 @@ değildir.
 - **Sağlayıcılar:** Piper (yerel, CC0, anahtarsız) ve Gemini API
   (`GEMINI_API_KEY` gerekir; ücretsiz katman; **bu ortamda anahtar olmadığı
   için henüz denenmedi**).
+- **Hazır kayıt (`supplied`):** kanal sahibinin verdiği anlatım dosyası
+  (ör. ElevenLabs'te üretilmiş MP3) `studio/productions/<id>/anlatim.mp3`
+  olarak konur ve planın `narration.recording` alanına yazılır. Kayıt
+  süzülmez, hızı değişmez, cümle cümle seviyelenmez; paragraflar kayıttaki
+  halleriyle, aralarındaki nefes ve duraklarla birlikte tek parça yerleşir.
+  Altyazının kelime zamanları kayıt dinlenerek ölçülür. Kalite kontrol,
+  filmdeki anlatımı dosyayla örnek örnek karşılaştırır (`voice.untouched`).
+  Bu sesi stüdyo kendisi üretemez; otomatik üretimin anlatıcısı olamaz.
 - **Önce ses:** `narrate.py` metni kaydeder. Tek parça okuyabilen ses filmi
   tek seferde okur ve kendi duraklarından satırlara bölünür; cümle cümle
   çalışan ses her satırı ayrı okur. Her çekim Whisper ile geri okunur;

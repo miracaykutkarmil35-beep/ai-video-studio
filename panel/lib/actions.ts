@@ -369,6 +369,7 @@ export const saveVoice = async (form: FormData) => {
   // licence allows use in a film.
   const usable =
     chosen?.commercial &&
+    chosen.engine !== "supplied" &&
     samples.samples.some((s) => s.id === chosen.id && s.available);
   if (!(pace >= 0.85 && pace <= 1.2) || !usable || !voice.styles[style]) {
     return;

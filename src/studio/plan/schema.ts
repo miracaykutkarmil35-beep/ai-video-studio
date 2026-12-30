@@ -453,6 +453,12 @@ export const masterFilmPlanSchema = z.object({
   narration: z.object({
     language: z.literal("tr"),
     voice: z.string(),
+    /**
+     * A finished recording of the whole script, supplied by the channel
+     * owner (repo-relative path). Used as it is: cut only in the narrator's
+     * own pauses, never filtered, stretched or re-levelled line by line.
+     */
+    recording: z.string().optional(),
     direction: z.string(),
     lines: z.array(narrationLine).min(1),
   }),
@@ -540,13 +546,15 @@ export const narrationTimingSchema = z.object({
   /** Measured on the finished narration; absent in films made before it. */
   stats: z
     .object({
-      mode: z.enum(["take", "lines"]),
+      mode: z.enum(["take", "lines", "supplied"]),
       words: z.number(),
       speechSeconds: z.number(),
       wordsPerMinute: z.number(),
       syllablesPerSecond: z.number(),
       endsAtSeconds: z.number(),
       timeStretch: z.number(),
+      /** Word timings measured by listening, or spread by syllable weight. */
+      wordTiming: z.enum(["listened", "estimated"]).optional(),
     })
     .optional(),
   lines: z.array(
@@ -554,6 +562,8 @@ export const narrationTimingSchema = z.object({
       id: z.string(),
       startMs: z.number(),
       endMs: z.number(),
+      /** For a supplied recording: where the line starts in that file. */
+      sourceMs: z.number().optional(),
       /** The line was heard back word for word by speech recognition. */
       verified: z.boolean(),
       heard: z.string(),

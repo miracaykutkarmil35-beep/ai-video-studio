@@ -3,6 +3,20 @@
   "note": "Ölçümler ses dosyasından alınır. Doğallık ve tını ölçülmez: bunu dinleyen kişi değerlendirir.",
   "samples": [
     {
+      "id": "elevenlabs-atakan",
+      "available": true,
+      "file": "studio/voices/elevenlabs-atakan.m4a",
+      "signature": {
+        "text": "Her gün, farkına bile varmadan, görünmez bir kalkanın altında yaşıyoruz. Dünya'nın manyetik alanı, Güneş'ten kopup gelen yüklü parçacıkları gezegenimizin çevresinden dolandırıyor. Kutuplarda gördüğümüz o büyüleyici ışıklar ise bu sessiz mücadelenin gökyüzündeki izi. Peki bu kalkan bir gün ortadan kalksaydı ne olurdu?",
+        "style": "belgesel",
+        "model": "Atakan - Deep, Rich, Epic"
+      },
+      "seconds": 49.76,
+      "medianPitchHz": 128,
+      "ownText": true,
+      "generatedAt": "2026-12-30"
+    },
+    {
       "id": "piper-fettah",
       "available": true,
       "file": "studio/voices/piper-fettah.m4a",

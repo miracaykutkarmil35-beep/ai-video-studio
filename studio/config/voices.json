@@ -2,6 +2,18 @@
   "note": "Stüdyonun kullanabileceği anlatıcı sesleri. 'commercial: false' olan bir ses film üretiminde kullanılamaz; yalnızca örnek olarak dinlenebilir.",
   "voices": [
     {
+      "id": "elevenlabs-atakan",
+      "engine": "supplied",
+      "model": "Atakan - Deep, Rich, Epic",
+      "name": "Atakan (ElevenLabs kaydı)",
+      "description": "Kanal sahibinin ElevenLabs hesabında ürettiği hazır kayıt. Stüdyo bu sesi kendisi üretemez: her film için kayıt dosyasını siz verirsiniz.",
+      "gender": "erkek",
+      "licence": "ElevenLabs ses kütüphanesi sesi; kayıt kanal sahibinin hesabından üretildi. Yayın hakkı hesabın planına bağlıdır (ElevenLabs ücretsiz planda ticari kullanıma izin vermez).",
+      "commercial": true,
+      "licenceBasis": "owner",
+      "sampleFrom": "studio/productions/ep-002-manyetik-kalkan-v2/anlatim.mp3"
+    },
+    {
       "id": "piper-fettah",
       "engine": "piper",
       "model": "tr_TR-fettah-medium",

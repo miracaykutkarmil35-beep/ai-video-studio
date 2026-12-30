@@ -62,6 +62,36 @@ def main() -> None:
         if old and old.get("available") and old.get("signature") == signature and target.exists() and not force:
             samples_out.append(old)
             continue
+        if voice["engine"] == "supplied":
+            # A recording the channel owner handed over: the sample is that
+            # recording itself, only re-encoded for the panel's player.
+            source = ROOT / voice.get("sampleFrom", "")
+            if not voice.get("sampleFrom") or not source.exists():
+                entry["reason"] = "kayıt dosyası depoda yok"
+                samples_out.append(entry)
+                continue
+            decoded = work / f"{voice['id']}.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), "-ac", "1", "-ar", "48000", str(decoded)], check=True)
+            audio, rate = read_wav(decoded)
+            subprocess.run(
+                ["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), "-ac", "1", "-c:a", "aac", "-b:a", "128k",
+                 "-movflags", "+faststart", str(target)],
+                check=True,
+            )
+            entry.update(
+                {
+                    "available": True,
+                    "file": f"studio/voices/{voice['id']}.m4a",
+                    "signature": signature,
+                    "seconds": round(len(audio) / rate, 2),
+                    "medianPitchHz": round(median_pitch(audio, rate)),
+                    "ownText": True,
+                    "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                }
+            )
+            samples_out.append(entry)
+            print(f"{voice['id']}: verilen kayıt, {entry['seconds']} s, {entry['medianPitchHz']} Hz")
+            continue
         reason = availability(voice)
         if reason:
             entry["reason"] = reason

@@ -227,4 +227,36 @@ test("the picture is conformed to the measured narration", () => {
   );
 });
 
+test("a supplied recording is placed as recorded", () => {
+  const id = "ep-002-manyetik-kalkan-v2";
+  assert.deepEqual(standardProblems(loadPlan(id)), []);
+  const narration = loadNarration(id);
+  assert.ok(narration?.stats);
+  assert.equal(narration.stats.mode, "supplied");
+  assert.equal(narration.stats.timeStretch, 1);
+  assert.equal(narration.stats.wordTiming, "listened");
+  // Inside a paragraph the lines keep the spacing they have in the file.
+  const [first, second] = narration.lines;
+  assert.ok(first.sourceMs !== undefined && second.sourceMs !== undefined);
+  assert.ok(
+    Math.abs(
+      second.startMs - first.startMs - (second.sourceMs - first.sourceMs),
+    ) < 0.5,
+  );
+  // Caption words are in order and inside their line.
+  const ends = new Map(narration.lines.map((l) => [l.id, l]));
+  for (const page of narration.pages) {
+    const starts = page.words.map((w) => w.startMs);
+    assert.deepEqual(
+      starts,
+      [...starts].sort((a, b) => a - b),
+    );
+    assert.ok(starts[0] >= (ends.get(page.lineId)?.startMs ?? Infinity) - 1);
+    assert.ok(
+      (page.words.at(-1)?.endMs ?? Infinity) <=
+        (ends.get(page.lineId)?.endMs ?? 0) + 1,
+    );
+  }
+});
+
 console.log(`${passed} tests passed`);

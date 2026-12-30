@@ -1,0 +1,833 @@
+{
+  "voice": "elevenlabs-atakan",
+  "durationSeconds": 60.0,
+  "stats": {
+    "mode": "supplied",
+    "words": 99,
+    "speechSeconds": 45.73,
+    "wordsPerMinute": 129.9,
+    "syllablesPerSecond": 8.58,
+    "endsAtSeconds": 55.05,
+    "timeStretch": 1,
+    "wordTiming": "listened"
+  },
+  "lines": [
+    {
+      "id": "n01",
+      "startMs": 600.0,
+      "endMs": 3230,
+      "verified": true,
+      "heard": "Şu anda görünmez bir kalkan bizi koruyor.",
+      "sourceMs": 40.0
+    },
+    {
+      "id": "n02",
+      "startMs": 3690.0,
+      "endMs": 9480,
+      "verified": true,
+      "heard": "Dünyanın mangetik alanı, güneşten gelen yüklü parçacıkların büyük bölümünü gezegenimizden uzaklaştırıyor.",
+      "sourceMs": 3130.0
+    },
+    {
+      "id": "n03",
+      "startMs": 9930.0,
+      "endMs": 13780,
+      "verified": true,
+      "heard": "Peki, bu kalkan sadece 24 saatliğine ortadan kalksaydı?",
+      "sourceMs": 9370.0
+    },
+    {
+      "id": "n04",
+      "startMs": 15900.0,
+      "endMs": 20280,
+      "verified": true,
+      "heard": "Güneş rüzgarı üst atmosferimizle çok daha farklı biçimde etkileşime girerdi.",
+      "sourceMs": 13660.0
+    },
+    {
+      "id": "n05",
+      "startMs": 20690.0,
+      "endMs": 23510,
+      "verified": true,
+      "heard": "Kutup ışıkları alıştığımız görünümünü kaybedebilirdi.",
+      "sourceMs": 18450.0
+    },
+    {
+      "id": "n06",
+      "startMs": 23839.979,
+      "endMs": 27920,
+      "verified": true,
+      "heard": "Güçlü bir güneş fırtınasındaysa uzaydaki radyasyon riski artabilirdi.",
+      "sourceMs": 21599.979
+    },
+    {
+      "id": "n07",
+      "startMs": 30300.0,
+      "endMs": 34860,
+      "verified": true,
+      "heard": "Bundan en çok etkilenenler arasında yörüngedeki astronotlar ve uydular olurdu.",
+      "sourceMs": 26020.0
+    },
+    {
+      "id": "n08",
+      "startMs": 35210.0,
+      "endMs": 38830,
+      "verified": true,
+      "heard": "Haberleşme ve konum belirleme sistemlerinde aksamalar yaşanabilirdi.",
+      "sourceMs": 30930.0
+    },
+    {
+      "id": "n09",
+      "startMs": 39100.0,
+      "endMs": 43530,
+      "verified": true,
+      "heard": "Yönünün manyetik alan sayesinde bulan göçmen kuşlar rotalarını şaşırabilirdi.",
+      "sourceMs": 34820.0
+    },
+    {
+      "id": "n10",
+      "startMs": 44900.0,
+      "endMs": 47580,
+      "verified": true,
+      "heard": "Ama dünya bir günde yaşanma sahile gelmezdi.",
+      "sourceMs": 39610.0
+    },
+    {
+      "id": "n11",
+      "startMs": 47850.0,
+      "endMs": 50210,
+      "verified": true,
+      "heard": "Atmosferimiz bizi korumaya devam ederdi.",
+      "sourceMs": 42560.0
+    },
+    {
+      "id": "n12",
+      "startMs": 50520.0,
+      "endMs": 55050,
+      "verified": true,
+      "heard": "Yine de hayatımız çoğu zaman farkında bile olmadığımız doğal dengelere bağlı.",
+      "sourceMs": 45230.0
+    }
+  ],
+  "pages": [
+    {
+      "lineId": "n01",
+      "text": "Şu anda görünmez bir kalkan",
+      "startMs": 600,
+      "endMs": 2570,
+      "words": [
+        {
+          "text": "Şu",
+          "startMs": 600,
+          "endMs": 917
+        },
+        {
+          "text": "anda",
+          "startMs": 917,
+          "endMs": 1251
+        },
+        {
+          "text": "görünmez",
+          "startMs": 1251,
+          "endMs": 1921
+        },
+        {
+          "text": "bir",
+          "startMs": 1921,
+          "endMs": 2097
+        },
+        {
+          "text": "kalkan",
+          "startMs": 2097,
+          "endMs": 2570
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "bizi koruyor.",
+      "startMs": 2570,
+      "endMs": 3230,
+      "words": [
+        {
+          "text": "bizi",
+          "startMs": 2570,
+          "endMs": 2764
+        },
+        {
+          "text": "koruyor.",
+          "startMs": 2764,
+          "endMs": 3230
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "Dünya'nın manyetik alanı,",
+      "startMs": 3690,
+      "endMs": 5013,
+      "words": [
+        {
+          "text": "Dünya'nın",
+          "startMs": 3690,
+          "endMs": 4099
+        },
+        {
+          "text": "manyetik",
+          "startMs": 4099,
+          "endMs": 4627
+        },
+        {
+          "text": "alanı,",
+          "startMs": 4627,
+          "endMs": 5013
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "Güneş'ten gelen yüklü parçacıkların",
+      "startMs": 5013,
+      "endMs": 6981,
+      "words": [
+        {
+          "text": "Güneş'ten",
+          "startMs": 5013,
+          "endMs": 5573
+        },
+        {
+          "text": "gelen",
+          "startMs": 5573,
+          "endMs": 5896
+        },
+        {
+          "text": "yüklü",
+          "startMs": 5896,
+          "endMs": 6219
+        },
+        {
+          "text": "parçacıkların",
+          "startMs": 6219,
+          "endMs": 6981
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "büyük bölümünü gezegenimizden uzaklaştırıyor.",
+      "startMs": 6981,
+      "endMs": 9480,
+      "words": [
+        {
+          "text": "büyük",
+          "startMs": 6981,
+          "endMs": 7390
+        },
+        {
+          "text": "bölümünü",
+          "startMs": 7390,
+          "endMs": 7856
+        },
+        {
+          "text": "gezegenimizden",
+          "startMs": 7856,
+          "endMs": 8638
+        },
+        {
+          "text": "uzaklaştırıyor.",
+          "startMs": 8638,
+          "endMs": 9480
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "Peki bu kalkan,",
+      "startMs": 9930,
+      "endMs": 10984,
+      "words": [
+        {
+          "text": "Peki",
+          "startMs": 9930,
+          "endMs": 10320
+        },
+        {
+          "text": "bu",
+          "startMs": 10320,
+          "endMs": 10575
+        },
+        {
+          "text": "kalkan,",
+          "startMs": 10575,
+          "endMs": 10984
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "sadece yirmi dört saatliğine",
+      "startMs": 10984,
+      "endMs": 12740,
+      "words": [
+        {
+          "text": "sadece",
+          "startMs": 10984,
+          "endMs": 11558
+        },
+        {
+          "text": "yirmi",
+          "startMs": 11558,
+          "endMs": 11891
+        },
+        {
+          "text": "dört",
+          "startMs": 11891,
+          "endMs": 12103
+        },
+        {
+          "text": "saatliğine",
+          "startMs": 12103,
+          "endMs": 12740
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "ortadan kalksaydı?",
+      "startMs": 12740,
+      "endMs": 13780,
+      "words": [
+        {
+          "text": "ortadan",
+          "startMs": 12740,
+          "endMs": 13169
+        },
+        {
+          "text": "kalksaydı?",
+          "startMs": 13169,
+          "endMs": 13780
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Güneş rüzgârı,",
+      "startMs": 15900,
+      "endMs": 16780,
+      "words": [
+        {
+          "text": "Güneş",
+          "startMs": 15900,
+          "endMs": 16259
+        },
+        {
+          "text": "rüzgârı,",
+          "startMs": 16259,
+          "endMs": 16780
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "üst atmosferimizle çok daha farklı biçimde",
+      "startMs": 16920,
+      "endMs": 19323,
+      "words": [
+        {
+          "text": "üst",
+          "startMs": 16920,
+          "endMs": 17096
+        },
+        {
+          "text": "atmosferimizle",
+          "startMs": 17096,
+          "endMs": 18033
+        },
+        {
+          "text": "çok",
+          "startMs": 18033,
+          "endMs": 18329
+        },
+        {
+          "text": "daha",
+          "startMs": 18329,
+          "endMs": 18562
+        },
+        {
+          "text": "farklı",
+          "startMs": 18562,
+          "endMs": 18854
+        },
+        {
+          "text": "biçimde",
+          "startMs": 18854,
+          "endMs": 19323
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "etkileşime girerdi.",
+      "startMs": 19323,
+      "endMs": 20280,
+      "words": [
+        {
+          "text": "etkileşime",
+          "startMs": 19323,
+          "endMs": 19846
+        },
+        {
+          "text": "girerdi.",
+          "startMs": 19846,
+          "endMs": 20280
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Kutup ışıkları,",
+      "startMs": 20690,
+      "endMs": 21530,
+      "words": [
+        {
+          "text": "Kutup",
+          "startMs": 20690,
+          "endMs": 20928
+        },
+        {
+          "text": "ışıkları,",
+          "startMs": 20928,
+          "endMs": 21530
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "alıştığımız görünümünü kaybedebilirdi.",
+      "startMs": 21630,
+      "endMs": 23510,
+      "words": [
+        {
+          "text": "alıştığımız",
+          "startMs": 21630,
+          "endMs": 22159
+        },
+        {
+          "text": "görünümünü",
+          "startMs": 22159,
+          "endMs": 22725
+        },
+        {
+          "text": "kaybedebilirdi.",
+          "startMs": 22725,
+          "endMs": 23510
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "Güçlü bir Güneş fırtınasındaysa,",
+      "startMs": 23840,
+      "endMs": 25690,
+      "words": [
+        {
+          "text": "Güçlü",
+          "startMs": 23840,
+          "endMs": 24174
+        },
+        {
+          "text": "bir",
+          "startMs": 24174,
+          "endMs": 24356
+        },
+        {
+          "text": "Güneş",
+          "startMs": 24356,
+          "endMs": 24749
+        },
+        {
+          "text": "fırtınasındaysa,",
+          "startMs": 24749,
+          "endMs": 25690
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "uzaydaki radyasyon riski artabilirdi.",
+      "startMs": 25820,
+      "endMs": 27920,
+      "words": [
+        {
+          "text": "uzaydaki",
+          "startMs": 25820,
+          "endMs": 26320
+        },
+        {
+          "text": "radyasyon",
+          "startMs": 26320,
+          "endMs": 26884
+        },
+        {
+          "text": "riski",
+          "startMs": 26884,
+          "endMs": 27192
+        },
+        {
+          "text": "artabilirdi.",
+          "startMs": 27192,
+          "endMs": 27920
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Bundan en çok etkilenenler arasında,",
+      "startMs": 30300,
+      "endMs": 32359,
+      "words": [
+        {
+          "text": "Bundan",
+          "startMs": 30300,
+          "endMs": 30653
+        },
+        {
+          "text": "en",
+          "startMs": 30653,
+          "endMs": 30920
+        },
+        {
+          "text": "çok",
+          "startMs": 30920,
+          "endMs": 31037
+        },
+        {
+          "text": "etkilenenler",
+          "startMs": 31037,
+          "endMs": 31711
+        },
+        {
+          "text": "arasında,",
+          "startMs": 31711,
+          "endMs": 32359
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "yörüngedeki astronotlar ve uydular olurdu.",
+      "startMs": 32359,
+      "endMs": 34860,
+      "words": [
+        {
+          "text": "yörüngedeki",
+          "startMs": 32359,
+          "endMs": 33124
+        },
+        {
+          "text": "astronotlar",
+          "startMs": 33124,
+          "endMs": 33801
+        },
+        {
+          "text": "ve",
+          "startMs": 33801,
+          "endMs": 34068
+        },
+        {
+          "text": "uydular",
+          "startMs": 34068,
+          "endMs": 34419
+        },
+        {
+          "text": "olurdu.",
+          "startMs": 34419,
+          "endMs": 34860
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "Haberleşme ve konum belirleme sistemlerinde",
+      "startMs": 35210,
+      "endMs": 37536,
+      "words": [
+        {
+          "text": "Haberleşme",
+          "startMs": 35210,
+          "endMs": 35738
+        },
+        {
+          "text": "ve",
+          "startMs": 35738,
+          "endMs": 35932
+        },
+        {
+          "text": "konum",
+          "startMs": 35932,
+          "endMs": 36286
+        },
+        {
+          "text": "belirleme",
+          "startMs": 36286,
+          "endMs": 36907
+        },
+        {
+          "text": "sistemlerinde",
+          "startMs": 36907,
+          "endMs": 37536
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "aksamalar yaşanabilirdi.",
+      "startMs": 37536,
+      "endMs": 38830,
+      "words": [
+        {
+          "text": "aksamalar",
+          "startMs": 37536,
+          "endMs": 38058
+        },
+        {
+          "text": "yaşanabilirdi.",
+          "startMs": 38058,
+          "endMs": 38830
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "Yönünü manyetik alan sayesinde bulan",
+      "startMs": 39100,
+      "endMs": 41169,
+      "words": [
+        {
+          "text": "Yönünü",
+          "startMs": 39100,
+          "endMs": 39459
+        },
+        {
+          "text": "manyetik",
+          "startMs": 39459,
+          "endMs": 39995
+        },
+        {
+          "text": "alan",
+          "startMs": 39995,
+          "endMs": 40274
+        },
+        {
+          "text": "sayesinde",
+          "startMs": 40274,
+          "endMs": 40861
+        },
+        {
+          "text": "bulan",
+          "startMs": 40861,
+          "endMs": 41169
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "göçmen kuşlar, rotalarını şaşırabilirdi.",
+      "startMs": 41169,
+      "endMs": 43530,
+      "words": [
+        {
+          "text": "göçmen",
+          "startMs": 41169,
+          "endMs": 41643
+        },
+        {
+          "text": "kuşlar,",
+          "startMs": 41643,
+          "endMs": 42057
+        },
+        {
+          "text": "rotalarını",
+          "startMs": 42057,
+          "endMs": 42735
+        },
+        {
+          "text": "şaşırabilirdi.",
+          "startMs": 42735,
+          "endMs": 43530
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "Ama Dünya, bir günde",
+      "startMs": 44900,
+      "endMs": 46184,
+      "words": [
+        {
+          "text": "Ama",
+          "startMs": 44900,
+          "endMs": 45092
+        },
+        {
+          "text": "Dünya,",
+          "startMs": 45092,
+          "endMs": 45594
+        },
+        {
+          "text": "bir",
+          "startMs": 45594,
+          "endMs": 45862
+        },
+        {
+          "text": "günde",
+          "startMs": 45862,
+          "endMs": 46184
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "yaşanmaz hale gelmezdi.",
+      "startMs": 46184,
+      "endMs": 47580,
+      "words": [
+        {
+          "text": "yaşanmaz",
+          "startMs": 46184,
+          "endMs": 46723
+        },
+        {
+          "text": "hale",
+          "startMs": 46723,
+          "endMs": 46921
+        },
+        {
+          "text": "gelmezdi.",
+          "startMs": 46921,
+          "endMs": 47580
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "Atmosferimiz bizi korumaya",
+      "startMs": 47850,
+      "endMs": 49351,
+      "words": [
+        {
+          "text": "Atmosferimiz",
+          "startMs": 47850,
+          "endMs": 48621
+        },
+        {
+          "text": "bizi",
+          "startMs": 48621,
+          "endMs": 49004
+        },
+        {
+          "text": "korumaya",
+          "startMs": 49004,
+          "endMs": 49351
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "devam ederdi.",
+      "startMs": 49351,
+      "endMs": 50210,
+      "words": [
+        {
+          "text": "devam",
+          "startMs": 49351,
+          "endMs": 49834
+        },
+        {
+          "text": "ederdi.",
+          "startMs": 49834,
+          "endMs": 50210
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "Yine de hayatımız,",
+      "startMs": 50520,
+      "endMs": 51530,
+      "words": [
+        {
+          "text": "Yine",
+          "startMs": 50520,
+          "endMs": 50681
+        },
+        {
+          "text": "de",
+          "startMs": 50681,
+          "endMs": 50881
+        },
+        {
+          "text": "hayatımız,",
+          "startMs": 50881,
+          "endMs": 51530
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "çoğu zaman farkında bile olmadığımız",
+      "startMs": 51640,
+      "endMs": 53597,
+      "words": [
+        {
+          "text": "çoğu",
+          "startMs": 51640,
+          "endMs": 51844
+        },
+        {
+          "text": "zaman",
+          "startMs": 51844,
+          "endMs": 52135
+        },
+        {
+          "text": "farkında",
+          "startMs": 52135,
+          "endMs": 52705
+        },
+        {
+          "text": "bile",
+          "startMs": 52705,
+          "endMs": 52909
+        },
+        {
+          "text": "olmadığımız",
+          "startMs": 52909,
+          "endMs": 53597
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "doğal dengelere bağlı.",
+      "startMs": 53597,
+      "endMs": 55050,
+      "words": [
+        {
+          "text": "doğal",
+          "startMs": 53597,
+          "endMs": 53909
+        },
+        {
+          "text": "dengelere",
+          "startMs": 53909,
+          "endMs": 54558
+        },
+        {
+          "text": "bağlı.",
+          "startMs": 54558,
+          "endMs": 55050
+        }
+      ]
+    }
+  ]
+}

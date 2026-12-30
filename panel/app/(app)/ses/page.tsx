@@ -35,7 +35,7 @@ const Voice = async () => {
                       name="voice"
                       value={v.id}
                       defaultChecked={voice.voice === v.id}
-                      disabled={!v.commercial}
+                      disabled={!v.commercial || v.engine === "supplied"}
                     />
                     <span>
                       <strong>{v.name}</strong>
@@ -50,13 +50,16 @@ const Voice = async () => {
                     style={{ width: "100%" }}
                   />
                   <span className="sub">
-                    {s.seconds} sn · {s.wordsPerMinute} kelime/dk · temel
-                    frekans {s.medianPitchHz} Hz · geri okuma hatası{" "}
-                    {s.readBackErrors}/{s.readBackOf} harf
+                    {s.ownText
+                      ? `${s.seconds} sn · temel frekans ${s.medianPitchHz} Hz · örnek, verdiğiniz kaydın kendisidir (ortak deneme metni değil)`
+                      : `${s.seconds} sn · ${s.wordsPerMinute} kelime/dk · temel frekans ${s.medianPitchHz} Hz · geri okuma hatası ${s.readBackErrors}/${s.readBackOf} harf`}
                   </span>
                   <span className="sub">
                     Lisans: {v.licence}
                     {v.commercial ? "" : " — filmde kullanılamaz"}
+                    {v.engine === "supplied"
+                      ? " Stüdyo bu sesi kendisi üretemediği için otomatik üretimin anlatıcısı olarak seçilemez."
+                      : ""}
                   </span>
                 </label>
               );

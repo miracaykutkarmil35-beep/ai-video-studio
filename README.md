@@ -64,14 +64,24 @@ seslendirme kaydedildi, görüntü ölçülen sese yerleştirildi. **İnceleme
 bekliyor.** (Not: iki film de kanal sahibinin verdiği “Bölüm 02” etiketini
 taşıyor; numaralandırma kararı ona ait.)
 
-| Dosya                                                                                                                      | Açıklama                                                |
-| -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| [`renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4`](renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4)                       | 60 sn'lik film (seslendirme + müzik)                    |
-| [`studio/productions/ep-002-manyetik-kalkan/kapak.jpg`](studio/productions/ep-002-manyetik-kalkan/kapak.jpg)               | Reels kapak görseli                                     |
-| [`studio/productions/ep-002-manyetik-kalkan/kareler.jpg`](studio/productions/ep-002-manyetik-kalkan/kareler.jpg)           | Filmden eşit aralıklı 24 kare                           |
-| [`studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg`](studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg)   | 15/30/45. saniye birleşimlerinin iki yanındaki kareler  |
-| [`studio/productions/ep-002-manyetik-kalkan/TESLIM.md`](studio/productions/ep-002-manyetik-kalkan/TESLIM.md)               | Açıklama, etiketler, kaynaklar, metin, kalite raporu    |
-| [`docs/ARASTIRMA.md`](docs/ARASTIRMA.md)                                                                                   | Seslendirme ve fotogerçekçi görüntü servisleri araştırması |
+| Dosya                                                                                                                    | Açıklama                                                   |
+| ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
+| [`renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4`](renders/ya-soyle-olsaydi-02-manyetik-kalkan.mp4)                     | 60 sn'lik film (seslendirme + müzik)                       |
+| [`studio/productions/ep-002-manyetik-kalkan/kapak.jpg`](studio/productions/ep-002-manyetik-kalkan/kapak.jpg)             | Reels kapak görseli                                        |
+| [`studio/productions/ep-002-manyetik-kalkan/kareler.jpg`](studio/productions/ep-002-manyetik-kalkan/kareler.jpg)         | Filmden eşit aralıklı 24 kare                              |
+| [`studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg`](studio/productions/ep-002-manyetik-kalkan/birlesimler.jpg) | 15/30/45. saniye birleşimlerinin iki yanındaki kareler     |
+| [`studio/productions/ep-002-manyetik-kalkan/TESLIM.md`](studio/productions/ep-002-manyetik-kalkan/TESLIM.md)             | Açıklama, etiketler, kaynaklar, metin, kalite raporu       |
+| [`docs/ARASTIRMA.md`](docs/ARASTIRMA.md)                                                                                 | Seslendirme ve fotogerçekçi görüntü servisleri araştırması |
+
+**Aynı filmin yeni seslendirmeli sürümü:** kanal sahibinin ElevenLabs'te
+ürettiği anlatım kaydıyla (`ep-002-manyetik-kalkan-v2`). Görüntüler aynı;
+sahne zamanları ve altyazılar yeni kayıttan ölçüldü. Kayıt olduğu gibi
+kullanıldı (hız, perde ve tını değişmedi). İlk sürüm duruyor.
+
+| Dosya                                                                                                              | Açıklama                                             |
+| ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
+| [`renders/ya-soyle-olsaydi-02-manyetik-kalkan-v2.mp4`](renders/ya-soyle-olsaydi-02-manyetik-kalkan-v2.mp4)         | 60 sn'lik film, yeni anlatıcı                        |
+| [`studio/productions/ep-002-manyetik-kalkan-v2/TESLIM.md`](studio/productions/ep-002-manyetik-kalkan-v2/TESLIM.md) | Açıklama, etiketler, kaynaklar, metin, kalite raporu |
 
 Kalıcı üretim kuralları: [`CLAUDE.md`](CLAUDE.md) ve
 [`studio/config/standards.json`](studio/config/standards.json).

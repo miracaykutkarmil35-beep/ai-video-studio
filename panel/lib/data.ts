@@ -228,6 +228,8 @@ export type CatalogueVoice = {
   gender: string;
   licence: string;
   commercial: boolean;
+  /** "owner": the right to publish rests on the owner's word. */
+  licenceBasis?: string;
   requires?: string;
 };
 export type VoiceSample = {
@@ -240,6 +242,8 @@ export type VoiceSample = {
   medianPitchHz?: number;
   readBackErrors?: number;
   readBackOf?: number;
+  /** The sample is the owner's own recording, not the common test text. */
+  ownText?: boolean;
   generatedAt?: string;
 };
 export const VOICES = "studio/config/voices.json";

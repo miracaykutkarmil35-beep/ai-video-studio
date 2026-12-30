@@ -53,6 +53,12 @@ Ayrıntılı mimari: `docs/STUDIO.md`. Servis araştırması: `docs/ARASTIRMA.md
 - Ses kayıttan sonra hızlandırılmaz ya da yavaşlatılmaz. (`postSpeed` hep 1.)
 - Bir filmde tek anlatıcı. Tek parça okuyabilen ses (Gemini) filmi tek
   seferde okur; cümle cümle çalışan ses (Piper) her cümleyi ayrı okur.
+- Kanal sahibi hazır bir anlatım kaydı verirse (`narration.recording`, ses
+  türü `supplied`) kayıt **olduğu gibi** kullanılır: süzgeç, hız ya da perde
+  değişikliği, cümle bazında seviye ayarı yapılmaz. Yalnızca paragraf
+  aralarındaki sessizlikten bölünür; plandaki metin kayıtta söylenen metindir
+  ve görüntü o kaydın zamanlarına yerleştirilir. Kalite kontrol, filmdeki
+  sesi verilen dosyayla örnek örnek karşılaştırır.
 - Gerçek bir kişinin sesi izinsiz klonlanmaz. Yalnızca
   `studio/config/voices.json` içinde `commercial: true` olan sesler kullanılır.
 - Son söz filmin bitiminden en az 1,5 saniye önce biter.

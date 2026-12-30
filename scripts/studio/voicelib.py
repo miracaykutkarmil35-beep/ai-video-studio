@@ -75,6 +75,8 @@ def availability(voice: dict) -> str | None:
     """None when the voice can be synthesised here, else the reason."""
     if voice["engine"] == "gemini" and not os.environ.get("GEMINI_API_KEY"):
         return "GEMINI_API_KEY tanımlı değil"
+    if voice["engine"] == "supplied":
+        return None  # the recording itself is checked when a film asks for it
     if voice["engine"] not in ("piper", "gemini"):
         return f"{voice['engine']} motoru bu hatta kurulu değil"
     return None
@@ -350,8 +352,38 @@ def refine_boundary(recogniser, samples, rate, guess: float, before: str, after:
     return winners[len(winners) // 2]
 
 
-def align_pages(recogniser, pages: list[str], samples: np.ndarray, rate: int) -> list[dict]:
-    """Start and end of every caption page inside a line, with word timings."""
+def listen_for_words(recogniser, tokens: list[str], samples: np.ndarray, rate: int, begin: float, end: float) -> list[dict]:
+    """Word timings inside one caption page, measured by listening. Each
+    boundary starts from the syllable estimate; the page is then cut at a few
+    times around it and the cut whose beginning reads most like the words
+    before the boundary wins. A boundary never moves more than 0.18 s from
+    its estimate, so a mishearing cannot throw the captions off."""
+    words = spread(tokens, begin, end)
+    floor = begin
+    for index in range(1, len(tokens)):
+        estimate = words[index]["start"]
+        wanted = normalise(" ".join(tokens[:index]))
+        scored = []
+        for step in range(-3, 4):
+            t = estimate + step * 0.06
+            if t < floor + 0.1 or t > end - 0.1:
+                continue
+            heard = normalise(transcribe(recogniser, samples[int(begin * rate) : int(t * rate)], rate))
+            scored.append((edit_distance(heard, wanted), t))
+        if scored:
+            best = min(score for score, _ in scored)
+            winners = [t for score, t in scored if score == best]
+            estimate = winners[len(winners) // 2]
+        estimate = min(max(estimate, floor + 0.1), end - 0.1) if end - floor > 0.25 else estimate
+        words[index - 1]["end"] = words[index]["start"] = estimate
+        floor = estimate
+    return words
+
+
+def align_pages(recogniser, pages: list[str], samples: np.ndarray, rate: int, listen: bool = False) -> list[dict]:
+    """Start and end of every caption page inside a line, with word timings.
+    With `listen`, the word timings are measured (slower); otherwise they are
+    spread over the page by syllable weight."""
     duration = len(samples) / rate
     words = spread(" ".join(pages).split(), 0.0, duration)
     gaps = pauses(samples, rate)
@@ -379,7 +411,11 @@ def align_pages(recogniser, pages: list[str], samples: np.ndarray, rate: int) ->
     ends.append(duration)
 
     return [
-        {"text": page, "start": begin, "end": end, "words": spread(page.split(), begin, end)}
+        {
+            "text": page, "start": begin, "end": end,
+            "words": listen_for_words(recogniser, page.split(), samples, rate, begin, end)
+            if listen else spread(page.split(), begin, end),
+        }
         for page, begin, end in zip(pages, starts, ends)
     ]
 

@@ -179,6 +179,51 @@ def perform_take(voice, lines, takes_dir, recogniser, keep):
     return out
 
 
+def perform_supplied(recording, lines, takes_dir, recogniser):
+    """A finished recording supplied by the channel owner. It is decoded and
+    nothing else: no filter, no levelling per line, no change of speed. The
+    only edit is where it is cut, and that is inside the narrator's pauses."""
+    import subprocess
+
+    if not recording.exists():
+        raise SystemExit(f"Recording not found: {recording.relative_to(ROOT)}. Nothing was produced with another voice.")
+    decoded = takes_dir / "recording.wav"
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(recording), "-ac", "1", "-ar", str(SR), str(decoded)],
+        check=True,
+    )
+    samples, rate = read_wav(decoded)
+    # Only silence before the first word is dropped; the last word keeps its
+    # whole decay.
+    voiced = np.nonzero(levels(samples, rate) > 0.012)[0]
+    dropped = max(0, voiced[0] * int(rate * 0.01) - int(rate * 0.02))
+    samples = samples[dropped:]
+    texts = [line.get("spoken") or " ".join(line["pages"]) for line in lines]
+    pieces = cut_take(recogniser, samples, rate, texts)
+    if pieces is None:
+        raise SystemExit("The recording's pauses do not match the plan's lines; the text in the plan must follow what was recorded.")
+    # One gain for the whole recording keeps the narrator's own dynamics.
+    gain = float(0.1 / np.sqrt((np.concatenate(pieces) ** 2).mean()))
+    out, cursor = [], 0
+    for piece, text in zip(pieces, texts):
+        # Where the piece sits in the recording: its pauses and breaths stay
+        # with it when a paragraph is laid into the film as one stretch.
+        position = cursor
+        for offset in range(cursor, len(samples) - len(piece) + 1):
+            if np.array_equal(samples[offset : offset + 256], piece[:256]):
+                position = offset
+                break
+        gap = (position - cursor) / rate
+        cursor = position + len(piece)
+        heard = transcribe(recogniser, piece, rate)
+        out.append({"samples": piece * gain, "rate": rate, "heard": heard, "position": position,
+                    "source": (dropped + position) / rate,
+                    "distance": edit_distance(normalise(heard), normalise(text)), "takes": 1,
+                    "gap": float(max(0.12, gap))})
+    out[0]["recording"] = samples * gain
+    return out
+
+
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
@@ -199,24 +244,51 @@ def main() -> None:
     work = CACHE / "studio" / production
     takes_dir = work / "takes" / voice["id"]
     takes_dir.mkdir(parents=True, exist_ok=True)
-    recogniser = make_recogniser()
-
     whole = voice["engine"] == "gemini"
+    supplied = voice["engine"] == "supplied"
+    out = ROOT / "studio" / "productions" / production / "narration.json"
+    stamp = takes_dir / "placed.json"
+    signature = None
+    if supplied and plan["narration"].get("recording") and (ROOT / plan["narration"]["recording"]).exists():
+        import hashlib
+
+        signature = {
+            "recording": hashlib.sha256((ROOT / plan["narration"]["recording"]).read_bytes()).hexdigest(),
+            "lines": [[l["id"], l["at"], l["pages"], l.get("spoken")] for l in lines],
+            "duration": duration,
+        }
+        # A supplied recording never changes between runs: with --keep, the
+        # placement measured last time is used again.
+        if keep and stamp.exists() and json.loads(stamp.read_text()) == signature and out.exists() and (work / "narration.wav").exists():
+            print(f"Narration ({voice['id']}): kept the placement of the supplied recording -> {out.relative_to(ROOT)}")
+            return
+    recogniser = make_recogniser()
     try:
-        performed = (perform_take if whole else perform_lines)(voice, lines, takes_dir, recogniser, keep)
+        if supplied:
+            if not plan["narration"].get("recording"):
+                raise SystemExit(f"{voice['id']} is a supplied recording: the plan's narration needs a 'recording' file.")
+            performed = perform_supplied(ROOT / plan["narration"]["recording"], lines, takes_dir, recogniser)
+        else:
+            performed = (perform_take if whole else perform_lines)(voice, lines, takes_dir, recogniser, keep)
     except VoiceUnavailable as error:
         raise SystemExit(f"{voice['id']}: {error}. Nothing was produced with another voice instead.")
 
     track = np.zeros(int(SR * duration), dtype=np.float32)
     lines_out, pages_out, problems = [], [], []
+    paragraph_at, paragraph_position, previous_cut = 0.0, 0, 0
     previous_end = None
     for line, take in zip(lines, performed):
         samples, rate = take["samples"], take["rate"]
         wanted = normalise(line.get("spoken") or " ".join(line["pages"]))
-        verified = take["distance"] <= max(1, round(len(wanted) * 0.04))
+        # A person's recording is not re-taken; allow the recogniser a little
+        # more slack on it than on a synthetic take that can be repeated.
+        slack = 0.08 if supplied else 0.04
+        verified = take["distance"] <= max(1, round(len(wanted) * slack))
         if not verified:
             problems.append(f"{line['id']}: heard \"{take['heard']}\" ({take['distance']} characters off)")
-        samples = samples * (0.1 / np.sqrt((samples**2).mean()))  # equal loudness per line
+        if not supplied:
+            samples = samples * (0.1 / np.sqrt((samples**2).mean()))  # equal loudness per line
+        samples = samples.copy()
         fade = int(rate * 0.012)
         samples[:fade] *= np.linspace(0, 1, fade)
         samples[-fade:] *= np.linspace(1, 0, fade)
@@ -224,13 +296,39 @@ def main() -> None:
         # A line starts at its anchor, or after a natural pause when the line
         # before it is still being spoken. Speech itself is never compressed.
         at = float(line["at"]) if previous_end is None else max(float(line["at"]), previous_end + max(MIN_GAP, take["gap"]))
+        index = len(lines_out)
+        continues = supplied and index > 0 and line["at"] == lines[index - 1]["at"]
+        if continues:
+            # Inside a paragraph a supplied recording keeps its own spacing
+            # to the sample: the pause before this line is the narrator's.
+            at = paragraph_at + (take["position"] - paragraph_position) / rate
+        elif supplied:
+            paragraph_at, paragraph_position = at, take["position"]
         length = len(samples) / rate
         if at + length > duration - 0.1:
             problems.append(f"{line['id']}: runs past the end of the film ({at + length:.2f} s); shorten the text")
             length = max(0.0, duration - at)
             samples = samples[: int(length * rate)]
         start = int(at * SR)
-        track[start : start + len(samples)] += samples
+        if not supplied:
+            track[start : start + len(samples)] += samples
+        elif index + 1 == len(lines) or lines[index + 1]["at"] != line["at"]:
+            # The paragraph is complete: lay it in as one untouched stretch
+            # of the recording, with a little of the pause on either side.
+            recording = performed[0]["recording"]
+            first = int(paragraph_position)
+            last = int(take["position"]) + len(take["samples"])
+            lead = min(int(0.12 * rate), first - (0 if first == int(performed[0]["position"]) else previous_cut))
+            tail_room = (int(performed[index + 1]["position"]) - last) // 2 if index + 1 < len(lines) else len(recording) - last
+            tail = max(0, min(int(0.3 * rate), tail_room))
+            lead = max(0, lead)
+            stretch = recording[first - lead : last + tail].copy()
+            edge = int(rate * 0.012)
+            stretch[:edge] *= np.linspace(0, 1, edge)
+            stretch[-edge:] *= np.linspace(1, 0, edge)
+            begin = int(paragraph_at * SR) - lead
+            track[begin : begin + len(stretch)] += stretch[: len(track) - begin]
+            previous_cut = last + tail
         drift = at - float(line["at"])
         previous_end = at + length
         print(
@@ -240,7 +338,12 @@ def main() -> None:
         )
         lines_out.append({"id": line["id"], "startMs": round(at * 1000), "endMs": round((at + length) * 1000),
                           "verified": bool(verified), "heard": take["heard"]})
-        for page in align_pages(recogniser, line["pages"], samples, rate):
+        if supplied:
+            # Where this line sits in the supplied file, for the check that
+            # the film carries the recording unchanged.
+            lines_out[-1]["sourceMs"] = round(take["source"] * 1000, 3)
+            lines_out[-1]["startMs"] = round(at * 1000, 3)
+        for page in align_pages(recogniser, line["pages"], samples, rate, listen=supplied or whole):
             pages_out.append(
                 {
                     "lineId": line["id"],
@@ -258,20 +361,20 @@ def main() -> None:
     speech = sum(l["endMs"] - l["startMs"] for l in lines_out) / 1000
     words = sum(len((line.get("spoken") or " ".join(line["pages"])).split()) for line in lines)
     syllables = sum(weight(w) for line in lines for w in (line.get("spoken") or " ".join(line["pages"])).split())
-    out = ROOT / "studio" / "productions" / production / "narration.json"
     out.write_text(
         json.dumps(
             {
                 "voice": voice["id"],
                 "durationSeconds": duration,
                 "stats": {
-                    "mode": "take" if whole else "lines",
+                    "mode": "supplied" if supplied else "take" if whole else "lines",
                     "words": words,
                     "speechSeconds": round(speech, 2),
                     "wordsPerMinute": round(words / speech * 60, 1),
                     "syllablesPerSecond": round(syllables / speech, 2),
                     "endsAtSeconds": round(lines_out[-1]["endMs"] / 1000, 2),
                     "timeStretch": 1,
+                    "wordTiming": "listened" if supplied or whole else "estimated",
                 },
                 "lines": lines_out,
                 "pages": pages_out,
@@ -285,6 +388,8 @@ def main() -> None:
     if problems:
         print("PROBLEMS:\n  " + "\n  ".join(problems))
         raise SystemExit(2)
+    if signature:
+        stamp.write_text(json.dumps(signature, ensure_ascii=False))
 
 
 if __name__ == "__main__":
