@@ -1318,9 +1318,9 @@
       "category": "Alternatif tarih",
       "priority": 1,
       "kit": null,
-      "status": "available",
-      "productionId": null,
-      "producedAt": null
+      "status": "used",
+      "productionId": "ep-002-roma",
+      "producedAt": "2026-12-30"
     },
     {
       "id": "t-133",

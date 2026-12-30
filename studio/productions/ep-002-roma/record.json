@@ -1,0 +1,95 @@
+{
+  "id": "ep-002-roma",
+  "topicId": "t-132",
+  "title": "Roma İmparatorluğu hiç yıkılmasaydı?",
+  "category": "Tarih",
+  "episode": 2,
+  "status": "review",
+  "createdAt": "2026-12-30T15:06:11.370Z",
+  "updatedAt": "2026-12-30T15:28:34.073Z",
+  "history": [
+    {
+      "at": "2026-12-30T15:06:11.371Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T15:06:11.409Z",
+      "event": "Seslendirme hazır",
+      "detail": "16 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T15:07:20.203Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T15:23:11.004Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 944 sn"
+    },
+    {
+      "at": "2026-12-30T15:23:15.106Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 948 sn"
+    },
+    {
+      "at": "2026-12-30T15:24:17.407Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 1010 sn"
+    },
+    {
+      "at": "2026-12-30T15:26:00.814Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 1114 sn"
+    },
+    {
+      "at": "2026-12-30T15:26:19.937Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T15:28:34.072Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "32 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T15:28:34.072Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 0.2,
+    "scoreSeconds": 66.7,
+    "mixSeconds": 2.1,
+    "bundleSeconds": 1.4,
+    "segment1Seconds": 943.6,
+    "segment4Seconds": 948,
+    "segment2Seconds": 1010.3,
+    "segment3Seconds": 1114.1,
+    "renderSeconds": 1117.9,
+    "secondsPerFrame": 0.621,
+    "joinSeconds": 3.4,
+    "coverSeconds": 2.5,
+    "qcSeconds": 130.9,
+    "totalSeconds": 1342.1,
+    "megabytes": 63.4
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 32,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-02-roma.mp4",
+    "megabytes": 63.4
+  },
+  "cover": {
+    "file": "studio/productions/ep-002-roma/kapak.jpg"
+  },
+  "subtitles": {
+    "file": "studio/productions/ep-002-roma/altyazi.srt"
+  }
+}
