@@ -2,12 +2,7 @@
   "id": "osmanli-meclis-2",
   "title": "Meclis-i Mebusan salonu, genel görünüm (Bain News Service)",
   "source": ".cache/reference/osmanli/loc/04007.tif",
-  "crop": [
-    1200,
-    450,
-    3197,
-    4000
-  ],
+  "crop": [1200, 450, 3197, 4000],
   "origin": "Library of Congress, Prints & Photographs Division, George Grantham Bain Collection",
   "reference": "LC-DIG-ggbain-04007",
   "url": "https://www.loc.gov/pictures/item/2014684001/",
