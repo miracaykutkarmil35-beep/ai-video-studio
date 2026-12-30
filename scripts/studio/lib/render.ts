@@ -73,7 +73,10 @@ export const openSession = async (
     still: (frame: number, output: string, scale = 1, props = inputProps) =>
       renderStill({
         serveUrl,
-        composition,
+        // The composition carries the props it was selected with; a still
+        // with other props (the cover) needs them replaced there as well.
+        composition:
+          props === inputProps ? composition : { ...composition, props },
         inputProps: props,
         frame,
         output,

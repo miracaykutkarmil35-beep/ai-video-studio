@@ -6,7 +6,7 @@
   "episode": 2,
   "status": "review",
   "createdAt": "2026-12-30T00:09:13.491Z",
-  "updatedAt": "2026-12-30T00:38:26.832Z",
+  "updatedAt": "2026-12-30T00:52:56.401Z",
   "history": [
     {
       "at": "2026-12-30T00:09:13.491Z",
@@ -110,6 +110,11 @@
       "at": "2026-12-30T00:38:26.832Z",
       "event": "Film depoya eklendi",
       "detail": "renders/ya-soyle-olsaydi-02.mp4 (test filmi; sonraki filmler Releases'a yüklenir)"
+    },
+    {
+      "at": "2026-12-30T00:52:56.401Z",
+      "event": "Kapak yeniden üretildi",
+      "detail": "İlk kapak, kapak düzeni yerine altyazılı film karesiyle basılmıştı; düzeltildi"
     }
   ],
   "metrics": {
