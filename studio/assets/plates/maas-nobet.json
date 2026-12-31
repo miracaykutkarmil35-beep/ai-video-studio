@@ -1,0 +1,22 @@
+{
+  "id": "maas-nobet",
+  "title": "Hastane koridorunda sağlık çalışanı",
+  "source": ".cache/reference/maas/7455446.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: hysw001 (Pixabay, no. 7455446)",
+  "reference": "Pixabay 7455446",
+  "url": "https://pixabay.com/photos/doctor-nurse-hospital-break-rest-7455446/",
+  "credit": "hysw001",
+  "pixabayId": 7455446,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "window": {
+    "centre": 0.5,
+    "size": [
+      576,
+      1024
+    ]
+  },
+  "note": "Pixabay'in 1280 piksellik kopyası kullanıldı; dikey kadraj kesildi, 576x1024'e getirildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4
+}

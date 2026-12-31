@@ -16,3 +16,6 @@ __pycache__
 # repository; rebuild them from studio/assets/clips/*.json with
 # scripts/studio/assets/build-clip.py.
 public/studio/clips/maas-*.mp4
+
+# Plates made from Pixabay photographs, for the same reason.
+public/studio/plates/maas-*

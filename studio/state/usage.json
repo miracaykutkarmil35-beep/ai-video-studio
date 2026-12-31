@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T22:18:58.866Z",
+  "checkedAt": "2026-12-31T11:41:28.626Z",
   "items": [
     {
       "id": "actions",
@@ -11,7 +11,7 @@
       "id": "repository",
       "label": "Depo boyutu",
       "status": "ok",
-      "used": 485,
+      "used": 549,
       "limit": 1000,
       "unit": "MB",
       "note": "GitHub'ın önerdiği üst sınır 1 GB. Filmler depoya değil Releases'a yüklenir."

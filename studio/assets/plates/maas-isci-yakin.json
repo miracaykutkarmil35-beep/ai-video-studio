@@ -1,0 +1,21 @@
+{
+  "id": "maas-isci-yakin",
+  "title": "İşçiler, yakından",
+  "source": ".cache/reference/maas/7571844-full.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: wal_172619_II (Pixabay, no. 7571844)",
+  "reference": "Pixabay 7571844",
+  "url": "https://pixabay.com/photos/workers-construction-site-building-7571844/",
+  "credit": "wal_172619_II",
+  "pixabayId": 7571844,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "note": "Pixabay'in 1280 piksellik kopyasından yüz çevresi kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4,
+  "crop": [
+    188,
+    70,
+    634,
+    863
+  ]
+}

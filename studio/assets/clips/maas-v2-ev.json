@@ -1,0 +1,16 @@
+{
+  "id": "maas-v2-ev",
+  "title": "Müstakil ev",
+  "url": "https://pixabay.com/videos/id-143755/",
+  "credit": "Walton592",
+  "pixabayId": 143755,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-143755.mp4",
+  "download": "https://cdn.pixabay.com/video/2022/12/21/143755-784138203_large.mp4",
+  "start": 5.0,
+  "duration": 3.0,
+  "centre": 0.42,
+  "zoom": 1,
+  "centreY": 0.5
+}

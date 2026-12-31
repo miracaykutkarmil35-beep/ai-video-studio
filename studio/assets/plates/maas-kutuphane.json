@@ -1,0 +1,22 @@
+{
+  "id": "maas-kutuphane",
+  "title": "Kütüphanede çalışan öğrenciler",
+  "source": ".cache/reference/maas/2245807.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: doctor-a (Pixabay, no. 2245807)",
+  "reference": "Pixabay 2245807",
+  "url": "https://pixabay.com/photos/library-people-study-desk-studying-2245807/",
+  "credit": "doctor-a",
+  "pixabayId": 2245807,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "window": {
+    "centre": 0.5,
+    "size": [
+      576,
+      1024
+    ]
+  },
+  "note": "Pixabay'in 1280 piksellik kopyası kullanıldı; dikey kadraj kesildi, 576x1024'e getirildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4
+}

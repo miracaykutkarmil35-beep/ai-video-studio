@@ -1,0 +1,21 @@
+{
+  "id": "maas-yonetici-yakin",
+  "title": "Yönetici, yakından",
+  "source": ".cache/reference/maas/6874912-full.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: aathif_aarifeen (Pixabay, no. 6874912)",
+  "reference": "Pixabay 6874912",
+  "url": "https://pixabay.com/photos/man-businessman-office-workplace-6874912/",
+  "credit": "aathif_aarifeen",
+  "pixabayId": 6874912,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "note": "Pixabay'in 1280 piksellik kopyasından yüz çevresi kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4,
+  "crop": [
+    210,
+    250,
+    642,
+    1018
+  ]
+}

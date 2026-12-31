@@ -1,0 +1,21 @@
+{
+  "id": "maas-cerrah-yakin",
+  "title": "Cerrah, yakından",
+  "source": ".cache/reference/maas/1049534-full.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: scotth23 (Pixabay, no. 1049534)",
+  "reference": "Pixabay 1049534",
+  "url": "https://pixabay.com/photos/surgery-doctor-surgeon-operation-1049534/",
+  "credit": "scotth23",
+  "pixabayId": 1049534,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "note": "Pixabay'in 1280 piksellik kopyasından yüz çevresi kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4,
+  "crop": [
+    173,
+    77,
+    605,
+    845
+  ]
+}

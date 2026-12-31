@@ -51,7 +51,7 @@
       "name": "Derinlik haritalı fotoğraf katmanı",
       "available": true,
       "cost": "0 ₺",
-      "note": "Sizin yüklediğiniz ya da lisanslı bir fotoğraf, derinlik haritasıyla hareket ettirilir. Gerçek video değildir ve öyle sunulmaz."
+      "note": "Sizin yüklediğiniz ya da lisanslı bir fotoğraf, derinlik haritasıyla hareket ettirilir. Gerçek video değildir ve öyle sunulmaz. Pixabay'den alınan fotoğraflar da kullanılabilir (yapay zekâ üretimi olmayanlar; sayfası ve yükleyeni studio/assets/plates/ altındaki dosyada). Bu katmanlar depoya eklenmez, dosyasından yeniden üretilir."
     },
     {
       "id": "visualisation",

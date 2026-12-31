@@ -1,0 +1,1173 @@
+{
+  "voice": "elevenlabs-atakan",
+  "durationSeconds": 60.0,
+  "stats": {
+    "mode": "supplied",
+    "words": 127,
+    "speechSeconds": 47.97,
+    "wordsPerMinute": 158.9,
+    "syllablesPerSecond": 8.09,
+    "endsAtSeconds": 57.6,
+    "timeStretch": 1,
+    "wordTiming": "listened"
+  },
+  "lines": [
+    {
+      "id": "n01",
+      "startMs": 500.0,
+      "endMs": 4280,
+      "verified": true,
+      "heard": "Bir cerrah, bir inşaat işçisi ve bir şirket yöneticisi.",
+      "sourceMs": 50.0
+    },
+    {
+      "id": "n02",
+      "startMs": 4810.0,
+      "endMs": 6990,
+      "verified": true,
+      "heard": "3'ü de aynı maaşı alsaydı ne olurdu?",
+      "sourceMs": 4360.0
+    },
+    {
+      "id": "n03",
+      "startMs": 7660.0,
+      "endMs": 10380,
+      "verified": true,
+      "heard": "Aysonunu zor getiren aileler belki nefes alırdı.",
+      "sourceMs": 7060.0
+    },
+    {
+      "id": "n04",
+      "startMs": 10770.0,
+      "endMs": 12440,
+      "verified": true,
+      "heard": "Ama fiyatlarda değişir miydi?",
+      "sourceMs": 10170.0
+    },
+    {
+      "id": "n05",
+      "startMs": 12890.0,
+      "endMs": 13940,
+      "verified": true,
+      "heard": "Bunu kimse bilemez.",
+      "sourceMs": 12290.0
+    },
+    {
+      "id": "n06",
+      "startMs": 14560.0,
+      "endMs": 17310,
+      "verified": true,
+      "heard": "Bir hekim altı yıl okur, yıllarca nöbet tutar.",
+      "sourceMs": 13850.0
+    },
+    {
+      "id": "n07",
+      "startMs": 17750.0,
+      "endMs": 20610,
+      "verified": true,
+      "heard": "Maaş aynı olsa bu yolu daha az kişimi seçerdi.",
+      "sourceMs": 17040.0
+    },
+    {
+      "id": "n08",
+      "startMs": 21060.0,
+      "endMs": 24440,
+      "verified": true,
+      "heard": "Belki ama insan mesleğini yalnız para için seçmez.",
+      "sourceMs": 20350.0
+    },
+    {
+      "id": "n09",
+      "startMs": 24920.0,
+      "endMs": 27410,
+      "verified": true,
+      "heard": "Peki, ağır ve tehlikeli işleri kim yapardı?",
+      "sourceMs": 24120.0
+    },
+    {
+      "id": "n10",
+      "startMs": 27790.0,
+      "endMs": 29850,
+      "verified": true,
+      "heard": "Belki para yerine koşurlar değişirdi.",
+      "sourceMs": 26990.0
+    },
+    {
+      "id": "n11",
+      "startMs": 30210.0,
+      "endMs": 32340,
+      "verified": true,
+      "heard": "Daha kısa mesai, daha güvenli iş.",
+      "sourceMs": 29410.0
+    },
+    {
+      "id": "n12",
+      "startMs": 32900.0,
+      "endMs": 36520,
+      "verified": true,
+      "heard": "Riz kalıp iş kuranlar, yıllarını bir buluşa verenler ne yapardı?",
+      "sourceMs": 32010.0
+    },
+    {
+      "id": "n13",
+      "startMs": 36940.0,
+      "endMs": 37840,
+      "verified": true,
+      "heard": "Kimi vazgeçerdin.",
+      "sourceMs": 36050.0
+    },
+    {
+      "id": "n14",
+      "startMs": 38200.0,
+      "endMs": 39730,
+      "verified": true,
+      "heard": "Kimi merakı için sürdürür.",
+      "sourceMs": 37310.0
+    },
+    {
+      "id": "n15",
+      "startMs": 40720.0,
+      "endMs": 42450,
+      "verified": true,
+      "heard": "Üstelik maaş servet değildir.",
+      "sourceMs": 39470.0
+    },
+    {
+      "id": "n16",
+      "startMs": 42919.979,
+      "endMs": 45310,
+      "verified": true,
+      "heard": "Biri kendi evinde oturur, öbürü kiravede.",
+      "sourceMs": 41669.979
+    },
+    {
+      "id": "n17",
+      "startMs": 45710.0,
+      "endMs": 47880,
+      "verified": true,
+      "heard": "Birine miras kalır, öbürüne kalmaz.",
+      "sourceMs": 44460.0
+    },
+    {
+      "id": "n18",
+      "startMs": 48230.0,
+      "endMs": 50310,
+      "verified": true,
+      "heard": "Maaş'ı eşitlemek bu farkı silmez.",
+      "sourceMs": 46980.0
+    },
+    {
+      "id": "n19",
+      "startMs": 50800.0,
+      "endMs": 53410,
+      "verified": true,
+      "heard": "Adalet herkesin aynı parayı kazanması mı?",
+      "sourceMs": 49550.0
+    },
+    {
+      "id": "n20",
+      "startMs": 53730.0,
+      "endMs": 57596,
+      "verified": true,
+      "heard": "Yoksa herkesin emeğinin ve sorumluluğunun karşılığını alması mı?",
+      "sourceMs": 52480.0
+    }
+  ],
+  "pages": [
+    {
+      "lineId": "n01",
+      "text": "Bir cerrah,",
+      "startMs": 500,
+      "endMs": 1260,
+      "words": [
+        {
+          "text": "Bir",
+          "startMs": 500,
+          "endMs": 753
+        },
+        {
+          "text": "cerrah,",
+          "startMs": 753,
+          "endMs": 1260
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "bir inşaat işçisi",
+      "startMs": 1530,
+      "endMs": 2780,
+      "words": [
+        {
+          "text": "bir",
+          "startMs": 1530,
+          "endMs": 1678
+        },
+        {
+          "text": "inşaat",
+          "startMs": 1678,
+          "endMs": 2199
+        },
+        {
+          "text": "işçisi",
+          "startMs": 2199,
+          "endMs": 2780
+        }
+      ]
+    },
+    {
+      "lineId": "n01",
+      "text": "ve bir şirket yöneticisi.",
+      "startMs": 2890,
+      "endMs": 4280,
+      "words": [
+        {
+          "text": "ve",
+          "startMs": 2890,
+          "endMs": 3035
+        },
+        {
+          "text": "bir",
+          "startMs": 3035,
+          "endMs": 3209
+        },
+        {
+          "text": "şirket",
+          "startMs": 3209,
+          "endMs": 3616
+        },
+        {
+          "text": "yöneticisi.",
+          "startMs": 3616,
+          "endMs": 4280
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "Üçü de aynı maaşı",
+      "startMs": 4810,
+      "endMs": 5809,
+      "words": [
+        {
+          "text": "Üçü",
+          "startMs": 4810,
+          "endMs": 5167
+        },
+        {
+          "text": "de",
+          "startMs": 5167,
+          "endMs": 5358
+        },
+        {
+          "text": "aynı",
+          "startMs": 5358,
+          "endMs": 5561
+        },
+        {
+          "text": "maaşı",
+          "startMs": 5561,
+          "endMs": 5809
+        }
+      ]
+    },
+    {
+      "lineId": "n02",
+      "text": "alsaydı ne olurdu?",
+      "startMs": 5809,
+      "endMs": 6990,
+      "words": [
+        {
+          "text": "alsaydı",
+          "startMs": 5809,
+          "endMs": 6394
+        },
+        {
+          "text": "ne",
+          "startMs": 6394,
+          "endMs": 6498
+        },
+        {
+          "text": "olurdu?",
+          "startMs": 6498,
+          "endMs": 6990
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "Ay sonunu zor getiren",
+      "startMs": 7660,
+      "endMs": 8826,
+      "words": [
+        {
+          "text": "Ay",
+          "startMs": 7660,
+          "endMs": 7799
+        },
+        {
+          "text": "sonunu",
+          "startMs": 7799,
+          "endMs": 8155
+        },
+        {
+          "text": "zor",
+          "startMs": 8155,
+          "endMs": 8382
+        },
+        {
+          "text": "getiren",
+          "startMs": 8382,
+          "endMs": 8826
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "aileler belki",
+      "startMs": 8826,
+      "endMs": 9718,
+      "words": [
+        {
+          "text": "aileler",
+          "startMs": 8826,
+          "endMs": 9331
+        },
+        {
+          "text": "belki",
+          "startMs": 9331,
+          "endMs": 9718
+        }
+      ]
+    },
+    {
+      "lineId": "n03",
+      "text": "nefes alırdı.",
+      "startMs": 9718,
+      "endMs": 10380,
+      "words": [
+        {
+          "text": "nefes",
+          "startMs": 9718,
+          "endMs": 9998
+        },
+        {
+          "text": "alırdı.",
+          "startMs": 9998,
+          "endMs": 10380
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "Ama fiyatlar da",
+      "startMs": 10770,
+      "endMs": 11783,
+      "words": [
+        {
+          "text": "Ama",
+          "startMs": 10770,
+          "endMs": 11064
+        },
+        {
+          "text": "fiyatlar",
+          "startMs": 11064,
+          "endMs": 11679
+        },
+        {
+          "text": "da",
+          "startMs": 11679,
+          "endMs": 11783
+        }
+      ]
+    },
+    {
+      "lineId": "n04",
+      "text": "değişir miydi?",
+      "startMs": 11783,
+      "endMs": 12440,
+      "words": [
+        {
+          "text": "değişir",
+          "startMs": 11783,
+          "endMs": 12112
+        },
+        {
+          "text": "miydi?",
+          "startMs": 12112,
+          "endMs": 12440
+        }
+      ]
+    },
+    {
+      "lineId": "n05",
+      "text": "Bunu kimse bilemez.",
+      "startMs": 12890,
+      "endMs": 13940,
+      "words": [
+        {
+          "text": "Bunu",
+          "startMs": 12890,
+          "endMs": 13114
+        },
+        {
+          "text": "kimse",
+          "startMs": 13114,
+          "endMs": 13486
+        },
+        {
+          "text": "bilemez.",
+          "startMs": 13486,
+          "endMs": 13940
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "Bir hekim altı yıl okur,",
+      "startMs": 14560,
+      "endMs": 16020,
+      "words": [
+        {
+          "text": "Bir",
+          "startMs": 14560,
+          "endMs": 14704
+        },
+        {
+          "text": "hekim",
+          "startMs": 14704,
+          "endMs": 15137
+        },
+        {
+          "text": "altı",
+          "startMs": 15137,
+          "endMs": 15537
+        },
+        {
+          "text": "yıl",
+          "startMs": 15537,
+          "endMs": 15680
+        },
+        {
+          "text": "okur,",
+          "startMs": 15680,
+          "endMs": 16020
+        }
+      ]
+    },
+    {
+      "lineId": "n06",
+      "text": "yıllarca nöbet tutar.",
+      "startMs": 16200,
+      "endMs": 17310,
+      "words": [
+        {
+          "text": "yıllarca",
+          "startMs": 16200,
+          "endMs": 16684
+        },
+        {
+          "text": "nöbet",
+          "startMs": 16684,
+          "endMs": 16997
+        },
+        {
+          "text": "tutar.",
+          "startMs": 16997,
+          "endMs": 17310
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "Maaş aynı olsa",
+      "startMs": 17750,
+      "endMs": 18840,
+      "words": [
+        {
+          "text": "Maaş",
+          "startMs": 17750,
+          "endMs": 18233
+        },
+        {
+          "text": "aynı",
+          "startMs": 18233,
+          "endMs": 18417
+        },
+        {
+          "text": "olsa",
+          "startMs": 18417,
+          "endMs": 18840
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "bu yolu daha az kişi mi",
+      "startMs": 18960,
+      "endMs": 20107,
+      "words": [
+        {
+          "text": "bu",
+          "startMs": 18960,
+          "endMs": 19087
+        },
+        {
+          "text": "yolu",
+          "startMs": 19087,
+          "endMs": 19342
+        },
+        {
+          "text": "daha",
+          "startMs": 19342,
+          "endMs": 19597
+        },
+        {
+          "text": "az",
+          "startMs": 19597,
+          "endMs": 19785
+        },
+        {
+          "text": "kişi",
+          "startMs": 19785,
+          "endMs": 19980
+        },
+        {
+          "text": "mi",
+          "startMs": 19980,
+          "endMs": 20107
+        }
+      ]
+    },
+    {
+      "lineId": "n07",
+      "text": "seçerdi?",
+      "startMs": 20107,
+      "endMs": 20610,
+      "words": [
+        {
+          "text": "seçerdi?",
+          "startMs": 20107,
+          "endMs": 20610
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "Belki.",
+      "startMs": 21060,
+      "endMs": 21390,
+      "words": [
+        {
+          "text": "Belki.",
+          "startMs": 21060,
+          "endMs": 21390
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "Ama insan mesleğini",
+      "startMs": 21800,
+      "endMs": 22951,
+      "words": [
+        {
+          "text": "Ama",
+          "startMs": 21800,
+          "endMs": 21933
+        },
+        {
+          "text": "insan",
+          "startMs": 21933,
+          "endMs": 22421
+        },
+        {
+          "text": "mesleğini",
+          "startMs": 22421,
+          "endMs": 22951
+        }
+      ]
+    },
+    {
+      "lineId": "n08",
+      "text": "yalnız para için seçmez.",
+      "startMs": 22951,
+      "endMs": 24440,
+      "words": [
+        {
+          "text": "yalnız",
+          "startMs": 22951,
+          "endMs": 23417
+        },
+        {
+          "text": "para",
+          "startMs": 23417,
+          "endMs": 23755
+        },
+        {
+          "text": "için",
+          "startMs": 23755,
+          "endMs": 24034
+        },
+        {
+          "text": "seçmez.",
+          "startMs": 24034,
+          "endMs": 24440
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "Peki ağır ve tehlikeli",
+      "startMs": 24920,
+      "endMs": 26360,
+      "words": [
+        {
+          "text": "Peki",
+          "startMs": 24920,
+          "endMs": 25233
+        },
+        {
+          "text": "ağır",
+          "startMs": 25233,
+          "endMs": 25546
+        },
+        {
+          "text": "ve",
+          "startMs": 25546,
+          "endMs": 25763
+        },
+        {
+          "text": "tehlikeli",
+          "startMs": 25763,
+          "endMs": 26360
+        }
+      ]
+    },
+    {
+      "lineId": "n09",
+      "text": "işleri kim yapardı?",
+      "startMs": 26360,
+      "endMs": 27410,
+      "words": [
+        {
+          "text": "işleri",
+          "startMs": 26360,
+          "endMs": 26726
+        },
+        {
+          "text": "kim",
+          "startMs": 26726,
+          "endMs": 26896
+        },
+        {
+          "text": "yapardı?",
+          "startMs": 26896,
+          "endMs": 27410
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "Belki para yerine",
+      "startMs": 27790,
+      "endMs": 28740,
+      "words": [
+        {
+          "text": "Belki",
+          "startMs": 27790,
+          "endMs": 28080
+        },
+        {
+          "text": "para",
+          "startMs": 28080,
+          "endMs": 28344
+        },
+        {
+          "text": "yerine",
+          "startMs": 28344,
+          "endMs": 28740
+        }
+      ]
+    },
+    {
+      "lineId": "n10",
+      "text": "koşullar değişirdi:",
+      "startMs": 28820,
+      "endMs": 29850,
+      "words": [
+        {
+          "text": "koşullar",
+          "startMs": 28820,
+          "endMs": 29281
+        },
+        {
+          "text": "değişirdi:",
+          "startMs": 29281,
+          "endMs": 29850
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "daha kısa mesai,",
+      "startMs": 30210,
+      "endMs": 31310,
+      "words": [
+        {
+          "text": "daha",
+          "startMs": 30210,
+          "endMs": 30414
+        },
+        {
+          "text": "kısa",
+          "startMs": 30414,
+          "endMs": 30737
+        },
+        {
+          "text": "mesai,",
+          "startMs": 30737,
+          "endMs": 31310
+        }
+      ]
+    },
+    {
+      "lineId": "n11",
+      "text": "daha güvenli iş.",
+      "startMs": 31440,
+      "endMs": 32340,
+      "words": [
+        {
+          "text": "daha",
+          "startMs": 31440,
+          "endMs": 31670
+        },
+        {
+          "text": "güvenli",
+          "startMs": 31670,
+          "endMs": 32135
+        },
+        {
+          "text": "iş.",
+          "startMs": 32135,
+          "endMs": 32340
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "Risk alıp iş kuranlar,",
+      "startMs": 32900,
+      "endMs": 34080,
+      "words": [
+        {
+          "text": "Risk",
+          "startMs": 32900,
+          "endMs": 33112
+        },
+        {
+          "text": "alıp",
+          "startMs": 33112,
+          "endMs": 33354
+        },
+        {
+          "text": "iş",
+          "startMs": 33354,
+          "endMs": 33626
+        },
+        {
+          "text": "kuranlar,",
+          "startMs": 33626,
+          "endMs": 34080
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "yıllarını bir buluşa",
+      "startMs": 34290,
+      "endMs": 35364,
+      "words": [
+        {
+          "text": "yıllarını",
+          "startMs": 34290,
+          "endMs": 34707
+        },
+        {
+          "text": "bir",
+          "startMs": 34707,
+          "endMs": 34980
+        },
+        {
+          "text": "buluşa",
+          "startMs": 34980,
+          "endMs": 35364
+        }
+      ]
+    },
+    {
+      "lineId": "n12",
+      "text": "verenler ne yapardı?",
+      "startMs": 35364,
+      "endMs": 36520,
+      "words": [
+        {
+          "text": "verenler",
+          "startMs": 35364,
+          "endMs": 35881
+        },
+        {
+          "text": "ne",
+          "startMs": 35881,
+          "endMs": 36093
+        },
+        {
+          "text": "yapardı?",
+          "startMs": 36093,
+          "endMs": 36520
+        }
+      ]
+    },
+    {
+      "lineId": "n13",
+      "text": "Kimi vazgeçerdi.",
+      "startMs": 36940,
+      "endMs": 37840,
+      "words": [
+        {
+          "text": "Kimi",
+          "startMs": 36940,
+          "endMs": 37101
+        },
+        {
+          "text": "vazgeçerdi.",
+          "startMs": 37101,
+          "endMs": 37840
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "Kimi merakı için",
+      "startMs": 38200,
+      "endMs": 39259,
+      "words": [
+        {
+          "text": "Kimi",
+          "startMs": 38200,
+          "endMs": 38443
+        },
+        {
+          "text": "merakı",
+          "startMs": 38443,
+          "endMs": 38957
+        },
+        {
+          "text": "için",
+          "startMs": 38957,
+          "endMs": 39259
+        }
+      ]
+    },
+    {
+      "lineId": "n14",
+      "text": "sürdürürdü.",
+      "startMs": 39259,
+      "endMs": 39730,
+      "words": [
+        {
+          "text": "sürdürürdü.",
+          "startMs": 39259,
+          "endMs": 39730
+        }
+      ]
+    },
+    {
+      "lineId": "n15",
+      "text": "Üstelik maaş,",
+      "startMs": 40720,
+      "endMs": 41050,
+      "words": [
+        {
+          "text": "Üstelik",
+          "startMs": 40720,
+          "endMs": 40923
+        },
+        {
+          "text": "maaş,",
+          "startMs": 40923,
+          "endMs": 41050
+        }
+      ]
+    },
+    {
+      "lineId": "n15",
+      "text": "servet değildir.",
+      "startMs": 41130,
+      "endMs": 42450,
+      "words": [
+        {
+          "text": "servet",
+          "startMs": 41130,
+          "endMs": 41616
+        },
+        {
+          "text": "değildir.",
+          "startMs": 41616,
+          "endMs": 42450
+        }
+      ]
+    },
+    {
+      "lineId": "n16",
+      "text": "Biri kendi evinde oturur,",
+      "startMs": 42920,
+      "endMs": 44200,
+      "words": [
+        {
+          "text": "Biri",
+          "startMs": 42920,
+          "endMs": 43111
+        },
+        {
+          "text": "kendi",
+          "startMs": 43111,
+          "endMs": 43507
+        },
+        {
+          "text": "evinde",
+          "startMs": 43507,
+          "endMs": 43824
+        },
+        {
+          "text": "oturur,",
+          "startMs": 43824,
+          "endMs": 44200
+        }
+      ]
+    },
+    {
+      "lineId": "n16",
+      "text": "öbürü kira öder.",
+      "startMs": 44440,
+      "endMs": 45310,
+      "words": [
+        {
+          "text": "öbürü",
+          "startMs": 44440,
+          "endMs": 44738
+        },
+        {
+          "text": "kira",
+          "startMs": 44738,
+          "endMs": 45114
+        },
+        {
+          "text": "öder.",
+          "startMs": 45114,
+          "endMs": 45310
+        }
+      ]
+    },
+    {
+      "lineId": "n17",
+      "text": "Birine miras kalır,",
+      "startMs": 45710,
+      "endMs": 46740,
+      "words": [
+        {
+          "text": "Birine",
+          "startMs": 45710,
+          "endMs": 46008
+        },
+        {
+          "text": "miras",
+          "startMs": 46008,
+          "endMs": 46434
+        },
+        {
+          "text": "kalır,",
+          "startMs": 46434,
+          "endMs": 46740
+        }
+      ]
+    },
+    {
+      "lineId": "n17",
+      "text": "öbürüne kalmaz.",
+      "startMs": 46990,
+      "endMs": 47880,
+      "words": [
+        {
+          "text": "öbürüne",
+          "startMs": 46990,
+          "endMs": 47415
+        },
+        {
+          "text": "kalmaz.",
+          "startMs": 47415,
+          "endMs": 47880
+        }
+      ]
+    },
+    {
+      "lineId": "n18",
+      "text": "Maaşı eşitlemek",
+      "startMs": 48230,
+      "endMs": 49130,
+      "words": [
+        {
+          "text": "Maaşı",
+          "startMs": 48230,
+          "endMs": 48530
+        },
+        {
+          "text": "eşitlemek",
+          "startMs": 48530,
+          "endMs": 49130
+        }
+      ]
+    },
+    {
+      "lineId": "n18",
+      "text": "bu farkı silmez.",
+      "startMs": 49230,
+      "endMs": 50310,
+      "words": [
+        {
+          "text": "bu",
+          "startMs": 49230,
+          "endMs": 49483
+        },
+        {
+          "text": "farkı",
+          "startMs": 49483,
+          "endMs": 49847
+        },
+        {
+          "text": "silmez.",
+          "startMs": 49847,
+          "endMs": 50310
+        }
+      ]
+    },
+    {
+      "lineId": "n19",
+      "text": "Adalet, herkesin",
+      "startMs": 50800,
+      "endMs": 52046,
+      "words": [
+        {
+          "text": "Adalet,",
+          "startMs": 50800,
+          "endMs": 51384
+        },
+        {
+          "text": "herkesin",
+          "startMs": 51384,
+          "endMs": 52046
+        }
+      ]
+    },
+    {
+      "lineId": "n19",
+      "text": "aynı parayı",
+      "startMs": 52046,
+      "endMs": 52712,
+      "words": [
+        {
+          "text": "aynı",
+          "startMs": 52046,
+          "endMs": 52373
+        },
+        {
+          "text": "parayı",
+          "startMs": 52373,
+          "endMs": 52712
+        }
+      ]
+    },
+    {
+      "lineId": "n19",
+      "text": "kazanması mı?",
+      "startMs": 52712,
+      "endMs": 53410,
+      "words": [
+        {
+          "text": "kazanması",
+          "startMs": 52712,
+          "endMs": 53276
+        },
+        {
+          "text": "mı?",
+          "startMs": 53276,
+          "endMs": 53410
+        }
+      ]
+    },
+    {
+      "lineId": "n20",
+      "text": "Yoksa herkesin",
+      "startMs": 53730,
+      "endMs": 54856,
+      "words": [
+        {
+          "text": "Yoksa",
+          "startMs": 53730,
+          "endMs": 54172
+        },
+        {
+          "text": "herkesin",
+          "startMs": 54172,
+          "endMs": 54856
+        }
+      ]
+    },
+    {
+      "lineId": "n20",
+      "text": "emeğinin ve sorumluluğunun",
+      "startMs": 54856,
+      "endMs": 56299,
+      "words": [
+        {
+          "text": "emeğinin",
+          "startMs": 54856,
+          "endMs": 55362
+        },
+        {
+          "text": "ve",
+          "startMs": 55362,
+          "endMs": 55669
+        },
+        {
+          "text": "sorumluluğunun",
+          "startMs": 55669,
+          "endMs": 56299
+        }
+      ]
+    },
+    {
+      "lineId": "n20",
+      "text": "karşılığını alması mı?",
+      "startMs": 56299,
+      "endMs": 57596,
+      "words": [
+        {
+          "text": "karşılığını",
+          "startMs": 56299,
+          "endMs": 56912
+        },
+        {
+          "text": "alması",
+          "startMs": 56912,
+          "endMs": 57335
+        },
+        {
+          "text": "mı?",
+          "startMs": 57335,
+          "endMs": 57596
+        }
+      ]
+    }
+  ]
+}

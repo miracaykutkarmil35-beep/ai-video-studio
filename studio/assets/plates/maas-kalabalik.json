@@ -1,0 +1,22 @@
+{
+  "id": "maas-kalabalik",
+  "title": "Caddede kalabalık",
+  "source": ".cache/reference/maas/734232.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: yorgunum (Pixabay, no. 734232)",
+  "reference": "Pixabay 734232",
+  "url": "https://pixabay.com/photos/man-glasses-the-crowd-street-734232/",
+  "credit": "yorgunum",
+  "pixabayId": 734232,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "window": {
+    "centre": 0.5,
+    "size": [
+      576,
+      1024
+    ]
+  },
+  "note": "Pixabay'in 1280 piksellik kopyası kullanıldı; dikey kadraj kesildi, 576x1024'e getirildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4
+}
