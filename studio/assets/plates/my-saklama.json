@@ -1,0 +1,18 @@
+{
+  "id": "my-saklama",
+  "title": "Saklama kapları",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s2-01-acili-cephe.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi. Real-ESRGAN ile dört kat büyütüldü.",
+  "depthBlur": 4,
+  "crop": [
+    144,
+    260,
+    504,
+    900
+  ],
+  "upscale": 4
+}

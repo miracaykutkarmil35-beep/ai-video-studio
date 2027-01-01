@@ -1,0 +1,18 @@
+{
+  "id": "my-firca",
+  "title": "Fırçalar ve temizlik ürünleri",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s1-06-urun-yakin-plan.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi. Real-ESRGAN ile dört kat büyütüldü.",
+  "depthBlur": 4,
+  "crop": [
+    800,
+    464,
+    1216,
+    1204
+  ],
+  "upscale": 4
+}

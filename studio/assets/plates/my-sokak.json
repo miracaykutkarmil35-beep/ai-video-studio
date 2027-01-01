@@ -1,0 +1,11 @@
+{
+  "id": "my-sokak",
+  "title": "Sokaktan mağazaya bakış",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s2-04-dikey-sokak.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi.",
+  "depthBlur": 4
+}

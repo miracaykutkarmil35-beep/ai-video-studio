@@ -19,3 +19,13 @@ public/studio/clips/maas-*.mp4
 
 # Plates made from Pixabay photographs, for the same reason.
 public/studio/plates/maas-*
+
+# M&Y Ucuzluk Pazarı advert: the owner's portrait, his name and phone number,
+# the supplied narration and everything rendered with them stay out of this
+# public repository unless the shop asks for them to be published.
+ads/my-ucuzluk-pazari/ozel/
+ads/my-ucuzluk-pazari/seslendirme.mp3
+public/ads/my-ucuzluk-pazari/ozel/
+public/ads/my-ucuzluk-pazari/miks.wav
+public/ads/my-ucuzluk-pazari/muzik.wav
+renders/my-ucuzluk-pazari/

@@ -1,0 +1,18 @@
+{
+  "id": "my-cephe",
+  "title": "Cephe: tabela ve dış reyonlar (geniş)",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s2-05-karsidan-gunesli-cephe.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi. Real-ESRGAN ile dört kat büyütüldü.",
+  "depthBlur": 4,
+  "crop": [
+    300,
+    0,
+    1450,
+    900
+  ],
+  "upscale": 4
+}

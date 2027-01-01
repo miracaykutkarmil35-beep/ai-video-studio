@@ -1,0 +1,18 @@
+{
+  "id": "my-tencere",
+  "title": "Vitrin: tencere ve set kutuları",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s1-07-gece-vitrin.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi. Real-ESRGAN ile dört kat büyütüldü.",
+  "depthBlur": 4,
+  "crop": [
+    1060,
+    940,
+    1340,
+    1438
+  ],
+  "upscale": 4
+}

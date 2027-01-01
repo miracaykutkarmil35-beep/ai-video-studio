@@ -1,0 +1,18 @@
+{
+  "id": "my-tabak",
+  "title": "Vitrin: tabaklar, sürahiler",
+  "source": "ads/my-ucuzluk-pazari/kaynak/s1-07-gece-vitrin.jpg",
+  "keepPlain": 0.2,
+  "origin": "Mağazanın kendi fotoğrafı (kanal sahibinin yüklediği referans seti)",
+  "credit": "M&Y Ucuzluk Pazarı",
+  "licence": "Mağaza sahibinin kendi görseli; bu reklam filmi için verildi.",
+  "note": "Kadraj kaynak fotoğrafın sınırları içinde kesildi; içerik değiştirilmedi, yeni piksel üretilmedi. Real-ESRGAN ile dört kat büyütüldü.",
+  "depthBlur": 4,
+  "crop": [
+    620,
+    920,
+    900,
+    1418
+  ],
+  "upscale": 4
+}

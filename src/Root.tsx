@@ -1,4 +1,13 @@
 import { Composition, Folder, Still } from "remotion";
+import {
+  MYUcuzlukKapak,
+  MYUcuzlukPazari,
+  myUcuzlukSchema,
+} from "./films/my-ucuzluk-pazari/MYUcuzlukPazari";
+import {
+  FPS as MY_FPS,
+  FRAMES as MY_FRAMES,
+} from "./films/my-ucuzluk-pazari/timeline";
 import { HomeHealthReel } from "./films/home-health-reel/HomeHealthReel";
 import { homeHealthReelSchema } from "./films/home-health-reel/schema";
 import {
@@ -21,6 +30,36 @@ import { masterFilmPlanSchema } from "./studio/plan/schema";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="MYUcuzlukPazari">
+        <Composition
+          id="MYUcuzlukPazari"
+          component={MYUcuzlukPazari}
+          schema={myUcuzlukSchema}
+          width={1080}
+          height={1920}
+          fps={MY_FPS}
+          durationInFrames={MY_FRAMES}
+          defaultProps={{
+            showSafeArea: false,
+            mute: false,
+            owner: "",
+            contact: { name: "", phone: "" },
+          }}
+        />
+        <Still
+          id="MYUcuzlukKapak"
+          component={MYUcuzlukKapak}
+          schema={myUcuzlukSchema}
+          width={1080}
+          height={1920}
+          defaultProps={{
+            showSafeArea: false,
+            mute: true,
+            owner: "",
+            contact: { name: "", phone: "" },
+          }}
+        />
+      </Folder>
       <Folder name="Geropital">
         <Composition
           id="GeropitalReel"
