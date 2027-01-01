@@ -1,0 +1,473 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "scenes": [
+    {
+      "id": "s1-sokak",
+      "transitionIn": "opening",
+      "start": {
+        "t": 0,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "sokak"
+      },
+      "end": {
+        "t": 7.567,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "sokak"
+      }
+    },
+    {
+      "id": "s2-antik",
+      "transitionIn": "motivatedCamera",
+      "start": {
+        "t": 7.6,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n03",
+        "music": "tarih"
+      },
+      "end": {
+        "t": 19.117,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n06",
+        "music": "varsayım"
+      }
+    },
+    {
+      "id": "s3-modern",
+      "transitionIn": "graphicMatch",
+      "start": {
+        "t": 19.15,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n06",
+        "music": "varsayım"
+      },
+      "end": {
+        "t": 24.517,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "varsayım"
+      }
+    },
+    {
+      "id": "s4-tren",
+      "transitionIn": "continuous",
+      "start": {
+        "t": 24.55,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "raylar"
+      },
+      "end": {
+        "t": 32.217,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "raylar"
+      }
+    },
+    {
+      "id": "s5-senato",
+      "transitionIn": "continuous",
+      "start": {
+        "t": 32.25,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "senato"
+      },
+      "end": {
+        "t": 41.617,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n10",
+        "music": "gölge"
+      }
+    },
+    {
+      "id": "s6-golge",
+      "transitionIn": "light",
+      "start": {
+        "t": 41.65,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n10",
+        "music": "gölge"
+      },
+      "end": {
+        "t": 52.867,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "gün batımı"
+      }
+    },
+    {
+      "id": "s7-gunbatimi",
+      "transitionIn": "light",
+      "start": {
+        "t": 52.9,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n15",
+        "music": "gün batımı"
+      },
+      "end": {
+        "t": 59.967,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "imza"
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "t": 15,
+      "state": {
+        "t": 15,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "tarih"
+      },
+      "cameraMoving": false,
+      "soundCrossing": [
+        "shimmer @ 14.2",
+        "music: tarih"
+      ],
+      "overlaysCrossing": [
+        "plate",
+        "birds",
+        "provenance"
+      ],
+      "speechCrossing": null
+    },
+    {
+      "t": 30,
+      "state": {
+        "t": 30,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": null,
+        "music": "raylar"
+      },
+      "cameraMoving": false,
+      "soundCrossing": [
+        "shimmer @ 29.2",
+        "music: raylar"
+      ],
+      "overlaysCrossing": [
+        "plate",
+        "provenance"
+      ],
+      "speechCrossing": null
+    },
+    {
+      "t": 45,
+      "state": {
+        "t": 45,
+        "camera": {
+          "lat": 41.9,
+          "lon": 12.5,
+          "altitudeRadii": 3,
+          "fov": 40,
+          "take": 0,
+          "turnSpeed": 0,
+          "travelSpeed": 0
+        },
+        "light": {
+          "sunElevationAtCamera": 50,
+          "exposure": 0.6,
+          "warmth": 0
+        },
+        "world": {
+          "ringOpacity": 0,
+          "skin": 0
+        },
+        "narration": "n12",
+        "music": "gölge"
+      },
+      "cameraMoving": false,
+      "soundCrossing": [
+        "rumble @ 44.3",
+        "music: gölge"
+      ],
+      "overlaysCrossing": [
+        "plate",
+        "provenance"
+      ],
+      "speechCrossing": "n12"
+    }
+  ],
+  "maxima": {
+    "turnPerFrame": 0,
+    "fovStep": 0,
+    "exposureStep": 1
+  }
+}

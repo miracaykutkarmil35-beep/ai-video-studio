@@ -1,0 +1,3910 @@
+{
+  "version": 1,
+  "standard": 2,
+  "id": "ep-003-osmanli",
+  "series": {
+    "name": "YA ŞÖYLE OLSAYDI?",
+    "episode": 3
+  },
+  "topic": {
+    "id": "ozel-osmanli",
+    "category": "Tarih",
+    "question": "Osmanlı hiç yıkılmasaydı?"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 60,
+    "renderSegments": 4
+  },
+  "research": {
+    "notes": [
+      "Kesin olan iki tarih: saltanat 1 Kasım 1922'de kaldırıldı; ilk parlamento 19 Mart 1877'de açıldı. İkisi de ekranda 'TARİHSEL GERÇEK' etiketiyle ve tarihiyle görünür.",
+      "'Altı asırlık imparatorluk': kuruluş için geleneksel tarih 1299'dur; 1922'ye kadar yaklaşık 623 yıl.",
+      "Saltanatın kaldırılmasıyla halifelik kaldırılmadı (1924). Film yalnızca saltanattan söz eder.",
+      "Bunların dışındaki her şey varsayımdır ve anlatımda 'hayal edelim', 'belki', '-ebilirdi' ile söylenir; ekranda 'VARSAYIMSAL SENARYO' etiketi görünür.",
+      "Film, devletin eski topraklarının tamamını koruyacağını varsaymaz: sınırlardan hiç söz edilmez; hızlı trenlerin 'farklı coğrafyaları' bağlaması bir olasılık olarak söylenir.",
+      "Borç krizi (1875 iflası, 1881 Düyun-ı Umumiye) ve bağımsızlık hareketleri (1878 Berlin Kongresi) belgelenmiş gerçeklerdir; 2026'ya etkileri varsayımdır.",
+      "Meclis fotoğrafları 1877'ye değil 1912'ye aittir (Bain News Service); ekranda 'arşiv fotoğrafı, 1912' diye etiketlenir. 1877 açılışı Dolmabahçe Sarayı'nın Muayede Salonu'nda yapıldı; sarayın bugünkü cephesi bu yüzden kullanılır.",
+      "Kaynaklar arama sonuçları üzerinden doğrulandı (30 Aralık 2026); sayfaların tamamı bu ortamdan açılıp okunamadı. Wikipedia maddeleri yalnızca ikincil kaynak olarak, başka bir kaynakla birlikte kullanıldı.",
+      "Seslendirme metni, kanal sahibinin ElevenLabs'te kaydettiği ve bu film için verdiği kayıtta söylenen metindir (önerilen metinden farklıdır); kayıt yazıya dökülerek satır satır karşılaştırıldı. Ses hızlandırılmadı, yavaşlatılmadı."
+    ],
+    "sources": [
+      {
+        "id": "tbmm-history",
+        "title": "History of the Grand National Assembly of Türkiye",
+        "publisher": "Türkiye Büyük Millet Meclisi",
+        "url": "https://www.tbmm.gov.tr/history/",
+        "accessed": "2026-12-30",
+        "short": "TBMM"
+      },
+      {
+        "id": "tdv-mebusan",
+        "title": "Meclis-i Meb'ûsan",
+        "publisher": "TDV İslâm Ansiklopedisi",
+        "url": "https://islamansiklopedisi.org.tr/meclis-i-mebusan",
+        "accessed": "2026-12-30",
+        "short": "TDV İslâm Ans."
+      },
+      {
+        "id": "tdv-ayan",
+        "title": "Meclis-i A'yân",
+        "publisher": "TDV İslâm Ansiklopedisi",
+        "url": "https://islamansiklopedisi.org.tr/meclis-i-ayan",
+        "accessed": "2026-12-30",
+        "short": "TDV İslâm Ans."
+      },
+      {
+        "id": "nzhistory-1922",
+        "title": "The Birth of the Republic of Turkey, 1920-23",
+        "publisher": "New Zealand History (Ministry for Culture and Heritage)",
+        "url": "https://nzhistory.govt.nz/node/14433",
+        "accessed": "2026-12-30",
+        "short": "NZHistory"
+      },
+      {
+        "id": "wiki-abolition",
+        "title": "Abolition of the Ottoman sultanate",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abolition_of_the_Ottoman_sultanate",
+        "accessed": "2026-12-30",
+        "short": "Wikipedia"
+      },
+      {
+        "id": "ebsco-tanzimat",
+        "title": "Tanzimat",
+        "publisher": "EBSCO Research Starters (History)",
+        "url": "https://ebsco.com/research-starters/history/tanzimat",
+        "accessed": "2026-12-30",
+        "short": "EBSCO"
+      },
+      {
+        "id": "obm-debt",
+        "title": "Redressing the Situation (Ottoman Bank Museum)",
+        "publisher": "SALT / Osmanlı Bankası Müzesi, Google Arts & Culture",
+        "url": "https://artsandculture.google.com/exhibit/QQl_9M51",
+        "accessed": "2026-12-30",
+        "short": "Osmanlı Bankası Müzesi"
+      },
+      {
+        "id": "ke-sirkeci",
+        "title": "Sirkeci Garı",
+        "publisher": "Kültür Envanteri",
+        "url": "https://kulturenvanteri.com/en/yer/sirkeci-gari/",
+        "accessed": "2026-12-30",
+        "short": "Kültür Envanteri"
+      },
+      {
+        "id": "ebsco-berlin",
+        "title": "Congress of Berlin",
+        "publisher": "EBSCO Research Starters (History)",
+        "url": "https://ebsco.com/research-starters/history/congress-berlin",
+        "accessed": "2026-12-30",
+        "short": "EBSCO"
+      },
+      {
+        "id": "wiki-berlin",
+        "title": "Treaty of Berlin (1878)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Berlin_(1878)",
+        "accessed": "2026-12-30",
+        "short": "Wikipedia"
+      },
+      {
+        "id": "wiki-tanzimat",
+        "title": "Tanzimat",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tanzimat",
+        "accessed": "2026-12-30",
+        "short": "Wikipedia"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-1922",
+        "text": "Türkiye Büyük Millet Meclisi 1 Kasım 1922'de saltanatı kaldırdı; son padişah VI. Mehmed (Vahdettin) 17 Kasım 1922'de İstanbul'dan ayrıldı. Halifelik bu kararla kaldırılmadı; 3 Mart 1924'e kadar sürdü.",
+        "sourceIds": [
+          "nzhistory-1922",
+          "wiki-abolition"
+        ]
+      },
+      {
+        "id": "f-600",
+        "text": "Osmanlı Devleti'nin kuruluşu için geleneksel olarak 1299 yılı verilir; 1922'ye kadar yaklaşık 623 yıl, yani altı yüzyılı aşkın bir süre.",
+        "sourceIds": [
+          "wiki-abolition"
+        ]
+      },
+      {
+        "id": "f-reform",
+        "text": "Tanzimat, 1839'da Gülhane Hatt-ı Hümâyunu ile başlayan ve 1876'da ilk anayasanın ilanına (Birinci Meşrutiyet) kadar süren Osmanlı reform dönemidir.",
+        "sourceIds": [
+          "ebsco-tanzimat",
+          "wiki-tanzimat",
+          "tbmm-history"
+        ]
+      },
+      {
+        "id": "f-1877",
+        "text": "İlk Osmanlı anayasası (Kanun-ı Esasi) 23 Aralık 1876'da ilan edildi. İlk parlamento (Meclis-i Umumi: Meclis-i Mebusan ve Meclis-i Ayan) 19 Mart 1877'de Dolmabahçe Sarayı'nın Muayede Salonu'ndaki törenle açıldı. II. Abdülhamid meclisi Şubat 1878'de süresiz tatil etti; anayasa 23 Temmuz 1908'de yeniden yürürlüğe kondu.",
+        "sourceIds": [
+          "tbmm-history",
+          "tdv-mebusan",
+          "tdv-ayan"
+        ]
+      },
+      {
+        "id": "f-debt",
+        "text": "Osmanlı hükümeti 1875'te dış borç ödemelerini durdurdu; 1881 Muharrem Kararnamesi ile kurulan Düyun-ı Umumiye İdaresi, bazı devlet gelirlerini alacaklılar adına toplamaya başladı.",
+        "sourceIds": [
+          "obm-debt"
+        ]
+      },
+      {
+        "id": "f-berlin",
+        "text": "1878 Berlin Kongresi'nde Sırbistan, Karadağ ve Romanya'nın bağımsızlığı tanındı; Bulgaristan padişaha bağlı özerk bir prenslik oldu, tam bağımsızlığını 1908'de ilan etti.",
+        "sourceIds": [
+          "ebsco-berlin",
+          "wiki-berlin"
+        ]
+      },
+      {
+        "id": "f-sirkeci",
+        "text": "Sirkeci Garı 3 Kasım 1890'da açıldı ve Avrupa'dan gelen Orient Express'in İstanbul'daki son durağı oldu.",
+        "sourceIds": [
+          "ke-sirkeci"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "id": "i-city",
+        "text": "Reformlar başarıya ulaşsa ve devlet sürseydi, 2026 İstanbul'unda tarihî sarayların yanında gökdelenler ve elektrikli araçlar olabilirdi.",
+        "basis": "Tümüyle varsayım; anlatımda 'hayal edelim' ve 'belki' denir. Görüntüler bugünkü İstanbul'un gerçek fotoğraflarıdır ve ekranda 'temsilî' diye etiketlenir."
+      },
+      {
+        "id": "i-trains",
+        "text": "Sirkeci'den kalkan hızlı trenler farklı coğrafyaları birbirine bağlayabilirdi.",
+        "basis": "f-sirkeci; gar 1890'dan beri Avrupa hattının ucudur. Hızlı tren ağı varsayımdır ('bağlayabilirdi'). Hangi toprakların devlette kalacağı söylenmez."
+      },
+      {
+        "id": "i-monarchy",
+        "text": "Padişah sembolik bir hükümdar olabilirdi.",
+        "basis": "f-1877; anayasa ve parlamento 1876-1877'de vardı, 1908'de yeniden kuruldu. Bunun bugüne kadar sürüp anayasal monarşiye dönüşmesi varsayımdır ('belki')."
+      },
+      {
+        "id": "i-caution",
+        "text": "Devletin sürmesi bütün sorunların çözüleceği anlamına gelmez.",
+        "basis": "Bir değerlendirmedir, öngörü değildir."
+      },
+      {
+        "id": "i-pressure",
+        "text": "Ekonomik krizler ve farklı milletlerin bağımsızlık talepleri devletin geleceğini şekillendirebilirdi.",
+        "basis": "f-debt ve f-berlin; borç krizi ve bağımsızlık hareketleri 19. yüzyılın belgelenmiş gerçekleridir. 2026'ya etkileri varsayımdır ('şekillendirebilirdi')."
+      }
+    ]
+  },
+  "script": {
+    "logline": "Osmanlı hiç yıkılmasaydı? İki kesin tarih, sonra bir düşünce deneyi: 2026'nın İstanbul'u nasıl görünürdü - ve bu, sorunların biteceği anlamına gelir miydi?",
+    "arc": "Sekiz sahne, tek zaman çizelgesi. 1) Galata Köprüsü ve soru. 2) Tarihsel gerçek: 1 Kasım 1922. 3) 'Hayal edelim': eski silüet bugünküne çözülür. 4) Sarayların yanında gökdelenler, elektrikli araçlar. 5) Sirkeci ve hızlı trenler. 6) Sembolik hükümdar ve 1877 parlamentosu. 7) Madalyonun öbür yüzü: krizler ve bağımsızlık talepleri. 8) Gün batımı ve izleyiciye soru."
+  },
+  "narration": {
+    "language": "tr",
+    "voice": "elevenlabs-atakan",
+    "recording": "studio/productions/ep-003-osmanli/anlatim.mp3",
+    "direction": "Kalıcı anlatıcı: ElevenLabs'teki Atakan sesi; kayıt kanal sahibinden gelir ve olduğu gibi kullanılır. Tok, doğal, güven veren belgesel anlatımı. Tarihsel gerçek cümleleri düz ve net, varsayım cümleleri kesinlik tonu olmadan okunur.",
+    "lines": [
+      {
+        "id": "n01",
+        "at": 0.8,
+        "scene": "s1-kopru",
+        "pages": [
+          "Osmanlı",
+          "hiç yıkılmasaydı,"
+        ],
+        "emphasis": [
+          "yıkılmasaydı,"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n02",
+        "at": 0.8,
+        "scene": "s1-kopru",
+        "pages": [
+          "İstanbul bugün",
+          "nasıl bir şehir olurdu?"
+        ],
+        "emphasis": [
+          "İstanbul"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n03",
+        "at": 6.69,
+        "scene": "s2-son",
+        "pages": [
+          "1 Kasım 1922'de",
+          "saltanat kaldırıldı."
+        ],
+        "emphasis": [
+          "1922'de"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-1922"
+        ],
+        "spoken": "Bir Kasım bin dokuz yüz yirmi ikide saltanat kaldırıldı."
+      },
+      {
+        "id": "n04",
+        "at": 6.69,
+        "scene": "s2-son",
+        "pages": [
+          "Altı asırlık imparatorluk",
+          "tarihe karıştı."
+        ],
+        "emphasis": [
+          "tarihe"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-1922",
+          "f-600"
+        ]
+      },
+      {
+        "id": "n05",
+        "at": 13.5,
+        "scene": "s3-gecis",
+        "pages": [
+          "Peki, reformlar",
+          "başarıya ulaşsaydı",
+          "ve Osmanlı",
+          "varlığını sürdürebilseydi?"
+        ],
+        "emphasis": [
+          "reformlar",
+          "sürdürebilseydi?"
+        ],
+        "claim": "question",
+        "basis": [
+          "f-reform"
+        ]
+      },
+      {
+        "id": "n06",
+        "at": 13.5,
+        "scene": "s3-gecis",
+        "pages": [
+          "Hayal edelim."
+        ],
+        "emphasis": [
+          "Hayal"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-city"
+        ]
+      },
+      {
+        "id": "n07",
+        "at": 20.9,
+        "scene": "s4-sehir",
+        "pages": [
+          "Yıl 2026.",
+          "Belki İstanbul'da",
+          "tarihî sarayların yanında",
+          "gökdelenler yükselir,"
+        ],
+        "emphasis": [
+          "2026.",
+          "gökdelenler"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-city"
+        ],
+        "spoken": "Yıl iki bin yirmi altı. Belki İstanbul'da tarihi sarayların yanında gökdelenler yükselir,"
+      },
+      {
+        "id": "n08",
+        "at": 20.9,
+        "scene": "s4-sehir",
+        "pages": [
+          "elektrikli araçlar",
+          "sessizce ilerlerdi."
+        ],
+        "emphasis": [
+          "elektrikli"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-city"
+        ]
+      },
+      {
+        "id": "n09",
+        "at": 29.85,
+        "scene": "s5-gar",
+        "pages": [
+          "Sirkeci Garı'ndan kalkan",
+          "hızlı trenler"
+        ],
+        "emphasis": [
+          "trenler"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-trains",
+          "f-sirkeci"
+        ]
+      },
+      {
+        "id": "n10",
+        "at": 29.85,
+        "scene": "s5-gar",
+        "pages": [
+          "farklı coğrafyaları",
+          "birbirine bağlayabilirdi."
+        ],
+        "emphasis": [
+          "bağlayabilirdi."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-trains"
+        ]
+      },
+      {
+        "id": "n11",
+        "at": 35.13,
+        "scene": "s6-meclis",
+        "pages": [
+          "Padişah belki",
+          "sembolik bir hükümdar olurdu."
+        ],
+        "emphasis": [
+          "sembolik"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-monarchy"
+        ]
+      },
+      {
+        "id": "n12",
+        "at": 35.13,
+        "scene": "s6-meclis",
+        "pages": [
+          "Üstelik Osmanlı'nın",
+          "ilk parlamentosu",
+          "1877'de toplanmıştı."
+        ],
+        "emphasis": [
+          "1877'de"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-1877"
+        ],
+        "spoken": "Üstelik Osmanlı'nın ilk parlamentosu bin sekiz yüz yetmiş yedide toplanmıştı."
+      },
+      {
+        "id": "n13",
+        "at": 43.32,
+        "scene": "s7-sorunlar",
+        "pages": [
+          "Ancak imparatorluğun",
+          "varlığını sürdürmesi,",
+          "bütün sorunların çözüleceği",
+          "anlamına gelmezdi."
+        ],
+        "emphasis": [
+          "Ancak",
+          "gelmezdi."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-caution"
+        ]
+      },
+      {
+        "id": "n14",
+        "at": 43.32,
+        "scene": "s7-sorunlar",
+        "pages": [
+          "Ekonomik krizler",
+          "ve farklı milletlerin",
+          "bağımsızlık talepleri,"
+        ],
+        "emphasis": [
+          "krizler",
+          "bağımsızlık"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-pressure",
+          "f-debt",
+          "f-berlin"
+        ]
+      },
+      {
+        "id": "n15",
+        "at": 43.32,
+        "scene": "s7-sorunlar",
+        "pages": [
+          "devletin geleceğini",
+          "şekillendirebilirdi."
+        ],
+        "emphasis": [
+          "şekillendirebilirdi."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-pressure"
+        ]
+      },
+      {
+        "id": "n16",
+        "at": 55.05,
+        "scene": "s8-gunbatimi",
+        "pages": [
+          "Peki siz,"
+        ],
+        "emphasis": [
+          "siz,"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n17",
+        "at": 55.05,
+        "scene": "s8-gunbatimi",
+        "pages": [
+          "böyle bir İstanbul'da",
+          "yaşamak ister miydiniz?"
+        ],
+        "emphasis": [
+          "İstanbul'da"
+        ],
+        "claim": "question",
+        "basis": []
+      }
+    ]
+  },
+  "visualBible": {
+    "realism": "Bütün görüntüler gerçek fotoğraftır: 1890-1920 arası arşiv fotoğrafları (Library of Congress) ve bugünün serbest lisanslı (CC BY 2.0) fotoğrafları; küçük kaynaklar Real-ESRGAN ile büyütülmüştür. Yapay zekâ ile üretilmiş görüntü yoktur. Bugünkü fotoğraflar varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir; arşiv fotoğrafları tarihleriyle etiketlenir.",
+    "cinematography": "Her görüntü derinlik haritasıyla hareket ettirilen bir fotoğraftır: kamera ileri gider, yana kayar, yükselir; yakın nesneler uzaktakilerden farklı hareket eder. Yalnızca yakınlaştırma kullanılmaz. Geçişler yavaş çözülmedir ve bir nedene bağlıdır (silüet eşleşmesi, ışık değişimi, raydan raya).",
+    "lens": "Köprüde ve meclis salonunda hafif alan derinliği; manzaralarda her şey net.",
+    "lighting": "Fotokromların sıcak akşam ışığı; siyah-beyaz arşiv fotoğrafları olduğu gibi; 'ancak' bölümünde soğuk tonlar; kapanışta gün batımı.",
+    "grade": "Fotokrom sarısı, Boğaz mavisi, kiremit ve altın. Siyah-beyaz fotoğraflar renklendirilmez. Vurgu rengi serinin amber tonudur. Bütün katmanlar aynı gren ve vinyetten geçer.",
+    "grain": 0.22,
+    "vignette": 0.42,
+    "atmosphere": "Ağırbaşlı ve tarihsel; kapanışta düşündüren bir durgunluk.",
+    "motionLanguage": "İleri gidiş = içine girmek; yükseliş = büyük resim; yana kayış = gözlem; geri çekilme = mesafe almak. İnsanlar ve araçlar hareket etmez: hareket kameradan, derinlikten, gökyüzünden, pustan, tozdan ve sudan gelir.",
+    "palette": {
+      "night": "#050B1A",
+      "ice": "#EEF3FB",
+      "muted": "#8FA3BF",
+      "accent": "#F5C26B",
+      "accentDeep": "#E08A3C",
+      "cool": "#8EC5FF"
+    },
+    "typography": {
+      "family": "Inter Variable (SIL OFL), depoda gömülü",
+      "rules": [
+        "Başlıklar 740-760 ağırlık, sıkı harf aralığı; etiketler büyük harf, geniş harf aralığı.",
+        "Her yazı Reels güvenli alanının içinde: üstte 270, altta 672, yanlarda 90 piksel boşluk.",
+        "Ekrandaki her sayı kaynağıyla aynı anda görünür.",
+        "Altyazı en çok iki satır; sığmazsa punto küçülür, taşmaz."
+      ]
+    },
+    "characters": [
+      {
+        "id": "crowd",
+        "design": "Kalabalıklar uzaktan görünür. Tanınan tek kişi, 1920 tarihli arşiv fotoğrafındaki VI. Mehmed'dir."
+      }
+    ],
+    "locations": [
+      {
+        "id": "istanbul-old",
+        "name": "Osmanlı İstanbul'u (1890-1920)",
+        "properties": "Galata Köprüsü, Haliç, Süleymaniye silüeti, Meclis-i Mebusan salonu. Arşiv fotoğrafları."
+      },
+      {
+        "id": "istanbul-now",
+        "name": "Bugünkü İstanbul (2026'yı temsilen)",
+        "properties": "Süleymaniye silüeti, Dolmabahçe, tramvay, Sirkeci Garı, Kapalıçarşı, Galata Köprüsü. Gerçek fotoğraflar; alternatif tarihin kendisi değil, temsili. Hızlı tren fotoğrafı Milano'da çekilmiştir ve ekranda öyle etiketlenir."
+      }
+    ],
+    "rules": [
+      "Arşiv fotoğrafları tarihleriyle, bugünkü fotoğraflar 'temsilî' diye etiketlenir; hiçbiri alternatif bir dünyanın belgesi gibi sunulmaz.",
+      "Tarihsel gerçek (1 Kasım 1922, 19 Mart 1877) ile varsayım ekranda ayrı etiketlenir.",
+      "Tarihî fotoğrafların mimarisi ve içeriği değiştirilmez; yalnızca dikey kadraj kesilir. Siyah-beyaz fotoğraflar renklendirilmez.",
+      "İnsanların ya da araçların yürüdüğü, ilerlediği izlenimi veren sahte hareket eklenmez.",
+      "Vurgu rengi yalnızca anlam taşıyan öğelerde kullanılır."
+    ],
+    "consistency": "Görüntüler farklı yüzyıllardan ve farklı fotoğrafçılardan gelir. Ortak pus, gren, vinyet ve yazı düzeni bunları tek filmde tutar; renkli-siyah-beyaz geçişleri anlatımdaki gerçek/varsayım ayrımını izler. Üretken video ya da görsel modeli kullanılmadı."
+  },
+  "world": {
+    "stage": "none",
+    "ringSeed": "roma",
+    "camera": {
+      "takes": [
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 0,
+              "lat": 41.9,
+              "lon": 12.5,
+              "alt": 3,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": 0
+              },
+              "fov": 40
+            }
+          ]
+        }
+      ]
+    },
+    "tracks": {
+      "sunLat": [
+        [
+          0,
+          10
+        ]
+      ],
+      "sunLon": [
+        [
+          0,
+          40
+        ]
+      ],
+      "ringInner": [
+        [
+          0,
+          1.25
+        ]
+      ],
+      "ringOuter": [
+        [
+          0,
+          2.35
+        ]
+      ],
+      "ringOpacity": [
+        [
+          0,
+          0
+        ]
+      ],
+      "skin": [
+        [
+          0,
+          0
+        ]
+      ],
+      "air": [
+        [
+          0,
+          1
+        ]
+      ],
+      "scaleHeight": [
+        [
+          0,
+          0.003
+        ]
+      ],
+      "exposure": [
+        [
+          0,
+          0.6
+        ]
+      ],
+      "nightLights": [
+        [
+          0,
+          1
+        ]
+      ],
+      "clouds": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stars": [
+        [
+          0,
+          1
+        ]
+      ],
+      "warmth": [
+        [
+          0,
+          0
+        ]
+      ],
+      "contrast": [
+        [
+          0,
+          1
+        ]
+      ],
+      "saturation": [
+        [
+          0,
+          1
+        ]
+      ],
+      "moonLat": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonLon": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonDistance": [
+        [
+          0,
+          60
+        ]
+      ],
+      "moonRadius": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1-kopru",
+      "from": 0,
+      "to": 6.69,
+      "role": "hook",
+      "title": "Tarihî Galata Köprüsü",
+      "purpose": "İzleyiciyi 1890'ların İstanbul'una koymak ve soruyu sormak.",
+      "shot": "Galata Köprüsü'nün üstünde kalabalık ve at arabası; sonra Karaköy yakası, köprü ve Galata Kulesi.",
+      "motion": "Derinlik haritasıyla köprü boyunca ileri gidiş: yakındaki insanlar uzaktakilerden hızlı büyür. İnsanlar ve arabalar yürümez; fotoğraf katmanıdır.",
+      "transitionIn": {
+        "type": "opening",
+        "motivation": "Film köprünün üstünde başlar."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s2-son",
+      "from": 6.69,
+      "to": 13.55,
+      "role": "premise",
+      "title": "Osmanlı'nın son yılları",
+      "purpose": "Kesin tarihi vermek: saltanat 1 Kasım 1922'de kaldırıldı.",
+      "shot": "Son padişah VI. Mehmed 1920'de İstanbul sokaklarında, saltanat arabasında; ardından akşam ışığında Haliç.",
+      "motion": "Padişaha doğru ağır yaklaşma; sonra Haliç'in üzerinde ağır geri çekilme, suda ışık.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Kalabalıktan tek bir kişiye: 'saltanat' sözüyle son padişah görünür.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s3-gecis",
+      "from": 13.55,
+      "to": 21,
+      "role": "explanation",
+      "title": "Soru: ya sürseydi?",
+      "purpose": "Soruyu sormak ve varsayımı açmak.",
+      "shot": "1890'larda köprüden eski şehir ve Süleymaniye; önünde kayıklar.",
+      "motion": "Silüete doğru ağır ileri gidiş; gökyüzü ve su ayrıca canlandırılır.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Akşam ışığı iki görüntüyü bağlar: Haliç'ten köprünün karşısındaki silüete."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s4-sehir",
+      "from": 21,
+      "to": 29.25,
+      "role": "consequences",
+      "title": "2026 İstanbul'u (temsilî)",
+      "purpose": "'Yıl 2026': aynı silüet, başka bir çağ; sarayların yanında yüksek binalar ve elektrikli araçlar.",
+      "shot": "Aynı yerden bugünkü Süleymaniye silüeti; Boğaz kıyısında Dolmabahçe Camii ve arkasında yüksek bir kule; cami önünden geçen elektrikli tramvay.",
+      "motion": "Eski fotoğraf ışıkla aynı silüetin bugünkü fotoğrafına çözülür, ileri gidiş kesilmez; kuleye doğru yükseliş; tramvay hattı boyunca ileri gidiş. Tramvay hareket etmez; hareket kameradandır.",
+      "transitionIn": {
+        "type": "graphicMatch",
+        "motivation": "Aynı silüet, 130 yıl arayla: Süleymaniye iki fotoğrafta da aynı yerde durur."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s5-gar",
+      "from": 29.25,
+      "to": 35.08,
+      "role": "consequences",
+      "title": "Gar ve hızlı tren (temsilî)",
+      "purpose": "Sirkeci'den kalkan hızlı tren fikrini göstermek.",
+      "shot": "Sirkeci Garı'nın tuğla şeritli, yuvarlak pencereli cephesi; sonra demir çatılı bir garda hızlı tren (Milano; temsilî).",
+      "motion": "Cepheye doğru yükselerek yaklaşma; trenden ağır geri çekilme.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Tramvay raylarından tren raylarına."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s6-meclis",
+      "from": 35.08,
+      "to": 43.37,
+      "role": "consequences",
+      "title": "Saray ve meclis",
+      "purpose": "Sembolik hükümdar varsayımını ve 1877 gerçeğini yan yana koymak.",
+      "shot": "Dolmabahçe Sarayı'nın cephesi ve ziyaretçiler; sonra Meclis-i Mebusan'ın 1912 tarihli fotoğrafları.",
+      "motion": "Saray cephesinde ağır yükseliş; 'Üstelik' sözüyle renkli saray siyah-beyaz meclis fotoğrafına çözülür.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Gardan saraya: aynı şehir, aynı gün ışığı."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s7-sorunlar",
+      "from": 43.37,
+      "to": 54.48,
+      "role": "insight",
+      "title": "Madalyonun öbür yüzü",
+      "purpose": "Devletin sürmesinin sorunları çözmeyeceğini söylemek.",
+      "shot": "Ağır bulutların altında İstanbul; Kapalıçarşı'da kalabalık; kapalı havada Galata Köprüsü ve Yeni Cami.",
+      "motion": "Bulutlu şehirden ağır geri çekilme; çarşıda ileri gidiş; köprüde geri çekilme. Renkler soğuk.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "'Ancak' sözüyle ışık değişir: bulutlar ve soğuk renkler.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s8-gunbatimi",
+      "from": 54.48,
+      "to": 60,
+      "role": "question",
+      "title": "Gün batımında İstanbul",
+      "purpose": "Filmi sakin ve düşündüren bir görüntüyle kapatmak.",
+      "shot": "Galata Köprüsü'nden gün batımı, suda ışık ve vapur; sonra turuncu gökte Süleymaniye silüeti.",
+      "motion": "Suyun üzerinde ağır yükseliş; sudaki ışık ve gökyüzü ayrıca canlandırılır.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Renk geri gelir: soğuk tonlardan gün batımına.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "plate",
+      "from": 0,
+      "to": 3.77,
+      "image": "studio/plates/osmanli-kopru-1.jpg",
+      "depth": "studio/plates/osmanli-kopru-1-depth.png",
+      "opacity": [
+        [
+          0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          0,
+          1.05
+        ],
+        [
+          3.77,
+          1.2
+        ]
+      ],
+      "panX": [
+        [
+          0,
+          0.006
+        ],
+        [
+          3.77,
+          -0.006
+        ]
+      ],
+      "panY": [
+        [
+          0,
+          0.012
+        ],
+        [
+          3.77,
+          0
+        ]
+      ],
+      "dolly": [
+        [
+          0,
+          0
+        ],
+        [
+          3.77,
+          0.17
+        ]
+      ],
+      "heading": [
+        0.24,
+        0.3
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.6,
+      "haze": [
+        [
+          0,
+          0.16
+        ]
+      ],
+      "hazeColor": "#f0d9b0",
+      "rays": [
+        [
+          0,
+          0.2
+        ]
+      ],
+      "raysFrom": -0.5,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          0,
+          0.5
+        ],
+        [
+          3.77,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.5,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 0.94,
+      "background": "studio/plates/osmanli-kopru-1-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 2.52,
+      "to": 7.54,
+      "image": "studio/plates/osmanli-kopru-2.jpg",
+      "depth": "studio/plates/osmanli-kopru-2-depth.png",
+      "opacity": [
+        [
+          2.52,
+          0
+        ],
+        [
+          3.42,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          2.52,
+          1.06
+        ],
+        [
+          7.54,
+          1.2
+        ]
+      ],
+      "panX": [
+        [
+          2.52,
+          -0.008
+        ],
+        [
+          7.54,
+          0.006
+        ]
+      ],
+      "panY": [
+        [
+          2.52,
+          0.012
+        ],
+        [
+          7.54,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          2.52,
+          0
+        ],
+        [
+          7.54,
+          0.15
+        ]
+      ],
+      "heading": [
+        0.62,
+        0.3
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.5,
+      "haze": [
+        [
+          2.52,
+          0.16
+        ]
+      ],
+      "hazeColor": "#f0d9b0",
+      "rays": [
+        [
+          2.52,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          2.52,
+          0.5
+        ],
+        [
+          7.54,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.5,
+      "twinkle": 0,
+      "water": 0.5,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 0.94,
+      "background": "studio/plates/osmanli-kopru-2-back.jpg"
+    },
+    {
+      "type": "plate",
+      "from": 6.19,
+      "to": 11.049999999999999,
+      "image": "studio/plates/osmanli-sultan.jpg",
+      "depth": "studio/plates/osmanli-sultan-depth.png",
+      "opacity": [
+        [
+          6.19,
+          0
+        ],
+        [
+          7.19,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          6.19,
+          1.08
+        ],
+        [
+          11.049999999999999,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          6.19,
+          -0.008
+        ],
+        [
+          11.049999999999999,
+          0.006
+        ]
+      ],
+      "panY": [
+        [
+          6.19,
+          0.01
+        ],
+        [
+          11.049999999999999,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          6.19,
+          0
+        ],
+        [
+          11.049999999999999,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.36
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          6.19,
+          0.06
+        ]
+      ],
+      "hazeColor": "#d8d2c4",
+      "rays": [
+        [
+          6.19,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0.2,
+      "focus": [
+        [
+          6.19,
+          0.75
+        ],
+        [
+          11.049999999999999,
+          0.75
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.98,
+      "contrast": 1.06,
+      "saturation": 0
+    },
+    {
+      "type": "plate",
+      "from": 9.6,
+      "to": 14.45,
+      "image": "studio/plates/osmanli-halic.jpg",
+      "depth": "studio/plates/osmanli-halic-depth.png",
+      "opacity": [
+        [
+          9.6,
+          0
+        ],
+        [
+          10.7,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          9.6,
+          1.16
+        ],
+        [
+          14.45,
+          1.09
+        ]
+      ],
+      "panX": [
+        [
+          9.6,
+          0.012
+        ],
+        [
+          14.45,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          9.6,
+          -0.008
+        ],
+        [
+          14.45,
+          0.012
+        ]
+      ],
+      "dolly": [
+        [
+          9.6,
+          0.08
+        ],
+        [
+          14.45,
+          0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          9.6,
+          0.3
+        ]
+      ],
+      "hazeColor": "#f1b98c",
+      "rays": [
+        [
+          9.6,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          9.6,
+          0.5
+        ],
+        [
+          14.45,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.8,
+      "twinkle": 0,
+      "water": 0.7,
+      "waterFrom": 0.28,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 13,
+      "to": 22.150000000000002,
+      "image": "studio/plates/osmanli-siluet-eski.jpg",
+      "depth": "studio/plates/osmanli-siluet-eski-depth.png",
+      "opacity": [
+        [
+          13,
+          0
+        ],
+        [
+          14.1,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          13,
+          1.08
+        ],
+        [
+          22.150000000000002,
+          1.15
+        ]
+      ],
+      "panX": [
+        [
+          13,
+          0.012
+        ],
+        [
+          22.150000000000002,
+          -0.008
+        ]
+      ],
+      "panY": [
+        [
+          13,
+          0.016
+        ],
+        [
+          22.150000000000002,
+          0
+        ]
+      ],
+      "dolly": [
+        [
+          13,
+          0
+        ],
+        [
+          22.150000000000002,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.32
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          13,
+          0.22
+        ]
+      ],
+      "hazeColor": "#f3c79a",
+      "rays": [
+        [
+          13,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          13,
+          0.5
+        ],
+        [
+          22.150000000000002,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.7,
+      "twinkle": 0,
+      "water": 0.8,
+      "waterFrom": 0.55,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 0.94
+    },
+    {
+      "type": "plate",
+      "from": 20.2,
+      "to": 24.76,
+      "image": "studio/plates/osmanli-siluet-yeni.jpg",
+      "depth": "studio/plates/osmanli-siluet-yeni-depth.png",
+      "opacity": [
+        [
+          20.2,
+          0
+        ],
+        [
+          21.8,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          20.2,
+          1.14
+        ],
+        [
+          24.76,
+          1.2
+        ]
+      ],
+      "panX": [
+        [
+          20.2,
+          -0.008
+        ],
+        [
+          24.76,
+          0.004
+        ]
+      ],
+      "panY": [
+        [
+          20.2,
+          0.004
+        ],
+        [
+          24.76,
+          -0.008
+        ]
+      ],
+      "dolly": [
+        [
+          20.2,
+          0.08
+        ],
+        [
+          24.76,
+          0.16
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.32
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          20.2,
+          0.14
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          20.2,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          20.2,
+          0.5
+        ],
+        [
+          24.76,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.6,
+      "twinkle": 0,
+      "water": 0.8,
+      "waterFrom": 0.56,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 23.51,
+      "to": 27.67,
+      "image": "studio/plates/osmanli-gokdelen.jpg",
+      "depth": "studio/plates/osmanli-gokdelen-depth.png",
+      "opacity": [
+        [
+          23.51,
+          0
+        ],
+        [
+          24.41,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          23.51,
+          1.26
+        ],
+        [
+          27.67,
+          1.3
+        ]
+      ],
+      "panX": [
+        [
+          23.51,
+          0.012
+        ],
+        [
+          27.67,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          23.51,
+          0.034
+        ],
+        [
+          27.67,
+          -0.022
+        ]
+      ],
+      "dolly": [
+        [
+          23.51,
+          0
+        ],
+        [
+          27.67,
+          0.07
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.5
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          23.51,
+          0.1
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          23.51,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          23.51,
+          0.5
+        ],
+        [
+          27.67,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0.6,
+      "waterFrom": 0.9,
+      "brightness": 0.95,
+      "contrast": 1.06,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 26.42,
+      "to": 30.6,
+      "image": "studio/plates/osmanli-tramvay.jpg",
+      "depth": "studio/plates/osmanli-tramvay-depth.png",
+      "opacity": [
+        [
+          26.42,
+          0
+        ],
+        [
+          27.32,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          26.42,
+          1.06
+        ],
+        [
+          30.6,
+          1.17
+        ]
+      ],
+      "panX": [
+        [
+          26.42,
+          -0.006
+        ],
+        [
+          30.6,
+          0.006
+        ]
+      ],
+      "panY": [
+        [
+          26.42,
+          0.012
+        ],
+        [
+          30.6,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          26.42,
+          0
+        ],
+        [
+          30.6,
+          0.13
+        ]
+      ],
+      "heading": [
+        0.42,
+        0.45
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          26.42,
+          0.1
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          26.42,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          26.42,
+          0.5
+        ],
+        [
+          30.6,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.4,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 28.8,
+      "to": 33.160000000000004,
+      "image": "studio/plates/osmanli-sirkeci.jpg",
+      "depth": "studio/plates/osmanli-sirkeci-depth.png",
+      "opacity": [
+        [
+          28.8,
+          0
+        ],
+        [
+          29.7,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          28.8,
+          1.1
+        ],
+        [
+          33.160000000000004,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          28.8,
+          0.014
+        ],
+        [
+          33.160000000000004,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          28.8,
+          0.018
+        ],
+        [
+          33.160000000000004,
+          -0.008
+        ]
+      ],
+      "dolly": [
+        [
+          28.8,
+          0
+        ],
+        [
+          33.160000000000004,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.4,
+        0.42
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          28.8,
+          0.1
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          28.8,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          28.8,
+          0.5
+        ],
+        [
+          33.160000000000004,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.4,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 31.91,
+      "to": 35.88,
+      "image": "studio/plates/osmanli-tren.jpg",
+      "depth": "studio/plates/osmanli-tren-depth.png",
+      "opacity": [
+        [
+          31.91,
+          0
+        ],
+        [
+          32.81,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          31.91,
+          1.16
+        ],
+        [
+          35.88,
+          1.1
+        ]
+      ],
+      "panX": [
+        [
+          31.91,
+          -0.016
+        ],
+        [
+          35.88,
+          0.016
+        ]
+      ],
+      "panY": [
+        [
+          31.91,
+          0.006
+        ],
+        [
+          35.88,
+          -0.006
+        ]
+      ],
+      "dolly": [
+        [
+          31.91,
+          0.1
+        ],
+        [
+          35.88,
+          0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.5
+      ],
+      "parallax": 0.05,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          31.91,
+          0.08
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          31.91,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          31.91,
+          0.5
+        ],
+        [
+          35.88,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 34.63,
+      "to": 38.980000000000004,
+      "image": "studio/plates/osmanli-saray-cephe.jpg",
+      "depth": "studio/plates/osmanli-saray-cephe-depth.png",
+      "opacity": [
+        [
+          34.63,
+          0
+        ],
+        [
+          35.53,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          34.63,
+          1.08
+        ],
+        [
+          38.980000000000004,
+          1.15
+        ]
+      ],
+      "panX": [
+        [
+          34.63,
+          0.006
+        ],
+        [
+          38.980000000000004,
+          -0.006
+        ]
+      ],
+      "panY": [
+        [
+          34.63,
+          0.026
+        ],
+        [
+          38.980000000000004,
+          -0.012
+        ]
+      ],
+      "dolly": [
+        [
+          34.63,
+          0
+        ],
+        [
+          38.980000000000004,
+          0.09
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.55
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          34.63,
+          0.08
+        ]
+      ],
+      "hazeColor": "#e3e6ea",
+      "rays": [
+        [
+          34.63,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          34.63,
+          0.5
+        ],
+        [
+          38.980000000000004,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1
+    },
+    {
+      "type": "plate",
+      "from": 37.53,
+      "to": 41.18,
+      "image": "studio/plates/osmanli-meclis-2.jpg",
+      "depth": "studio/plates/osmanli-meclis-2-depth.png",
+      "opacity": [
+        [
+          37.53,
+          0
+        ],
+        [
+          38.63,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          37.53,
+          1.1
+        ],
+        [
+          41.18,
+          1.17
+        ]
+      ],
+      "panX": [
+        [
+          37.53,
+          0.01
+        ],
+        [
+          41.18,
+          -0.008
+        ]
+      ],
+      "panY": [
+        [
+          37.53,
+          0.014
+        ],
+        [
+          41.18,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          37.53,
+          0
+        ],
+        [
+          41.18,
+          0.1
+        ]
+      ],
+      "heading": [
+        0.4,
+        0.3
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          37.53,
+          0.06
+        ]
+      ],
+      "hazeColor": "#d8d2c4",
+      "rays": [
+        [
+          37.53,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          37.53,
+          0.5
+        ],
+        [
+          41.18,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.98,
+      "contrast": 1.06,
+      "saturation": 0
+    },
+    {
+      "type": "plate",
+      "from": 39.93,
+      "to": 44.27,
+      "image": "studio/plates/osmanli-meclis-1.jpg",
+      "depth": "studio/plates/osmanli-meclis-1-depth.png",
+      "opacity": [
+        [
+          39.93,
+          0
+        ],
+        [
+          40.83,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          39.93,
+          1.14
+        ],
+        [
+          44.27,
+          1.08
+        ]
+      ],
+      "panX": [
+        [
+          39.93,
+          -0.012
+        ],
+        [
+          44.27,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          39.93,
+          0.006
+        ],
+        [
+          44.27,
+          0
+        ]
+      ],
+      "dolly": [
+        [
+          39.93,
+          0.06
+        ],
+        [
+          44.27,
+          0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.4
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          39.93,
+          0.06
+        ]
+      ],
+      "hazeColor": "#d8d2c4",
+      "rays": [
+        [
+          39.93,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0.15,
+      "focus": [
+        [
+          39.93,
+          0.8
+        ],
+        [
+          44.27,
+          0.8
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.98,
+      "contrast": 1.06,
+      "saturation": 0
+    },
+    {
+      "type": "plate",
+      "from": 42.82,
+      "to": 49.61,
+      "image": "studio/plates/osmanli-bulut.jpg",
+      "depth": "studio/plates/osmanli-bulut-depth.png",
+      "opacity": [
+        [
+          42.82,
+          0
+        ],
+        [
+          43.92,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          42.82,
+          1.16
+        ],
+        [
+          49.61,
+          1.1
+        ]
+      ],
+      "panX": [
+        [
+          42.82,
+          0.008
+        ],
+        [
+          49.61,
+          -0.008
+        ]
+      ],
+      "panY": [
+        [
+          42.82,
+          -0.012
+        ],
+        [
+          49.61,
+          0.014
+        ]
+      ],
+      "dolly": [
+        [
+          42.82,
+          0.08
+        ],
+        [
+          49.61,
+          0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.7
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          42.82,
+          0.22
+        ]
+      ],
+      "hazeColor": "#b4bcc6",
+      "rays": [
+        [
+          42.82,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          42.82,
+          0.5
+        ],
+        [
+          49.61,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.9,
+      "contrast": 1.07,
+      "saturation": 0.74
+    },
+    {
+      "type": "plate",
+      "from": 48.36,
+      "to": 53.22,
+      "image": "studio/plates/osmanli-carsi.jpg",
+      "depth": "studio/plates/osmanli-carsi-depth.png",
+      "opacity": [
+        [
+          48.36,
+          0
+        ],
+        [
+          49.26,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          48.36,
+          1.08
+        ],
+        [
+          53.22,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          48.36,
+          0.008
+        ],
+        [
+          53.22,
+          -0.008
+        ]
+      ],
+      "panY": [
+        [
+          48.36,
+          0.01
+        ],
+        [
+          53.22,
+          -0.004
+        ]
+      ],
+      "dolly": [
+        [
+          48.36,
+          0
+        ],
+        [
+          53.22,
+          0.11
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.45
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.4,
+      "haze": [
+        [
+          48.36,
+          0.16
+        ]
+      ],
+      "hazeColor": "#b4bcc6",
+      "rays": [
+        [
+          48.36,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          48.36,
+          0.5
+        ],
+        [
+          53.22,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.9,
+      "contrast": 1.07,
+      "saturation": 0.74
+    },
+    {
+      "type": "plate",
+      "from": 51.97,
+      "to": 55.33,
+      "image": "studio/plates/osmanli-kopru-bugun.jpg",
+      "depth": "studio/plates/osmanli-kopru-bugun-depth.png",
+      "opacity": [
+        [
+          51.97,
+          0
+        ],
+        [
+          52.87,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          51.97,
+          1.14
+        ],
+        [
+          55.33,
+          1.09
+        ]
+      ],
+      "panX": [
+        [
+          51.97,
+          0.012
+        ],
+        [
+          55.33,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          51.97,
+          0.012
+        ],
+        [
+          55.33,
+          -0.006
+        ]
+      ],
+      "dolly": [
+        [
+          51.97,
+          0.06
+        ],
+        [
+          55.33,
+          0
+        ]
+      ],
+      "heading": [
+        0.4,
+        0.5
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.35,
+      "haze": [
+        [
+          51.97,
+          0.2
+        ]
+      ],
+      "hazeColor": "#b4bcc6",
+      "rays": [
+        [
+          51.97,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          51.97,
+          0.5
+        ],
+        [
+          55.33,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 0.9,
+      "contrast": 1.07,
+      "saturation": 0.74
+    },
+    {
+      "type": "plate",
+      "from": 53.98,
+      "to": 58.970000000000006,
+      "image": "studio/plates/osmanli-gunbatimi.jpg",
+      "depth": "studio/plates/osmanli-gunbatimi-depth.png",
+      "opacity": [
+        [
+          53.98,
+          0
+        ],
+        [
+          54.98,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          53.98,
+          1.15
+        ],
+        [
+          58.970000000000006,
+          1.09
+        ]
+      ],
+      "panX": [
+        [
+          53.98,
+          0.012
+        ],
+        [
+          58.970000000000006,
+          -0.012
+        ]
+      ],
+      "panY": [
+        [
+          53.98,
+          0.02
+        ],
+        [
+          58.970000000000006,
+          -0.008
+        ]
+      ],
+      "dolly": [
+        [
+          53.98,
+          0
+        ],
+        [
+          58.970000000000006,
+          0.06
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.045,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          53.98,
+          0.2
+        ]
+      ],
+      "hazeColor": "#f6c48e",
+      "rays": [
+        [
+          53.98,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          53.98,
+          0.5
+        ],
+        [
+          58.970000000000006,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0.9,
+      "waterFrom": 0.4,
+      "brightness": 1,
+      "contrast": 1.04,
+      "saturation": 1.02
+    },
+    {
+      "type": "plate",
+      "from": 57.52,
+      "to": 60,
+      "image": "studio/plates/osmanli-siluet-son.jpg",
+      "depth": "studio/plates/osmanli-siluet-son-depth.png",
+      "opacity": [
+        [
+          57.52,
+          0
+        ],
+        [
+          58.62,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          57.52,
+          1.1
+        ],
+        [
+          60,
+          1.16
+        ]
+      ],
+      "panX": [
+        [
+          57.52,
+          -0.01
+        ],
+        [
+          60,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          57.52,
+          0.012
+        ],
+        [
+          60,
+          -0.006
+        ]
+      ],
+      "dolly": [
+        [
+          57.52,
+          0
+        ],
+        [
+          60,
+          0.05
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.035,
+      "depthMode": "march",
+      "handheld": 0.25,
+      "haze": [
+        [
+          57.52,
+          0.1
+        ]
+      ],
+      "hazeColor": "#f2a65e",
+      "rays": [
+        [
+          57.52,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          57.52,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.3,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1,
+      "contrast": 1.03,
+      "saturation": 1
+    },
+    {
+      "type": "provenance",
+      "from": 0.9,
+      "to": 6.69,
+      "kind": "generated",
+      "text": "arşiv fotoğrafı, y. 1890"
+    },
+    {
+      "type": "provenance",
+      "from": 6.69,
+      "to": 10.15,
+      "kind": "generated",
+      "text": "arşiv fotoğrafı, 1920"
+    },
+    {
+      "type": "provenance",
+      "from": 10.15,
+      "to": 21,
+      "kind": "generated",
+      "text": "arşiv fotoğrafı, y. 1890"
+    },
+    {
+      "type": "provenance",
+      "from": 21,
+      "to": 32.36,
+      "kind": "generated",
+      "text": "temsilî: bugünkü İstanbul"
+    },
+    {
+      "type": "provenance",
+      "from": 32.36,
+      "to": 35.08,
+      "kind": "generated",
+      "text": "temsilî: hızlı tren, Milano"
+    },
+    {
+      "type": "provenance",
+      "from": 35.08,
+      "to": 38.08,
+      "kind": "generated",
+      "text": "temsilî: bugünkü İstanbul"
+    },
+    {
+      "type": "provenance",
+      "from": 38.08,
+      "to": 43.37,
+      "kind": "generated",
+      "text": "arşiv fotoğrafı, 1912"
+    },
+    {
+      "type": "provenance",
+      "from": 43.37,
+      "to": 58.42,
+      "kind": "generated",
+      "text": "temsilî: bugünkü İstanbul"
+    },
+    {
+      "type": "motes",
+      "from": 0,
+      "to": 7.19,
+      "count": 60,
+      "seed": "kopru",
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          6.29,
+          0.7
+        ],
+        [
+          7.19,
+          0
+        ]
+      ],
+      "color": "#ffe6ba",
+      "drift": [
+        14,
+        -6
+      ]
+    },
+    {
+      "type": "motes",
+      "from": 37.68,
+      "to": 43.87,
+      "count": 45,
+      "seed": "salon",
+      "opacity": [
+        [
+          37.68,
+          0
+        ],
+        [
+          38.68,
+          0.6
+        ],
+        [
+          42.97,
+          0.6
+        ],
+        [
+          43.87,
+          0
+        ]
+      ],
+      "color": "#efe9dc",
+      "drift": [
+        5,
+        -9
+      ]
+    },
+    {
+      "type": "birds",
+      "from": 10.2,
+      "to": 18.18,
+      "count": 10,
+      "seed": "halic",
+      "y": 0.2,
+      "size": 12,
+      "tone": "dark",
+      "direction": "left",
+      "opacity": [
+        [
+          10.2,
+          0
+        ],
+        [
+          11,
+          0.8
+        ],
+        [
+          17.38,
+          0.8
+        ],
+        [
+          18.18,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "birds",
+      "from": 54.85,
+      "to": 59.6,
+      "count": 9,
+      "seed": "gunbatimi",
+      "y": 0.22,
+      "size": 12,
+      "tone": "dark",
+      "direction": "right",
+      "opacity": [
+        [
+          54.85,
+          0
+        ],
+        [
+          55.85,
+          0.8
+        ],
+        [
+          58.6,
+          0.8
+        ],
+        [
+          59.6,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "veil",
+      "from": 20.1,
+      "to": 22.1,
+      "kind": "glare",
+      "peak": 21,
+      "strength": 0.34
+    },
+    {
+      "type": "veil",
+      "from": 54.25,
+      "to": 55.85,
+      "kind": "glare",
+      "peak": 55.05,
+      "strength": 0.3
+    },
+    {
+      "type": "hookTitle",
+      "from": 0.25,
+      "to": 2.57,
+      "lines": [
+        "Bölüm 03",
+        "Tarih"
+      ],
+      "emphasis": "Tarih",
+      "y": 392
+    },
+    {
+      "type": "locationTag",
+      "from": 6.79,
+      "to": 10.03,
+      "title": "1 KASIM 1922",
+      "detail": "SALTANAT KALDIRILDI",
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": 18.66,
+      "to": 23.4,
+      "title": "VARSAYIM",
+      "detail": "BURADAN SONRASI HAYAL GÜCÜ",
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": 40.23,
+      "to": 42.93,
+      "title": "19 MART 1877",
+      "detail": "İLK OSMANLI PARLAMENTOSU AÇILDI",
+      "y": 452
+    },
+    {
+      "type": "endCard",
+      "from": 58.52,
+      "to": 60,
+      "lines": [
+        "Siz ister",
+        "miydiniz?"
+      ],
+      "emphasis": "miydiniz?",
+      "signatureAt": 59,
+      "y": 1010
+    },
+    {
+      "type": "veil",
+      "from": 59.7,
+      "to": 60,
+      "kind": "black",
+      "peak": 60,
+      "strength": 1
+    }
+  ],
+  "music": {
+    "direction": "Tek parça, kesintisiz, özgün müzik (bu depoda sentezlenir; kayıt ya da hazır müzik değildir). Mehter müziğinden esinlenir: Re üzerinde Hicaz dizisi, 80 BPM, düyek kalıbında hafif davul, kös vuruşları, ezgide ney ve yer yer yumuşak zurna; altında derin yaylılar. Köprüde ney ve kös ile sade açılır; 'Yıl 2026' ile davul girer; şehir ve gar bölümünde yürür; mecliste kornolarla ağırbaşlıdır; 'ancak' ile koyulaşır; gün batımında kontrollü bir yükselişle Re majörde biter. Perdeler eşit tamperamandır; makam komaları yoktur. Anlatıcı konuşurken geri çekilir.",
+    "sections": [
+      {
+        "from": 0,
+        "to": 6,
+        "name": "köprü",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "A3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "A3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.4,
+        "layers": [
+          "celli",
+          "kos",
+          "ney"
+        ],
+        "melody": [
+          [
+            0,
+            "A4",
+            0.5
+          ],
+          [
+            0.5,
+            "A#4",
+            0.125
+          ],
+          [
+            0.625,
+            "A4",
+            0.125
+          ],
+          [
+            0.75,
+            "G4",
+            0.25
+          ],
+          [
+            1,
+            "F#4",
+            0.375
+          ],
+          [
+            1.375,
+            "D#4",
+            0.125
+          ],
+          [
+            1.5,
+            "D4",
+            0.5
+          ]
+        ]
+      },
+      {
+        "from": 6,
+        "to": 12,
+        "name": "son yıllar",
+        "chords": [
+          [
+            "G2",
+            "D3",
+            "G3",
+            "A#3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.4,
+        "layers": [
+          "strings",
+          "celli",
+          "ney"
+        ],
+        "melody": [
+          [
+            0,
+            "D5",
+            0.5
+          ],
+          [
+            0.5,
+            "C5",
+            0.25
+          ],
+          [
+            0.75,
+            "A#4",
+            0.25
+          ],
+          [
+            1,
+            "A4",
+            0.5
+          ],
+          [
+            1.5,
+            "G4",
+            0.25
+          ],
+          [
+            1.75,
+            "A4",
+            0.25
+          ]
+        ]
+      },
+      {
+        "from": 12,
+        "to": 21,
+        "name": "soru",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ],
+          [
+            "D#2",
+            "A#2",
+            "D#3",
+            "G3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.5,
+        "layers": [
+          "strings",
+          "celli",
+          "harp",
+          "ney"
+        ],
+        "melody": [
+          [
+            0,
+            "D4",
+            0.25
+          ],
+          [
+            0.25,
+            "F#4",
+            0.25
+          ],
+          [
+            0.5,
+            "G4",
+            0.25
+          ],
+          [
+            0.75,
+            "A4",
+            0.25
+          ],
+          [
+            1,
+            "A#4",
+            0.375
+          ],
+          [
+            1.375,
+            "A4",
+            0.125
+          ],
+          [
+            1.5,
+            "G4",
+            0.25
+          ],
+          [
+            1.75,
+            "A4",
+            0.25
+          ],
+          [
+            2,
+            "D5",
+            0.75
+          ],
+          [
+            2.75,
+            "C5",
+            0.25
+          ]
+        ]
+      },
+      {
+        "from": 21,
+        "to": 27,
+        "name": "payitaht",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "D#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.7,
+        "layers": [
+          "strings",
+          "celli",
+          "davul",
+          "kos",
+          "zil",
+          "ney",
+          "zurna"
+        ],
+        "melody": [
+          [
+            0,
+            "D5",
+            0.25
+          ],
+          [
+            0.25,
+            "D5",
+            0.125
+          ],
+          [
+            0.375,
+            "C5",
+            0.125
+          ],
+          [
+            0.5,
+            "A#4",
+            0.25
+          ],
+          [
+            0.75,
+            "A4",
+            0.25
+          ],
+          [
+            1,
+            "G4",
+            0.25
+          ],
+          [
+            1.25,
+            "A4",
+            0.125
+          ],
+          [
+            1.375,
+            "A#4",
+            0.125
+          ],
+          [
+            1.5,
+            "A4",
+            0.5
+          ]
+        ]
+      },
+      {
+        "from": 27,
+        "to": 36,
+        "name": "raylar",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ],
+          [
+            "G2",
+            "D3",
+            "G3",
+            "A#3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.7,
+        "layers": [
+          "strings",
+          "celli",
+          "ostinato",
+          "davul",
+          "ney"
+        ],
+        "melody": [
+          [
+            0,
+            "A4",
+            0.5
+          ],
+          [
+            0.5,
+            "D5",
+            0.5
+          ],
+          [
+            1,
+            "C5",
+            0.25
+          ],
+          [
+            1.25,
+            "A#4",
+            0.25
+          ],
+          [
+            1.5,
+            "A4",
+            0.5
+          ],
+          [
+            2,
+            "G4",
+            0.25
+          ],
+          [
+            2.25,
+            "F#4",
+            0.25
+          ],
+          [
+            2.5,
+            "G4",
+            0.25
+          ],
+          [
+            2.75,
+            "A4",
+            0.25
+          ]
+        ]
+      },
+      {
+        "from": 36,
+        "to": 42,
+        "name": "meclis",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ],
+          [
+            "G2",
+            "D3",
+            "G3",
+            "A#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.6,
+        "layers": [
+          "strings",
+          "celli",
+          "horns",
+          "kos"
+        ],
+        "melody": [
+          [
+            0,
+            "D4",
+            0.5
+          ],
+          [
+            0.5,
+            "F#4",
+            0.5
+          ],
+          [
+            1,
+            "A4",
+            0.75
+          ],
+          [
+            1.75,
+            "G4",
+            0.25
+          ]
+        ]
+      },
+      {
+        "from": 42,
+        "to": 54,
+        "name": "gölge",
+        "chords": [
+          [
+            "G2",
+            "D3",
+            "G3",
+            "A#3"
+          ],
+          [
+            "D#2",
+            "A#2",
+            "D#3",
+            "G3"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "D#3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.45,
+        "layers": [
+          "strings",
+          "celli",
+          "davul",
+          "ney"
+        ],
+        "melody": [
+          [
+            0,
+            "A4",
+            0.75
+          ],
+          [
+            0.75,
+            "A#4",
+            0.25
+          ],
+          [
+            1,
+            "A4",
+            0.5
+          ],
+          [
+            1.5,
+            "G4",
+            0.5
+          ],
+          [
+            2,
+            "F#4",
+            0.5
+          ],
+          [
+            2.5,
+            "D#4",
+            0.5
+          ],
+          [
+            3,
+            "D4",
+            1
+          ]
+        ]
+      },
+      {
+        "from": 54,
+        "to": 60,
+        "name": "gün batımı",
+        "chords": [
+          [
+            "D#2",
+            "A#2",
+            "D#3",
+            "G3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F#3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.95,
+        "layers": [
+          "strings",
+          "celli",
+          "horns",
+          "davul",
+          "kos",
+          "zil",
+          "ney",
+          "zurna"
+        ],
+        "melody": [
+          [
+            0,
+            "D5",
+            0.5
+          ],
+          [
+            0.5,
+            "C5",
+            0.125
+          ],
+          [
+            0.625,
+            "A#4",
+            0.125
+          ],
+          [
+            0.75,
+            "A4",
+            0.25
+          ],
+          [
+            1,
+            "D5",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "at": 0.05,
+      "type": "impact",
+      "gain": 0.3,
+      "note": "Açılış vuruşu: ilk kareyle birlikte."
+    },
+    {
+      "at": 0.3,
+      "type": "crowd",
+      "gain": 0.9,
+      "duration": 6,
+      "note": "Köprüdeki kalabalık."
+    },
+    {
+      "at": 1.2,
+      "type": "hooves",
+      "gain": 0.7,
+      "duration": 4.2,
+      "note": "Köprüdeki at arabası."
+    },
+    {
+      "at": 2.67,
+      "type": "ferry",
+      "gain": 0.8,
+      "duration": 1.6,
+      "note": "Karaköy yakasındaki vapurlar."
+    },
+    {
+      "at": 9.6,
+      "type": "water",
+      "gain": 0.9,
+      "duration": 7.5,
+      "note": "Haliç ve köprünün altındaki su; 15. saniyenin üzerinden sürer (ses köprüsü)."
+    },
+    {
+      "at": 19.4,
+      "type": "riser",
+      "gain": 0.36,
+      "duration": 1.7,
+      "note": "2026'ya geçiş hazırlanır."
+    },
+    {
+      "at": 21,
+      "type": "shimmer",
+      "gain": 0.34,
+      "duration": 2.2,
+      "note": "'Yıl 2026': eski silüet bugünküne çözülür."
+    },
+    {
+      "at": 23.2,
+      "type": "ferry",
+      "gain": 0.55,
+      "duration": 1.5,
+      "note": "Saray önünde Boğaz vapuru."
+    },
+    {
+      "at": 26.72,
+      "type": "trambell",
+      "gain": 0.9,
+      "note": "Tramvay görüntüye girerken çanı."
+    },
+    {
+      "at": 29.25,
+      "type": "whoosh",
+      "gain": 0.26,
+      "duration": 1.4,
+      "note": "Gara geçiş."
+    },
+    {
+      "at": 31.81,
+      "type": "train",
+      "gain": 0.8,
+      "duration": 4.2,
+      "note": "Hızlı tren; 30. saniyenin yakınında başlayıp süren ses."
+    },
+    {
+      "at": 35.33,
+      "type": "shimmer",
+      "gain": 0.22,
+      "duration": 2.2,
+      "note": "Saray salonu."
+    },
+    {
+      "at": 42.42,
+      "type": "rumble",
+      "gain": 0.32,
+      "duration": 2.8,
+      "note": "'Ancak': renkler soğur; 45. saniyenin üzerinden sürer (ses köprüsü)."
+    },
+    {
+      "at": 43.92,
+      "type": "crowd",
+      "gain": 0.8,
+      "duration": 9.5,
+      "note": "Çarşı ve sokak kalabalığı."
+    },
+    {
+      "at": 54.35,
+      "type": "water",
+      "gain": 0.8,
+      "duration": 5,
+      "note": "Boğaz."
+    },
+    {
+      "at": 55.95,
+      "type": "ferry",
+      "gain": 0.6,
+      "duration": 1.8,
+      "note": "Gün batımında vapur düdüğü."
+    },
+    {
+      "at": 58.52,
+      "type": "impact",
+      "gain": 0.28,
+      "note": "Kapanış sorusu."
+    }
+  ],
+  "assets": [
+    {
+      "id": "a-osmanli-kopru-1",
+      "kind": "photo",
+      "title": "Galata Köprüsü, eski şehre bakış (fotokrom, y. 1890-1900)",
+      "files": [
+        "public/studio/plates/osmanli-kopru-1.jpg",
+        "public/studio/plates/osmanli-kopru-1-depth.png",
+        "studio/assets/plates/osmanli-kopru-1.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection (LC-DIG-ppmsc-06061). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on reproduction (kamu malı sayılır). Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2001699426/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s1-kopru"
+      ]
+    },
+    {
+      "id": "a-osmanli-kopru-2",
+      "kind": "photo",
+      "title": "Karaköy ve Pera manzarası, Galata Köprüsü (fotokrom, y. 1890-1900)",
+      "files": [
+        "public/studio/plates/osmanli-kopru-2.jpg",
+        "public/studio/plates/osmanli-kopru-2-depth.png",
+        "studio/assets/plates/osmanli-kopru-2.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection (LC-DIG-ppmsc-06062). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on reproduction (kamu malı sayılır). Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2001699427/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s1-kopru"
+      ]
+    },
+    {
+      "id": "a-osmanli-sultan",
+      "kind": "photo",
+      "title": "Sultan VI. Mehmed İstanbul sokaklarında, saltanat arabasında (1920)",
+      "files": [
+        "public/studio/plates/osmanli-sultan.jpg",
+        "public/studio/plates/osmanli-sultan-depth.png",
+        "studio/assets/plates/osmanli-sultan.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division (LC-USZ62-139304). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on publication. Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2010650583/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s2-son"
+      ]
+    },
+    {
+      "id": "a-osmanli-halic",
+      "kind": "photo",
+      "title": "Haliç, akşam ışığında (fotokrom, y. 1890-1900)",
+      "files": [
+        "public/studio/plates/osmanli-halic.jpg",
+        "public/studio/plates/osmanli-halic-depth.png",
+        "studio/assets/plates/osmanli-halic.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection (LC-DIG-ppmsc-06081). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on reproduction (kamu malı sayılır). Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2001699446/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s2-son"
+      ]
+    },
+    {
+      "id": "a-osmanli-siluet-eski",
+      "kind": "photo",
+      "title": "Köprüden eski şehir ve Süleymaniye (fotokrom, y. 1890-1900)",
+      "files": [
+        "public/studio/plates/osmanli-siluet-eski.jpg",
+        "public/studio/plates/osmanli-siluet-eski-depth.png",
+        "studio/assets/plates/osmanli-siluet-eski.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection (LC-DIG-ppmsc-06068). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on reproduction (kamu malı sayılır). Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2001699433/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s3-gecis"
+      ]
+    },
+    {
+      "id": "a-osmanli-siluet-yeni",
+      "kind": "photo",
+      "title": "Galata Köprüsü'nden Süleymaniye ve eski şehir (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-siluet-yeni.jpg",
+        "public/studio/plates/osmanli-siluet-yeni-depth.png",
+        "studio/assets/plates/osmanli-siluet-yeni.json"
+      ],
+      "origin": "Fotoğraf: ccarlstead (Flickr), \"View from Galata Bridge\"; Open Images Dataset V7 üzerinden (Open Images train/55907ac8eaebc058). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/cristic/227199354",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-sehir"
+      ]
+    },
+    {
+      "id": "a-osmanli-gokdelen",
+      "kind": "photo",
+      "title": "Boğaz kıyısında Dolmabahçe Camii ve arkasında yüksek bir kule (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-gokdelen.jpg",
+        "public/studio/plates/osmanli-gokdelen-depth.png",
+        "studio/assets/plates/osmanli-gokdelen.json"
+      ],
+      "origin": "Fotoğraf: David Leo Veksler (Flickr), \"view from a cruise up the Bosphorus\"; Open Images Dataset V7 üzerinden (Open Images train/c0af858b9e5b6c08). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/heroiclife/7381358888",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-sehir"
+      ]
+    },
+    {
+      "id": "a-osmanli-tramvay",
+      "kind": "photo",
+      "title": "Cami önünden geçen elektrikli tramvay (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-tramvay.jpg",
+        "public/studio/plates/osmanli-tramvay-depth.png",
+        "studio/assets/plates/osmanli-tramvay.json"
+      ],
+      "origin": "Fotoğraf: np&djjewell (Flickr), \"Istanbul Tram\"; Open Images Dataset V7 üzerinden (Open Images train/5ca182af423e4dea). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/10110263@N03/5677678938",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-sehir"
+      ]
+    },
+    {
+      "id": "a-osmanli-sirkeci",
+      "kind": "photo",
+      "title": "Sirkeci Garı (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-sirkeci.jpg",
+        "public/studio/plates/osmanli-sirkeci-depth.png",
+        "studio/assets/plates/osmanli-sirkeci.json"
+      ],
+      "origin": "Fotoğraf: David Jones (Flickr), \"Istanbul Sirkeci railway station\"; Open Images Dataset V7 üzerinden (Open Images train/bcbe8e356b48d0ea). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/davidcjones/5862392583",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-gar"
+      ]
+    },
+    {
+      "id": "a-osmanli-tren",
+      "kind": "photo",
+      "title": "Hızlı tren, Milano Centrale garı (temsilî; İstanbul değildir)",
+      "files": [
+        "public/studio/plates/osmanli-tren.jpg",
+        "public/studio/plates/osmanli-tren-depth.png",
+        "studio/assets/plates/osmanli-tren.json"
+      ],
+      "origin": "Fotoğraf: Phillip Capper (Flickr), \"TGV arrives at Milan from Paris, 27 Sept. 2009\"; Open Images Dataset V7 üzerinden (Open Images train/87b61e2207ffd388). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/flissphil/3978677621",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-gar"
+      ]
+    },
+    {
+      "id": "a-osmanli-saray-cephe",
+      "kind": "photo",
+      "title": "Dolmabahçe Sarayı'nın cephesi ve ziyaretçiler (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-saray-cephe.jpg",
+        "public/studio/plates/osmanli-saray-cephe-depth.png",
+        "studio/assets/plates/osmanli-saray-cephe.json"
+      ],
+      "origin": "Fotoğraf: Q8y_dream (Flickr), \"Dolmabahsha palace\"; Open Images Dataset V7 üzerinden (Open Images train/243bbc0a3f322e17). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/q8y_dream/2768500754",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-meclis"
+      ]
+    },
+    {
+      "id": "a-osmanli-meclis-2",
+      "kind": "photo",
+      "title": "Meclis-i Mebusan salonu, genel görünüm (Bain News Service)",
+      "files": [
+        "public/studio/plates/osmanli-meclis-2.jpg",
+        "public/studio/plates/osmanli-meclis-2-depth.png",
+        "studio/assets/plates/osmanli-meclis-2.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, George Grantham Bain Collection (LC-DIG-ggbain-04007). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on publication. Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2014684001/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s6-meclis"
+      ]
+    },
+    {
+      "id": "a-osmanli-meclis-1",
+      "kind": "photo",
+      "title": "Meclis-i Mebusan üyeleri salonda (Bain News Service, 1912)",
+      "files": [
+        "public/studio/plates/osmanli-meclis-1.jpg",
+        "public/studio/plates/osmanli-meclis-1-depth.png",
+        "studio/assets/plates/osmanli-meclis-1.json"
+      ],
+      "origin": "Library of Congress, Prints & Photographs Division, George Grantham Bain Collection (LC-DIG-ggbain-04028). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir.",
+      "licence": "No known restrictions on publication. Depth Anything V2 Small: Apache-2.0.",
+      "url": "https://www.loc.gov/pictures/item/2014684022/",
+      "depictsHypothetical": false,
+      "usedIn": [
+        "s6-meclis"
+      ]
+    },
+    {
+      "id": "a-osmanli-bulut",
+      "kind": "photo",
+      "title": "Galata Kulesi'nden bulutlu İstanbul (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-bulut.jpg",
+        "public/studio/plates/osmanli-bulut-depth.png",
+        "studio/assets/plates/osmanli-bulut.json"
+      ],
+      "origin": "Fotoğraf: Jorge Gobbi (Flickr), \"Vista de Estambul desde la Torre Galata\"; Open Images Dataset V7 üzerinden (Open Images train/5a6cfcba81dc9a97). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/morrissey/8356486141",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-sorunlar"
+      ]
+    },
+    {
+      "id": "a-osmanli-carsi",
+      "kind": "photo",
+      "title": "Kapalıçarşı (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-carsi.jpg",
+        "public/studio/plates/osmanli-carsi-depth.png",
+        "studio/assets/plates/osmanli-carsi.json"
+      ],
+      "origin": "Fotoğraf: Marc Smith (Flickr), \"Istanbul Grand Bazaar\"; Open Images Dataset V7 üzerinden (Open Images train/8f6503adecbca136). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/marc_smith/4615410166",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-sorunlar"
+      ]
+    },
+    {
+      "id": "a-osmanli-kopru-bugun",
+      "kind": "photo",
+      "title": "Kapalı havada Galata Köprüsü ve Yeni Cami (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-kopru-bugun.jpg",
+        "public/studio/plates/osmanli-kopru-bugun-depth.png",
+        "studio/assets/plates/osmanli-kopru-bugun.json"
+      ],
+      "origin": "Fotoğraf: Minamie's Photo (Flickr), \"Galata, Istanbul, Turkey\"; Open Images Dataset V7 üzerinden (Open Images train/ce8c212eacba12d8). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/minamie/4198038564",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-sorunlar"
+      ]
+    },
+    {
+      "id": "a-osmanli-gunbatimi",
+      "kind": "photo",
+      "title": "Galata Köprüsü'nden gün batımı ve vapur (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-gunbatimi.jpg",
+        "public/studio/plates/osmanli-gunbatimi-depth.png",
+        "studio/assets/plates/osmanli-gunbatimi.json"
+      ],
+      "origin": "Fotoğraf: Jorge Láscar (Flickr), \"Galata Bridge showing typical Islamic patterns\"; Open Images Dataset V7 üzerinden (Open Images train/6a812aeb86ee7d98). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/jlascar/8394982133",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s8-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-osmanli-siluet-son",
+      "kind": "photo",
+      "title": "Gün batımında Süleymaniye silüeti (bugün)",
+      "files": [
+        "public/studio/plates/osmanli-siluet-son.jpg",
+        "public/studio/plates/osmanli-siluet-son-depth.png",
+        "studio/assets/plates/osmanli-siluet-son.json"
+      ],
+      "origin": "Fotoğraf: Michał Huniewicz (Flickr), \"Süleymaniye Mosque\"; Open Images Dataset V7 üzerinden (Open Images train/b5297d448b77834e). Dikey kadraj kesildi, Depth Anything V2 Small ile derinlik haritası çıkarıldı. Derinlik haritasıyla hareket ettirilen bir fotoğraftır; video değildir. Bugünkü gerçek bir fotoğraftır; filmde varsayımsal 2026'yı temsilen kullanılır ve ekranda 'temsilî' diye etiketlenir.",
+      "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir. Depth Anything V2 Small: Apache-2.0. Real-ESRGAN: BSD-3-Clause.",
+      "url": "https://www.flickr.com/photos/m1key-me/8300447898",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s8-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-air",
+      "kind": "procedural",
+      "title": "Pus, ışık hüzmeleri, toz, kuş sürüsü ve su hareketi",
+      "files": [
+        "src/studio/film/overlays/media.tsx"
+      ],
+      "origin": "Bu depoda yazılan canlandırma katmanları. Fotoğraflardaki insanlar ve araçlar hareket etmez.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-kopru",
+        "s2-son",
+        "s3-gecis",
+        "s4-sehir",
+        "s5-gar",
+        "s6-meclis",
+        "s7-sorunlar",
+        "s8-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-font",
+      "kind": "font",
+      "title": "Inter Variable",
+      "files": [
+        "public/fonts/InterVariable.woff2"
+      ],
+      "origin": "rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter",
+      "usedIn": [
+        "s1-kopru",
+        "s2-son",
+        "s3-gecis",
+        "s4-sehir",
+        "s5-gar",
+        "s6-meclis",
+        "s7-sorunlar",
+        "s8-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-voice",
+      "kind": "voice",
+      "title": "Anlatım kaydı: Atakan (ElevenLabs)",
+      "files": [
+        "studio/productions/ep-003-osmanli/anlatim.mp3"
+      ],
+      "origin": "Kanal sahibinin ElevenLabs hesabında ürettiği ve bu film için verdiği tek parça kayıt. Stüdyoda üretilmez. Olduğu gibi kullanılır: süzgeç, hız değişikliği ya da cümle bazında seviye ayarı yoktur; yalnızca paragraf aralarındaki sessizliklerden bölünür.",
+      "licence": "ElevenLabs ses kütüphanesi sesi. Yayın hakkı kanal sahibinin ElevenLabs planına bağlıdır (ücretsiz planda ticari kullanım yoktur); bu depoda doğrulanmadı, kanal sahibinin beyanına dayanır.",
+      "url": "https://elevenlabs.io/terms-of-use",
+      "usedIn": [
+        "s1-kopru",
+        "s2-son",
+        "s3-gecis",
+        "s4-sehir",
+        "s5-gar",
+        "s6-meclis",
+        "s7-sorunlar",
+        "s8-gunbatimi"
+      ]
+    },
+    {
+      "id": "a-score",
+      "kind": "music",
+      "title": "Mehter esinli özgün film müziği ve çevre sesleri",
+      "files": [
+        "scripts/studio/score.ts",
+        "scripts/lib/synth.mjs"
+      ],
+      "origin": "Bu depoda sentezlenir (ney, zurna, davul, kös, zil, yaylılar ve kornolar toplamalı sentezle; vapur düdüğü, su, nal sesi, kalabalık, tramvay çanı ve tren de sentezdir). Kayıt, örnek ses, hazır müzik ya da var olan bir marşın ezgisi kullanılmaz.",
+      "licence": "Özgün; üçüncü taraf içerik yok. Sosyal medyada kullanım için ayrı lisans gerekmez.",
+      "usedIn": [
+        "s1-kopru",
+        "s2-son",
+        "s3-gecis",
+        "s4-sehir",
+        "s5-gar",
+        "s6-meclis",
+        "s7-sorunlar",
+        "s8-gunbatimi"
+      ]
+    }
+  ],
+  "continuity": {
+    "rules": [
+      "15, 30 ve 45. saniyeler render parçası sınırıdır; bu anlarda açılış, kapanış, logo, kararma ya da görüntü değişimi yoktur.",
+      "Müzik, anlatım ve altyazı tek zaman çizelgesindedir; hiçbiri parça başında yeniden başlamaz.",
+      "Bir görüntüden ötekine yalnızca yavaş çözülmeyle geçilir; iki görüntünün kamera hareketi aynı yönde sürer.",
+      "Renk düzeni, gren ve yazı konumları film boyunca aynıdır.",
+      "Görüntü, seslendirmenin ölçülen zamanlarına göre yerleştirilir; ses görüntüye uydurulmaz."
+    ],
+    "limits": {
+      "maxTurnPerFrame": 6,
+      "maxExposureStep": 1.12,
+      "maxFovStep": 1.2
+    }
+  },
+  "publish": {
+    "coverAt": 15.7,
+    "coverTitle": [
+      "Osmanlı",
+      "hiç",
+      "yıkılmasaydı?"
+    ],
+    "coverAccent": 2,
+    "caption": "Osmanlı hiç yıkılmasaydı, İstanbul bugün nasıl bir şehir olurdu? 🕌\n\nTarihsel gerçek: Saltanat 1 Kasım 1922'de kaldırıldı. İlk Osmanlı parlamentosu ise 19 Mart 1877'de toplanmıştı. Gerisi bir düşünce deneyi: belki sarayların yanında gökdelenler yükselir, Sirkeci'den hızlı trenler kalkar, padişah sembolik bir hükümdar olurdu.\n\nAma devletin sürmesi, bütün sorunların çözüleceği anlamına gelmezdi: borç krizleri ve bağımsızlık talepleri 19. yüzyılın gerçekleriydi.\n\nSiz böyle bir İstanbul'da yaşamak ister miydiniz? Yorumlara yazın. 👇\n\nEski görüntüler arşiv fotoğrafıdır (Library of Congress). Bugünkü fotoğraflar temsilîdir, alternatif bir dünyanın görüntüsü değildir; hızlı tren fotoğrafı Milano'da çekilmiştir.\nBugünkü fotoğraflar (Flickr, CC BY 2.0): ccarlstead, David Jones, David Leo Veksler, Jorge Gobbi, Jorge Láscar, Marc Smith, Michał Huniewicz, Minamie's Photo, np&djjewell, Phillip Capper, Q8y_dream.\nKaynaklar: TBMM, TDV İslâm Ansiklopedisi, Osmanlı Bankası Müzesi, EBSCO Research Starters.",
+    "hashtags": [
+      "#yaşöyleolsaydı",
+      "#tarih",
+      "#osmanlı",
+      "#osmanlıimparatorluğu",
+      "#alternatiftarih",
+      "#istanbul",
+      "#meşrutiyet",
+      "#belgesel",
+      "#merakedilenler",
+      "#bilgi",
+      "#keşfet"
+    ]
+  }
+}

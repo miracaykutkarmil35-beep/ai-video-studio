@@ -1,0 +1,22 @@
+{
+  "id": "magnetic-astronauts",
+  "title": "Uzay istasyonunda iki astronot",
+  "source": ".cache/reference/magnetic-astronauts.png",
+  "lettering": [
+    [
+      130,
+      120,
+      820,
+      540
+    ],
+    [
+      400,
+      0,
+      941,
+      800,
+      1
+    ]
+  ],
+  "grow": 10,
+  "note": "Görseldeki ölçeksiz dev Güneş silindi: Dünya yörüngesinden Güneş yarım derecelik bir disktir."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roma-modern-1",
+  "title": "Alternatif modern Roma: Kolezyum, tramvay, caddeler",
+  "source": ".cache/reference/roma/kolaj-1.png",
+  "crop": [
+    806,
+    2,
+    1197,
+    650
+  ],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.62
+}

@@ -1,0 +1,21 @@
+{
+  "enabled": false,
+  "timezone": "Europe/Istanbul",
+  "dailyCount": 4,
+  "slots": [
+    "09:00",
+    "12:00",
+    "16:00",
+    "20:00"
+  ],
+  "maxAttemptsPerSlot": 2,
+  "catchUpHours": 3,
+  "director": {
+    "provider": "none"
+  },
+  "storage": {
+    "videos": "release",
+    "maxVideoMegabytes": 95
+  },
+  "paidServices": false
+}

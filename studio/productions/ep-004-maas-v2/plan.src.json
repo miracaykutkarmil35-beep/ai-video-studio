@@ -1,0 +1,3998 @@
+{
+  "version": 1,
+  "standard": 2,
+  "id": "ep-004-maas-v2",
+  "series": {
+    "name": "YA ŞÖYLE OLSAYDI?",
+    "episode": 4
+  },
+  "topic": {
+    "id": "ozel-maas",
+    "category": "Ekonomi",
+    "question": "Herkes aynı maaşı alsaydı?"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 60,
+    "renderSegments": 4
+  },
+  "research": {
+    "notes": [
+      "Film bir düşünce deneyidir. Ekonomik sonuçların hiçbiri kesin diye söylenmez: sorular soru olarak, olasılıklar 'belki' ile verilir; her sahnede karşı yön de söylenir.",
+      "50.000 TL varsayımsal bir örnektir; gerçek bir ücret verisi değildir ve bildirim kartında 'varsayım' yazar.",
+      "Kesin olarak söylenen iki şey vardır: tıp eğitimi altı yıldır (Resmî Gazete'deki üniversite yönetmelikleri) ve maaş servet değildir (OECD: servet gelirden daha eşitsiz dağılır; en üst yüzde 10 servetin yüzde 52'sine sahip).",
+      "Abramitzky'nin kibbutz çalışması eşit paylaşımda en üretken üyelerin ayrılma eğilimini belgeler; bu, bir ülkenin tamamı için kanıt değildir ve filmde yalnızca sorunun dayanağıdır.",
+      "Uzmanlık eğitiminin dallara göre süresi doğrulanmadı; bu yüzden söylenmez.",
+      "Kaynaklar arama sonuçları üzerinden doğrulandı (30 Aralık 2026); sayfaların tamamı bu ortamdan açılıp okunamadı.",
+      "Bu, bölümün ikinci kurgusudur. İlki (ep-004-maas) birbirinden bağımsız 33 stok klipten kesilmişti ve kanal sahibi sahneleri kopuk buldu. Bu kurgu fotoğraftan canlandırmayla kuruldu; aralara yalnızca insan görünmeyen videolar kondu. Seslendirme ve metin aynıdır.",
+      "Fotoğraflar ve klipler Pixabay'den alınmıştır ve farklı ülkelerde çekilmiştir. Hiçbiri anlatılan kişileri ya da Türkiye'yi belgelemez; ekranda 'temsilî' yazar. Fotoğraflardaki kişiler tanınabilir; Pixabay model izni güvencesi vermez.",
+      "Seslendirme metni, kanal sahibinin ElevenLabs'te kaydettiği ve bu film için verdiği kayıtta söylenen metindir; kayıt yazıya dökülerek satır satır karşılaştırıldı. Ses hızlandırılmadı, yavaşlatılmadı."
+    ],
+    "sources": [
+      {
+        "id": "oecd-sag2024",
+        "title": "Society at a Glance 2024: Income and wealth inequalities",
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/publications/2024/06/society-at-a-glance-2024_08001b73/full-report/income-and-wealth-inequalities_7ac4178f.html",
+        "accessed": "2026-12-30",
+        "short": "OECD"
+      },
+      {
+        "id": "abramitzky-2008",
+        "title": "The Limits of Equality: Insights from the Israeli Kibbutz (Quarterly Journal of Economics 123(3), 1111-1159)",
+        "publisher": "Ran Abramitzky; Oxford University Press",
+        "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:123:y:2008:i:3:p:1111-1159.",
+        "accessed": "2026-12-30",
+        "short": "Abramitzky 2008"
+      },
+      {
+        "id": "smith-wn",
+        "title": "An Inquiry into the Nature and Causes of the Wealth of Nations, Book I, Chapter 10",
+        "publisher": "Adam Smith (1776); Econlib",
+        "url": "https://www.econlib.org/library/Smith/smWN.html?chapter_num=13",
+        "accessed": "2026-12-30",
+        "short": "Adam Smith"
+      },
+      {
+        "id": "rg-tip",
+        "title": "Tıp fakültesi eğitim-öğretim ve sınav yönetmelikleri",
+        "publisher": "T.C. Resmî Gazete",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2020/09/20200912-5.htm",
+        "accessed": "2026-12-30",
+        "short": "Resmî Gazete"
+      },
+      {
+        "id": "goel-2018",
+        "title": "What motivates medical students to select medical studies: a systematic literature review (BMC Medical Education 18:16)",
+        "publisher": "Goel, Angeli, Dhirar, Singla, Ruwaard",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772649",
+        "accessed": "2026-12-30",
+        "short": "Goel ve ark. 2018"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-med",
+        "text": "Türkiye'de tıp doktorluğu eğitimi altı yıldır (üniversite yönetmeliklerinde normal süre altı, azami süre dokuz yıl). Uzmanlık eğitimi bunun üzerine gelir; dallara göre süresi bu çalışmada doğrulanmadı, bu yüzden filmde yalnızca 'altı yıl' ve 'yıllarca nöbet' denir.",
+        "sourceIds": [
+          "rg-tip"
+        ]
+      },
+      {
+        "id": "f-wealth",
+        "text": "Servet, gelirden daha eşitsiz dağılır: OECD ülkeleri ortalamasında servet dağılımının en üst yüzde 10'undaki haneler toplam hane servetinin yüzde 52'sine sahiptir. Maaş bir gelir akımıdır; servet ise birikmiş varlıktır (konut, miras, birikim).",
+        "sourceIds": [
+          "oecd-sag2024"
+        ]
+      },
+      {
+        "id": "f-kibbutz",
+        "text": "Gelirin eşit paylaşıldığı İsrail kibbutzlarında ayrılma olasılığı en yüksek olanlar en üretken üyelerdi ('beyin göçü'); topluluğun serveti ayrılmayı azaltan bir etkendi.",
+        "sourceIds": [
+          "abramitzky-2008"
+        ]
+      },
+      {
+        "id": "f-smith",
+        "text": "Adam Smith'e göre ücretler işin kolaylığına ya da zorluğuna, temizliğine ya da kirliliğine göre değişir: zor, kirli ve riskli iş, çalışan bulabilmek için daha fazla ödemek zorundadır (bugünkü adıyla telafi edici ücret farkı).",
+        "sourceIds": [
+          "smith-wn"
+        ]
+      },
+      {
+        "id": "f-motive",
+        "text": "Tıp öğrencilerinin meslek seçimi üzerine sistematik derleme üç grup neden bulur: bilimsel (bilime ve tıbba ilgi), toplumsal (saygınlık, iş ve gelir güvencesi) ve insani (başkalarına yardım). Ağırlıkları ülkenin gelir düzeyine göre değişir.",
+        "sourceIds": [
+          "goel-2018"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "id": "i-relief",
+        "text": "Herkes aynı maaşı alsa, ay sonunu zor getiren ailelerin geliri artabilir ve ücret eşitsizliği azalabilirdi.",
+        "basis": "Tanım gereği ücret farkı kapanır; ailelerin 'nefes alması' varsayımdır ('belki')."
+      },
+      {
+        "id": "i-prices",
+        "text": "Fiyatların ve yaşam maliyetinin nasıl değişeceği bilinemez.",
+        "basis": "Film bir öngörüde bulunmaz; soruyu sorar ve cevabın belirsiz olduğunu söyler."
+      },
+      {
+        "id": "i-talent",
+        "text": "Uzun eğitim ve ağır sorumluluk isteyen meslekleri daha az kişi seçebilirdi.",
+        "basis": "f-kibbutz: eşit paylaşımda en üretken üyelerin ayrılma eğilimi belgelenmiştir. Bir ülkenin tamamına genellemek varsayımdır; anlatımda soru olarak sorulur ve 'belki' denir."
+      },
+      {
+        "id": "i-motive",
+        "text": "İnsanlar mesleklerini yalnızca para için seçmez.",
+        "basis": "f-motive: bilim merakı ve başkalarına yardım, gelir güvencesiyle birlikte sayılan nedenlerdir."
+      },
+      {
+        "id": "i-conditions",
+        "text": "Ağır ve tehlikeli işler için ücret yerine koşullar değişebilirdi: daha kısa mesai, daha güvenli iş, ek haklar.",
+        "basis": "f-smith: zor işin bir karşılığı olması gerekir. Karşılığın ücret dışı olabileceği bir olasılıktır ('belki')."
+      },
+      {
+        "id": "i-risk",
+        "text": "Risk alan girişimcilerin ve araştırmacıların bir kısmı vazgeçebilir, bir kısmı merakı için sürdürebilirdi.",
+        "basis": "Varsayım. Girişimcinin geliri maaş değil kâr ya da zarardır; bu ayrım ekranda yazılır. f-motive merak ve fayda gibi para dışı nedenleri destekler."
+      },
+      {
+        "id": "i-wealth",
+        "text": "Maaşları eşitlemek servet, mülkiyet ve miras farklarını kendiliğinden ortadan kaldırmaz.",
+        "basis": "f-wealth: maaş gelirdir, servet birikmiş varlıktır ve gelirden daha eşitsiz dağılır. Ev sahibi/kiracı ve miras örnekleri temsilîdir."
+      }
+    ]
+  },
+  "script": {
+    "logline": "Herkes aynı maaşı alsaydı? Bir cerrah, bir işçi ve bir yöneticiyle başlayan soru; eğitim, zor işler, girişim ve servet üzerinden aynı üç insana ve izleyiciye geri döner.",
+    "arc": "Yedi sahne, tek zaman çizelgesi. 1) Üç meslek ve aynı bildirim. 2) Ay sonu: kim nefes alırdı, fiyatlar ne olurdu? 3) Eğitim ve nöbet. 4) Zor işleri kim yapardı? 5) Girişim ve merak. 6) Maaş servet değildir. 7) Aynı üç yüz ve soru: adalet hangisi?"
+  },
+  "narration": {
+    "language": "tr",
+    "voice": "elevenlabs-atakan",
+    "recording": "studio/productions/ep-004-maas-v2/anlatim.mp3",
+    "direction": "Kalıcı anlatıcı: ElevenLabs'teki Atakan sesi; kayıt kanal sahibinden gelir ve olduğu gibi kullanılır. Tok, doğal, güven veren belgesel anlatımı. Sorular gerçekten soru gibi, varsayım cümleleri kesinlik tonu olmadan okunur; hiçbir görüş savunulmaz.",
+    "lines": [
+      {
+        "id": "n01",
+        "at": 0.5,
+        "scene": "s1-acilis",
+        "pages": [
+          "Bir cerrah,",
+          "bir inşaat işçisi",
+          "ve bir şirket yöneticisi."
+        ],
+        "emphasis": [
+          "cerrah,",
+          "işçisi",
+          "yöneticisi."
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n02",
+        "at": 0.5,
+        "scene": "s1-acilis",
+        "pages": [
+          "Üçü de aynı maaşı",
+          "alsaydı ne olurdu?"
+        ],
+        "emphasis": [
+          "aynı"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n03",
+        "at": 7.66,
+        "scene": "s2-esitlik",
+        "pages": [
+          "Ay sonunu zor getiren",
+          "aileler belki",
+          "nefes alırdı."
+        ],
+        "emphasis": [
+          "nefes"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-relief"
+        ]
+      },
+      {
+        "id": "n04",
+        "at": 7.66,
+        "scene": "s2-esitlik",
+        "pages": [
+          "Ama fiyatlar da",
+          "değişir miydi?"
+        ],
+        "emphasis": [
+          "fiyatlar"
+        ],
+        "claim": "question",
+        "basis": [
+          "i-prices"
+        ]
+      },
+      {
+        "id": "n05",
+        "at": 7.66,
+        "scene": "s2-esitlik",
+        "pages": [
+          "Bunu kimse bilemez."
+        ],
+        "emphasis": [
+          "bilemez."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-prices"
+        ]
+      },
+      {
+        "id": "n06",
+        "at": 14.56,
+        "scene": "s3-egitim",
+        "pages": [
+          "Bir hekim altı yıl okur,",
+          "yıllarca nöbet tutar."
+        ],
+        "emphasis": [
+          "altı"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-med"
+        ]
+      },
+      {
+        "id": "n07",
+        "at": 14.56,
+        "scene": "s3-egitim",
+        "pages": [
+          "Maaş aynı olsa",
+          "bu yolu daha az kişi mi",
+          "seçerdi?"
+        ],
+        "emphasis": [
+          "az"
+        ],
+        "claim": "question",
+        "basis": [
+          "i-talent",
+          "f-kibbutz"
+        ]
+      },
+      {
+        "id": "n08",
+        "at": 14.56,
+        "scene": "s3-egitim",
+        "pages": [
+          "Belki.",
+          "Ama insan mesleğini",
+          "yalnız para için seçmez."
+        ],
+        "emphasis": [
+          "Belki.",
+          "yalnız"
+        ],
+        "claim": "hypothesis",
+        "basis": [
+          "i-talent",
+          "i-motive",
+          "f-motive"
+        ]
+      },
+      {
+        "id": "n09",
+        "at": 24.92,
+        "scene": "s4-zor",
+        "pages": [
+          "Peki ağır ve tehlikeli",
+          "işleri kim yapardı?"
+        ],
+        "emphasis": [
+          "kim"
+        ],
+        "claim": "question",
+        "basis": [
+          "f-smith"
+        ]
+      },
+      {
+        "id": "n10",
+        "at": 24.92,
+        "scene": "s4-zor",
+        "pages": [
+          "Belki para yerine",
+          "koşullar değişirdi:"
+        ],
+        "emphasis": [
+          "koşullar"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-conditions"
+        ]
+      },
+      {
+        "id": "n11",
+        "at": 24.92,
+        "scene": "s4-zor",
+        "pages": [
+          "daha kısa mesai,",
+          "daha güvenli iş."
+        ],
+        "emphasis": [
+          "kısa",
+          "güvenli"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-conditions"
+        ]
+      },
+      {
+        "id": "n12",
+        "at": 32.9,
+        "scene": "s5-girisim",
+        "pages": [
+          "Risk alıp iş kuranlar,",
+          "yıllarını bir buluşa",
+          "verenler ne yapardı?"
+        ],
+        "emphasis": [
+          "Risk",
+          "buluşa"
+        ],
+        "claim": "question",
+        "basis": [
+          "i-risk"
+        ]
+      },
+      {
+        "id": "n13",
+        "at": 32.9,
+        "scene": "s5-girisim",
+        "pages": [
+          "Kimi vazgeçerdi."
+        ],
+        "emphasis": [
+          "vazgeçerdi."
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-risk"
+        ]
+      },
+      {
+        "id": "n14",
+        "at": 32.9,
+        "scene": "s5-girisim",
+        "pages": [
+          "Kimi merakı için",
+          "sürdürürdü."
+        ],
+        "emphasis": [
+          "merakı"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-risk",
+          "f-motive"
+        ]
+      },
+      {
+        "id": "n15",
+        "at": 40.72,
+        "scene": "s6-servet",
+        "pages": [
+          "Üstelik maaş,",
+          "servet değildir."
+        ],
+        "emphasis": [
+          "servet"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-wealth"
+        ]
+      },
+      {
+        "id": "n16",
+        "at": 40.72,
+        "scene": "s6-servet",
+        "pages": [
+          "Biri kendi evinde oturur,",
+          "öbürü kira öder."
+        ],
+        "emphasis": [
+          "kira"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-wealth"
+        ]
+      },
+      {
+        "id": "n17",
+        "at": 40.72,
+        "scene": "s6-servet",
+        "pages": [
+          "Birine miras kalır,",
+          "öbürüne kalmaz."
+        ],
+        "emphasis": [
+          "miras"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-wealth"
+        ]
+      },
+      {
+        "id": "n18",
+        "at": 40.72,
+        "scene": "s6-servet",
+        "pages": [
+          "Maaşı eşitlemek",
+          "bu farkı silmez."
+        ],
+        "emphasis": [
+          "silmez."
+        ],
+        "claim": "hypothesis",
+        "basis": [
+          "i-wealth",
+          "f-wealth"
+        ]
+      },
+      {
+        "id": "n19",
+        "at": 50.78,
+        "scene": "s7-final",
+        "pages": [
+          "Adalet, herkesin",
+          "aynı parayı",
+          "kazanması mı?"
+        ],
+        "emphasis": [
+          "Adalet,",
+          "aynı"
+        ],
+        "claim": "question",
+        "basis": []
+      },
+      {
+        "id": "n20",
+        "at": 50.78,
+        "scene": "s7-final",
+        "pages": [
+          "Yoksa herkesin",
+          "emeğinin ve sorumluluğunun",
+          "karşılığını alması mı?"
+        ],
+        "emphasis": [
+          "karşılığını"
+        ],
+        "claim": "question",
+        "basis": []
+      }
+    ]
+  },
+  "visualBible": {
+    "realism": "Filmin iskeleti gerçek fotoğraflardır; her biri derinlik haritasıyla hareket ettirilir. Bu video değil, canlandırmadır ve ekranda öyle yazar. Aralarda, hareketin anlam kattığı yerlerde insan görünmeyen gerçek stok videolar vardır (sofra, saat, şantiye, mikroskop, evler); onlar da 'stok video · temsilî' diye etiketlenir. Yapay zekâ ile üretilmiş görüntü yoktur.",
+    "cinematography": "Her görüntü ağır bir yaklaşma ya da geri çekilmeyle gelir ve bir sonrakine yumuşakça çözülür; sert kesme yoktur. Film, açıldığı üç insanla kapanır: aynı üç fotoğraf, bu kez yüzlere yakın.",
+    "lens": "Yakın planlarda sığ alan derinliği; geniş planlarda her şey net.",
+    "lighting": "Fotoğrafların kendi ışığı; hepsinin üzerinde aynı sıcak, ince pus ve aynı ışık tozu.",
+    "grade": "Tek renk düzeni: hafif kontrast, biraz kısılmış doygunluk, sıcak pus. Fotoğraf ve video aynı ayardan geçer. Vurgu rengi serinin amber tonudur.",
+    "grain": 0.22,
+    "vignette": 0.42,
+    "atmosphere": "Meraklı, dengeli ve sakin; taraf tutmayan bir soru.",
+    "motionLanguage": "Çözülme = yeni bir düşünce. Bölünmüş ekran = aynı para, farklı hayatlar. Baştaki yüzlere dönüş = soru izleyiciye dönüyor.",
+    "palette": {
+      "night": "#050B1A",
+      "ice": "#EEF3FB",
+      "muted": "#8FA3BF",
+      "accent": "#F5C26B",
+      "accentDeep": "#E08A3C",
+      "cool": "#8EC5FF"
+    },
+    "typography": {
+      "family": "Inter Variable (SIL OFL), depoda gömülü",
+      "rules": [
+        "Başlıklar 740-760 ağırlık, sıkı harf aralığı; etiketler büyük harf, geniş harf aralığı.",
+        "Her yazı Reels güvenli alanının içinde: üstte 270, altta 672, yanlarda 90 piksel boşluk.",
+        "Ekrandaki her sayı kaynağıyla aynı anda görünür.",
+        "Altyazı en çok iki satır; sığmazsa punto küçülür, taşmaz."
+      ]
+    },
+    "characters": [
+      {
+        "id": "people",
+        "design": "Fotoğraflardaki gerçek insanlar: bir cerrah, iki inşaat işçisi, bir yönetici; öğrenciler, bir sağlık çalışanı, bir hekim, bir kaynakçı, bir üretim işçisi, bir terzi, bir araştırmacı. İlk üçü filmin sonunda yeniden görünür. Kimse adıyla anılmaz; kimse yoksul, zengin, haklı ya da haksız diye gösterilmez."
+      }
+    ],
+    "locations": [
+      {
+        "id": "work",
+        "name": "İş yerleri",
+        "properties": "Ameliyathane, şantiye, ofis, kütüphane, hastane, atölye, fabrika, laboratuvar."
+      },
+      {
+        "id": "home",
+        "name": "Ev ve sokak",
+        "properties": "Masa başında hesap, sofra, müstakil ev, toplu konut, cadde. Fotoğraflar ve klipler farklı ülkelerde çekilmiştir; film bir ülkeyi göstermeyi amaçlamaz."
+      }
+    ],
+    "rules": [
+      "Fotoğraftan canlandırma 'canlandırma', stok video 'stok video' diye etiketlenir; ikisi de 'temsilî'dir ve belgesel kanıtı gibi sunulmaz.",
+      "Videolarda insan yoktur; insanlar yalnızca fotoğraflardadır.",
+      "Telefon bildirimi gerçek bir bankayı taklit etmez; 50.000 TL'nin varsayım olduğu kartta yazar.",
+      "Ekonomik sonuçlar kesinlik diliyle söylenmez: sorular soru olarak, olasılıklar 'belki' ile verilir.",
+      "Hiçbir görüş savunulmaz; her sahnede iki yön birlikte gösterilir.",
+      "Görüntüler arasında sert kesme yoktur; kliplerin hızı değiştirilmez."
+    ],
+    "consistency": "Görüntüler farklı fotoğrafçılardan gelir. Tek renk düzeni, aynı pus ve ışık tozu, aynı ağır kamera, yumuşak çözülmeler, tek parça müzik ve baştaki üç insana dönüş bunları tek filmde tutar. Üretken video ya da görsel modeli kullanılmadı."
+  },
+  "world": {
+    "stage": "none",
+    "ringSeed": "roma",
+    "camera": {
+      "takes": [
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 0,
+              "lat": 41.9,
+              "lon": 12.5,
+              "alt": 3,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": 0
+              },
+              "fov": 40
+            }
+          ]
+        }
+      ]
+    },
+    "tracks": {
+      "sunLat": [
+        [
+          0,
+          10
+        ]
+      ],
+      "sunLon": [
+        [
+          0,
+          40
+        ]
+      ],
+      "ringInner": [
+        [
+          0,
+          1.25
+        ]
+      ],
+      "ringOuter": [
+        [
+          0,
+          2.35
+        ]
+      ],
+      "ringOpacity": [
+        [
+          0,
+          0
+        ]
+      ],
+      "skin": [
+        [
+          0,
+          0
+        ]
+      ],
+      "air": [
+        [
+          0,
+          1
+        ]
+      ],
+      "scaleHeight": [
+        [
+          0,
+          0.003
+        ]
+      ],
+      "exposure": [
+        [
+          0,
+          0.6
+        ]
+      ],
+      "nightLights": [
+        [
+          0,
+          1
+        ]
+      ],
+      "clouds": [
+        [
+          0,
+          1
+        ]
+      ],
+      "stars": [
+        [
+          0,
+          1
+        ]
+      ],
+      "warmth": [
+        [
+          0,
+          0
+        ]
+      ],
+      "contrast": [
+        [
+          0,
+          1
+        ]
+      ],
+      "saturation": [
+        [
+          0,
+          1
+        ]
+      ],
+      "moonLat": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonLon": [
+        [
+          0,
+          0
+        ]
+      ],
+      "moonDistance": [
+        [
+          0,
+          60
+        ]
+      ],
+      "moonRadius": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1-acilis",
+      "from": 0,
+      "to": 7.51,
+      "role": "hook",
+      "title": "Üç meslek, tek maaş",
+      "purpose": "Soruyu üç insanla sormak; sonra üçüne de aynı bildirim.",
+      "shot": "Ameliyatta bir cerrah; yüksekte çalışan iki işçi; masasında bir yönetici. Sonra elde bir telefon ve üç ayrı kişiye aynı maaş bildirimi.",
+      "motion": "Her fotoğrafta ağır yaklaşma; biri ötekine yumuşakça çözülür. Bildirim kartları filmin çizdiği katmandır.",
+      "transitionIn": {
+        "type": "opening",
+        "motivation": "Film logosuz, doğrudan ameliyathanede başlar."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s2-esitlik",
+      "from": 7.51,
+      "to": 14.36,
+      "role": "premise",
+      "title": "Ay sonu",
+      "purpose": "Dar gelirli bir aile için ne değişebileceğini ve neyin belirsiz kaldığını göstermek.",
+      "shot": "Kâğıtta hesap yapan bir el ve hesap makinesi; sonra tepeden bir sofra (video).",
+      "motion": "Hesaba ağır yaklaşma; sofranın üstünde yavaş kamera.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Telefonun ekranından masadaki hesaba.",
+        "sound": "lCut"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s3-egitim",
+      "from": 14.36,
+      "to": 24.72,
+      "role": "explanation",
+      "title": "Eğitim ve sorumluluk",
+      "purpose": "Uzun eğitimi ve nöbeti göstermek; para dışı nedenleri de söylemek.",
+      "shot": "Kütüphanede çalışan öğrenciler; duvar saati (video); hastane koridorunda yere oturmuş, yorgun bir sağlık çalışanı; görüntüye bakan bir hekim.",
+      "motion": "Kütüphaneden ağır geri çekilme; koridorda uzun, ağır yaklaşma.",
+      "transitionIn": {
+        "type": "matchCut",
+        "motivation": "Sofradan çalışma masalarına.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s4-zor",
+      "from": 24.72,
+      "to": 32.8,
+      "role": "consequences",
+      "title": "Zor işleri kim yapar?",
+      "purpose": "Ağır ve tehlikeli işleri ve ücret dışı seçenekleri göstermek.",
+      "shot": "Tepeden bir şantiye ve kule vinç (video); kaynak yapan bir işçi; koruyucu gözlükle çalışan bir üretim işçisi.",
+      "motion": "Şantiyenin üstünde süzülme; kıvılcıma ağır yaklaşma.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "'Peki' sözüyle hastaneden şantiyeye.",
+        "sound": "jCut"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s5-girisim",
+      "from": 32.8,
+      "to": 40.57,
+      "role": "consequences",
+      "title": "Girişim ve merak",
+      "purpose": "Risk alanların ve araştırmacıların motivasyonunu iki yönüyle göstermek.",
+      "shot": "Sokakta dikiş makinesinin başında bir terzi; laboratuvarda bir araştırmacı; mikroskop altında bir numune (video).",
+      "motion": "Terziye ve araştırmacıya ağır yaklaşma; mikroskopta makro.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "Fabrikadan tek kişilik işe."
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s6-servet",
+      "from": 40.57,
+      "to": 50.7,
+      "role": "insight",
+      "title": "Maaş servet değildir",
+      "purpose": "Maaş eşitliğinin servet ve mülkiyet farkını silmediğini göstermek.",
+      "shot": "Deri bir cüzdan; müstakil bir ev (video); toplu konut blokları (video); eski anahtarlar; sonra üstte ev, altta bloklar ve ikisine aynı bildirim.",
+      "motion": "Paralel kurgu: 'biri' ve 'öbürü' sözlerinde karşılıklı çözülmeler.",
+      "transitionIn": {
+        "type": "light",
+        "motivation": "'Üstelik' sözüyle laboratuvardan cüzdana.",
+        "sound": "bridge"
+      },
+      "medium": "plate25d"
+    },
+    {
+      "id": "s7-final",
+      "from": 50.7,
+      "to": 60,
+      "role": "question",
+      "title": "Adalet hangisi?",
+      "purpose": "Baştaki üç insana dönmek ve soruyu izleyiciye bırakmak.",
+      "shot": "Cerrah, işçiler ve yönetici, bu kez yakından; sonra bir caddede kalabalık.",
+      "motion": "Aynı üç fotoğraf, yüzlere yaklaşmış; müzik çekilir.",
+      "transitionIn": {
+        "type": "matchCut",
+        "motivation": "Filmin ilk üç görüntüsüne geri dönüş.",
+        "sound": "lCut"
+      },
+      "medium": "plate25d"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "plate",
+      "from": 0,
+      "to": 2.08,
+      "image": "studio/plates/maas-cerrah.jpg",
+      "depth": "studio/plates/maas-cerrah-depth.png",
+      "opacity": [
+        [
+          0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          0,
+          1.04
+        ],
+        [
+          2.08,
+          1.14
+        ]
+      ],
+      "panX": [
+        [
+          0,
+          0.0
+        ],
+        [
+          2.08,
+          -0.02
+        ]
+      ],
+      "panY": [
+        [
+          0,
+          0.0
+        ],
+        [
+          2.08,
+          -0.03
+        ]
+      ],
+      "dolly": [
+        [
+          0,
+          0.0
+        ],
+        [
+          2.08,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.42,
+        0.33
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          0,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          0,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0.15,
+      "focus": [
+        [
+          0,
+          0.42
+        ],
+        [
+          2.08,
+          0.33
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 1.23,
+      "to": 3.44,
+      "image": "studio/plates/maas-isci.jpg",
+      "depth": "studio/plates/maas-isci-depth.png",
+      "opacity": [
+        [
+          1.23,
+          0
+        ],
+        [
+          1.73,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          1.23,
+          1.12
+        ],
+        [
+          3.44,
+          1.04
+        ]
+      ],
+      "panX": [
+        [
+          1.23,
+          0.01
+        ],
+        [
+          3.44,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          1.23,
+          -0.02
+        ],
+        [
+          3.44,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          1.23,
+          0.08
+        ],
+        [
+          3.44,
+          0.0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.45
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          1.23,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          1.23,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          1.23,
+          0.5
+        ],
+        [
+          3.44,
+          0.5
+        ]
+      ],
+      "skyFlow": 0.4,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 2.59,
+      "to": 5.31,
+      "image": "studio/plates/maas-yonetici.jpg",
+      "depth": "studio/plates/maas-yonetici-depth.png",
+      "opacity": [
+        [
+          2.59,
+          0
+        ],
+        [
+          3.09,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          2.59,
+          1.04
+        ],
+        [
+          5.31,
+          1.13
+        ]
+      ],
+      "panX": [
+        [
+          2.59,
+          -0.01
+        ],
+        [
+          5.31,
+          0.0
+        ]
+      ],
+      "panY": [
+        [
+          2.59,
+          0.0
+        ],
+        [
+          5.31,
+          -0.03
+        ]
+      ],
+      "dolly": [
+        [
+          2.59,
+          0.0
+        ],
+        [
+          5.31,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.42
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          2.59,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          2.59,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          2.59,
+          0.5
+        ],
+        [
+          5.31,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 4.36,
+      "to": 8.21,
+      "image": "studio/plates/maas-telefon.jpg",
+      "depth": "studio/plates/maas-telefon-depth.png",
+      "opacity": [
+        [
+          4.36,
+          0
+        ],
+        [
+          4.96,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          4.36,
+          1.02
+        ],
+        [
+          8.21,
+          1.1
+        ]
+      ],
+      "panX": [
+        [
+          4.36,
+          0.0
+        ],
+        [
+          8.21,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          4.36,
+          0.02
+        ],
+        [
+          8.21,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          4.36,
+          0.0
+        ],
+        [
+          8.21,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.55,
+        0.45
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          4.36,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          4.36,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0.2,
+      "focus": [
+        [
+          4.36,
+          0.55
+        ],
+        [
+          8.21,
+          0.45
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 7.16,
+      "to": 11.27,
+      "image": "studio/plates/maas-butce.jpg",
+      "depth": "studio/plates/maas-butce-depth.png",
+      "opacity": [
+        [
+          7.16,
+          0
+        ],
+        [
+          7.86,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          7.16,
+          1.4
+        ],
+        [
+          11.27,
+          1.52
+        ]
+      ],
+      "panX": [
+        [
+          7.16,
+          0.03
+        ],
+        [
+          11.27,
+          0.05
+        ]
+      ],
+      "panY": [
+        [
+          7.16,
+          0.13
+        ],
+        [
+          11.27,
+          0.12
+        ]
+      ],
+      "dolly": [
+        [
+          7.16,
+          0.0
+        ],
+        [
+          11.27,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.6,
+        0.6
+      ],
+      "parallax": 0.012,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          7.16,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          7.16,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          7.16,
+          0.5
+        ],
+        [
+          11.27,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 10.32,
+      "to": 15.4,
+      "file": "studio/clips/maas-v2-sofra.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          10.32,
+          0
+        ],
+        [
+          10.92,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          10.32,
+          1.0
+        ],
+        [
+          15.4,
+          1.06
+        ]
+      ],
+      "x": [
+        [
+          10.32,
+          0
+        ]
+      ],
+      "y": [
+        [
+          10.32,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 14.06,
+      "to": 16.65,
+      "image": "studio/plates/maas-kutuphane.jpg",
+      "depth": "studio/plates/maas-kutuphane-depth.png",
+      "opacity": [
+        [
+          14.06,
+          0
+        ],
+        [
+          14.66,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          14.06,
+          1.14
+        ],
+        [
+          16.65,
+          1.05
+        ]
+      ],
+      "panX": [
+        [
+          14.06,
+          0.02
+        ],
+        [
+          16.65,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          14.06,
+          0.02
+        ],
+        [
+          16.65,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          14.06,
+          0.08
+        ],
+        [
+          16.65,
+          0.0
+        ]
+      ],
+      "heading": [
+        0.6,
+        0.5
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          14.06,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          14.06,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          14.06,
+          0.5
+        ],
+        [
+          16.65,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 15.8,
+      "to": 18.35,
+      "file": "studio/clips/maas-v2-saat.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          15.8,
+          0
+        ],
+        [
+          16.3,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          15.8,
+          1.0
+        ],
+        [
+          18.35,
+          1.05
+        ]
+      ],
+      "x": [
+        [
+          15.8,
+          0
+        ]
+      ],
+      "y": [
+        [
+          15.8,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 17.3,
+      "to": 22.4,
+      "image": "studio/plates/maas-nobet.jpg",
+      "depth": "studio/plates/maas-nobet-depth.png",
+      "opacity": [
+        [
+          17.3,
+          0
+        ],
+        [
+          18.0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          17.3,
+          1.03
+        ],
+        [
+          22.4,
+          1.2
+        ]
+      ],
+      "panX": [
+        [
+          17.3,
+          0.0
+        ],
+        [
+          22.4,
+          0.03
+        ]
+      ],
+      "panY": [
+        [
+          17.3,
+          0.0
+        ],
+        [
+          22.4,
+          0.07
+        ]
+      ],
+      "dolly": [
+        [
+          17.3,
+          0.0
+        ],
+        [
+          22.4,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.6,
+        0.72
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          17.3,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          17.3,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          17.3,
+          0.5
+        ],
+        [
+          22.4,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 21.35,
+      "to": 25.37,
+      "image": "studio/plates/maas-hekim.jpg",
+      "depth": "studio/plates/maas-hekim-depth.png",
+      "opacity": [
+        [
+          21.35,
+          0
+        ],
+        [
+          22.05,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          21.35,
+          1.04
+        ],
+        [
+          25.37,
+          1.14
+        ]
+      ],
+      "panX": [
+        [
+          21.35,
+          -0.01
+        ],
+        [
+          25.37,
+          0.02
+        ]
+      ],
+      "panY": [
+        [
+          21.35,
+          0.0
+        ],
+        [
+          25.37,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          21.35,
+          0.0
+        ],
+        [
+          25.37,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.6,
+        0.5
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          21.35,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          21.35,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          21.35,
+          0.5
+        ],
+        [
+          25.37,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 24.42,
+      "to": 28.39,
+      "file": "studio/clips/maas-v2-vinc.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          24.42,
+          0
+        ],
+        [
+          25.02,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          24.42,
+          1.06
+        ],
+        [
+          28.39,
+          1.0
+        ]
+      ],
+      "x": [
+        [
+          24.42,
+          0
+        ]
+      ],
+      "y": [
+        [
+          24.42,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 27.34,
+      "to": 31.3,
+      "image": "studio/plates/maas-kaynak.jpg",
+      "depth": "studio/plates/maas-kaynak-depth.png",
+      "opacity": [
+        [
+          27.34,
+          0
+        ],
+        [
+          28.04,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          27.34,
+          1.04
+        ],
+        [
+          31.3,
+          1.15
+        ]
+      ],
+      "panX": [
+        [
+          27.34,
+          0.0
+        ],
+        [
+          31.3,
+          0.03
+        ]
+      ],
+      "panY": [
+        [
+          27.34,
+          0.0
+        ],
+        [
+          31.3,
+          0.04
+        ]
+      ],
+      "dolly": [
+        [
+          27.34,
+          0.0
+        ],
+        [
+          31.3,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.7,
+        0.7
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          27.34,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          27.34,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          27.34,
+          0.5
+        ],
+        [
+          31.3,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 30.35,
+      "to": 33.5,
+      "image": "studio/plates/maas-guvenli.jpg",
+      "depth": "studio/plates/maas-guvenli-depth.png",
+      "opacity": [
+        [
+          30.35,
+          0
+        ],
+        [
+          30.95,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          30.35,
+          1.05
+        ],
+        [
+          33.5,
+          1.14
+        ]
+      ],
+      "panX": [
+        [
+          30.35,
+          0.01
+        ],
+        [
+          33.5,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          30.35,
+          0.0
+        ],
+        [
+          33.5,
+          -0.03
+        ]
+      ],
+      "dolly": [
+        [
+          30.35,
+          0.0
+        ],
+        [
+          33.5,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.45,
+        0.3
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          30.35,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          30.35,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          30.35,
+          0.5
+        ],
+        [
+          33.5,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 32.45,
+      "to": 34.94,
+      "image": "studio/plates/maas-terzi.jpg",
+      "depth": "studio/plates/maas-terzi-depth.png",
+      "opacity": [
+        [
+          32.45,
+          0
+        ],
+        [
+          33.15,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          32.45,
+          1.03
+        ],
+        [
+          34.94,
+          1.13
+        ]
+      ],
+      "panX": [
+        [
+          32.45,
+          -0.01
+        ],
+        [
+          34.94,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          32.45,
+          0.02
+        ],
+        [
+          34.94,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          32.45,
+          0.0
+        ],
+        [
+          34.94,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.3
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          32.45,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          32.45,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          32.45,
+          0.5
+        ],
+        [
+          34.94,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 33.89,
+      "to": 38.75,
+      "image": "studio/plates/maas-bilim.jpg",
+      "depth": "studio/plates/maas-bilim-depth.png",
+      "opacity": [
+        [
+          33.89,
+          0
+        ],
+        [
+          34.59,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          33.89,
+          1.04
+        ],
+        [
+          38.75,
+          1.15
+        ]
+      ],
+      "panX": [
+        [
+          33.89,
+          0.01
+        ],
+        [
+          38.75,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          33.89,
+          0.0
+        ],
+        [
+          38.75,
+          -0.03
+        ]
+      ],
+      "dolly": [
+        [
+          33.89,
+          0.0
+        ],
+        [
+          38.75,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.45,
+        0.3
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          33.89,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          33.89,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          33.89,
+          0.5
+        ],
+        [
+          38.75,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 37.7,
+      "to": 41.27,
+      "file": "studio/clips/maas-v2-mikroskop.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          37.7,
+          0
+        ],
+        [
+          38.4,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          37.7,
+          1.0
+        ],
+        [
+          41.27,
+          1.06
+        ]
+      ],
+      "x": [
+        [
+          37.7,
+          0
+        ]
+      ],
+      "y": [
+        [
+          37.7,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 40.22,
+      "to": 43.47,
+      "image": "studio/plates/maas-cuzdan.jpg",
+      "depth": "studio/plates/maas-cuzdan-depth.png",
+      "opacity": [
+        [
+          40.22,
+          0
+        ],
+        [
+          40.92,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          40.22,
+          1.14
+        ],
+        [
+          43.47,
+          1.05
+        ]
+      ],
+      "panX": [
+        [
+          40.22,
+          -0.01
+        ],
+        [
+          43.47,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          40.22,
+          0.02
+        ],
+        [
+          43.47,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          40.22,
+          0.08
+        ],
+        [
+          43.47,
+          0.0
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.55
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          40.22,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          40.22,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          40.22,
+          0.5
+        ],
+        [
+          43.47,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 42.52,
+      "to": 45.4,
+      "file": "studio/clips/maas-v2-ev.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          42.52,
+          0
+        ],
+        [
+          43.12,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          42.52,
+          1.0
+        ],
+        [
+          45.4,
+          1.06
+        ]
+      ],
+      "x": [
+        [
+          42.52,
+          0
+        ]
+      ],
+      "y": [
+        [
+          42.52,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 44.09,
+      "to": 46.36,
+      "file": "studio/clips/maas-v2-bloklar.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          44.09,
+          0
+        ],
+        [
+          44.59,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          44.09,
+          1.04
+        ],
+        [
+          46.36,
+          1.0
+        ]
+      ],
+      "x": [
+        [
+          44.09,
+          0
+        ]
+      ],
+      "y": [
+        [
+          44.09,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 45.41,
+      "to": 48.78,
+      "image": "studio/plates/maas-anahtar.jpg",
+      "depth": "studio/plates/maas-anahtar-depth.png",
+      "opacity": [
+        [
+          45.41,
+          0
+        ],
+        [
+          46.01,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          45.41,
+          1.04
+        ],
+        [
+          48.78,
+          1.15
+        ]
+      ],
+      "panX": [
+        [
+          45.41,
+          0.0
+        ],
+        [
+          48.78,
+          0.0
+        ]
+      ],
+      "panY": [
+        [
+          45.41,
+          -0.02
+        ],
+        [
+          48.78,
+          0.03
+        ]
+      ],
+      "dolly": [
+        [
+          45.41,
+          0.0
+        ],
+        [
+          48.78,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.6
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          45.41,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          45.41,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          45.41,
+          0.5
+        ],
+        [
+          48.78,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "clip",
+      "from": 47.83,
+      "to": 51.35,
+      "file": "studio/clips/maas-v2-ikili.mp4",
+      "startAt": 0,
+      "opacity": [
+        [
+          47.83,
+          0
+        ],
+        [
+          48.43,
+          1
+        ]
+      ],
+      "scale": [
+        [
+          47.83,
+          1
+        ],
+        [
+          51.35,
+          1
+        ]
+      ],
+      "x": [
+        [
+          47.83,
+          0
+        ]
+      ],
+      "y": [
+        [
+          47.83,
+          0
+        ]
+      ],
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 50.4,
+      "to": 52.65,
+      "image": "studio/plates/maas-cerrah-yakin.jpg",
+      "depth": "studio/plates/maas-cerrah-yakin-depth.png",
+      "opacity": [
+        [
+          50.4,
+          0
+        ],
+        [
+          51.0,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          50.4,
+          1.04
+        ],
+        [
+          52.65,
+          1.12
+        ]
+      ],
+      "panX": [
+        [
+          50.4,
+          0.0
+        ],
+        [
+          52.65,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          50.4,
+          0.0
+        ],
+        [
+          52.65,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          50.4,
+          0.0
+        ],
+        [
+          52.65,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.45
+      ],
+      "parallax": 0.03,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          50.4,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          50.4,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          50.4,
+          0.5
+        ],
+        [
+          52.65,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 51.7,
+      "to": 54.38,
+      "image": "studio/plates/maas-isci-yakin.jpg",
+      "depth": "studio/plates/maas-isci-yakin-depth.png",
+      "opacity": [
+        [
+          51.7,
+          0
+        ],
+        [
+          52.3,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          51.7,
+          1.04
+        ],
+        [
+          54.38,
+          1.12
+        ]
+      ],
+      "panX": [
+        [
+          51.7,
+          0.01
+        ],
+        [
+          54.38,
+          -0.01
+        ]
+      ],
+      "panY": [
+        [
+          51.7,
+          0.0
+        ],
+        [
+          54.38,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          51.7,
+          0.0
+        ],
+        [
+          54.38,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.35
+      ],
+      "parallax": 0.03,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          51.7,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          51.7,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          51.7,
+          0.5
+        ],
+        [
+          54.38,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 53.43,
+      "to": 58.05,
+      "image": "studio/plates/maas-yonetici-yakin.jpg",
+      "depth": "studio/plates/maas-yonetici-yakin-depth.png",
+      "opacity": [
+        [
+          53.43,
+          0
+        ],
+        [
+          54.03,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          53.43,
+          1.03
+        ],
+        [
+          58.05,
+          1.14
+        ]
+      ],
+      "panX": [
+        [
+          53.43,
+          -0.01
+        ],
+        [
+          58.05,
+          0.01
+        ]
+      ],
+      "panY": [
+        [
+          53.43,
+          0.0
+        ],
+        [
+          58.05,
+          -0.02
+        ]
+      ],
+      "dolly": [
+        [
+          53.43,
+          0.0
+        ],
+        [
+          58.05,
+          0.08
+        ]
+      ],
+      "heading": [
+        0.5,
+        0.42
+      ],
+      "parallax": 0.03,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          53.43,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          53.43,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          53.43,
+          0.5
+        ],
+        [
+          58.05,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "plate",
+      "from": 56.8,
+      "to": 60,
+      "image": "studio/plates/maas-kalabalik.jpg",
+      "depth": "studio/plates/maas-kalabalik-depth.png",
+      "opacity": [
+        [
+          56.8,
+          0
+        ],
+        [
+          57.7,
+          1
+        ]
+      ],
+      "zoom": [
+        [
+          56.8,
+          1.14
+        ],
+        [
+          60,
+          1.04
+        ]
+      ],
+      "panX": [
+        [
+          56.8,
+          0.0
+        ],
+        [
+          60,
+          0.0
+        ]
+      ],
+      "panY": [
+        [
+          56.8,
+          0.03
+        ],
+        [
+          60,
+          0.0
+        ]
+      ],
+      "dolly": [
+        [
+          56.8,
+          0.08
+        ],
+        [
+          60,
+          0.0
+        ]
+      ],
+      "heading": [
+        0.45,
+        0.6
+      ],
+      "parallax": 0.04,
+      "depthMode": "march",
+      "handheld": 0.3,
+      "haze": [
+        [
+          56.8,
+          0.07
+        ]
+      ],
+      "hazeColor": "#e2cfb0",
+      "rays": [
+        [
+          56.8,
+          0
+        ]
+      ],
+      "raysFrom": -0.6,
+      "flutter": 0,
+      "blur": 0,
+      "focus": [
+        [
+          56.8,
+          0.5
+        ],
+        [
+          60,
+          0.5
+        ]
+      ],
+      "skyFlow": 0,
+      "twinkle": 0,
+      "water": 0,
+      "waterFrom": 0,
+      "brightness": 1.0,
+      "contrast": 1.05,
+      "saturation": 0.92
+    },
+    {
+      "type": "provenance",
+      "from": 0.9,
+      "to": 10.62,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 10.62,
+      "to": 14.36,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 14.36,
+      "to": 16.05,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 16.05,
+      "to": 17.65,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 17.65,
+      "to": 24.72,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 24.72,
+      "to": 27.69,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 27.69,
+      "to": 38.05,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 38.05,
+      "to": 40.57,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 40.57,
+      "to": 42.82,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 42.82,
+      "to": 45.71,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 45.71,
+      "to": 48.13,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 48.13,
+      "to": 50.7,
+      "kind": "real",
+      "text": "stok video · temsilî"
+    },
+    {
+      "type": "provenance",
+      "from": 50.7,
+      "to": 57.0,
+      "kind": "generated",
+      "text": "fotoğraftan canlandırma · temsilî"
+    },
+    {
+      "type": "motes",
+      "from": 0,
+      "to": 57.7,
+      "count": 40,
+      "seed": "maas",
+      "opacity": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          0.4
+        ],
+        [
+          56.8,
+          0.4
+        ],
+        [
+          57.7,
+          0
+        ]
+      ],
+      "color": "#ffe6ba",
+      "drift": [
+        8,
+        -6
+      ]
+    },
+    {
+      "type": "hookTitle",
+      "from": 0.25,
+      "to": 3.09,
+      "lines": [
+        "Bölüm 04",
+        "Ekonomi"
+      ],
+      "emphasis": "Ekonomi",
+      "y": 392
+    },
+    {
+      "type": "notice",
+      "from": 5.31,
+      "to": 7.36,
+      "y": 385,
+      "title": "Cerrah · maaş ödemesi",
+      "app": "Banka · varsayım",
+      "body": "Hesabınıza 50.000 TL yatırıldı.",
+      "when": "şimdi",
+      "x": 90,
+      "width": 900,
+      "size": 0.8
+    },
+    {
+      "type": "notice",
+      "from": 5.43,
+      "to": 7.36,
+      "y": 560,
+      "title": "İnşaat işçisi · maaş ödemesi",
+      "app": "Banka · varsayım",
+      "body": "Hesabınıza 50.000 TL yatırıldı.",
+      "when": "şimdi",
+      "x": 90,
+      "width": 900,
+      "size": 0.8
+    },
+    {
+      "type": "notice",
+      "from": 5.55,
+      "to": 7.36,
+      "y": 735,
+      "title": "Yönetici · maaş ödemesi",
+      "app": "Banka · varsayım",
+      "body": "Hesabınıza 50.000 TL yatırıldı.",
+      "when": "şimdi",
+      "x": 90,
+      "width": 900,
+      "size": 0.8
+    },
+    {
+      "type": "locationTag",
+      "from": "@n06+0.1",
+      "to": "@n06:yıllarca-0.25",
+      "title": "TIP FAKÜLTESİ",
+      "detail": "ALTI YIL",
+      "detailSize": 34,
+      "backing": true,
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": "@n11+0.25",
+      "to": "@n11.end+0.2",
+      "title": "PARA YERİNE KOŞULLAR",
+      "detail": "KISA MESAİ · GÜVENLİ İŞ · EK HAKLAR",
+      "detailSize": 36,
+      "backing": true,
+      "y": 452
+    },
+    {
+      "type": "locationTag",
+      "from": "@n12+0.2",
+      "to": "@n12:verenler",
+      "title": "GİRİŞİM GELİRİ MAAŞ DEĞİLDİR",
+      "detail": "KÂR DA OLABİLİR, ZARAR DA",
+      "detailSize": 36,
+      "backing": true,
+      "y": 905
+    },
+    {
+      "type": "locationTag",
+      "from": "@n15+0.25",
+      "to": "@n16-0.3",
+      "title": "OECD ORTALAMASI",
+      "detail": "EN ZENGİN %10: SERVETİN %52'Sİ",
+      "detailSize": 36,
+      "backing": true,
+      "y": 452
+    },
+    {
+      "type": "notice",
+      "from": 48.38,
+      "to": 50.6,
+      "y": 385,
+      "title": "Maaş ödemesi",
+      "app": "Banka · varsayım",
+      "body": "Hesabınıza 50.000 TL yatırıldı.",
+      "when": "şimdi",
+      "x": 90,
+      "width": 900,
+      "size": 0.8
+    },
+    {
+      "type": "notice",
+      "from": 48.38,
+      "to": 50.6,
+      "y": 905,
+      "title": "Maaş ödemesi",
+      "app": "Banka · varsayım",
+      "body": "Hesabınıza 50.000 TL yatırıldı.",
+      "when": "şimdi",
+      "x": 90,
+      "width": 900,
+      "size": 0.8
+    },
+    {
+      "type": "endCard",
+      "from": 57.55,
+      "to": 60,
+      "lines": [
+        "Sizce",
+        "hangisi adil?"
+      ],
+      "emphasis": "adil?",
+      "signatureAt": 58.85,
+      "y": 1010
+    },
+    {
+      "type": "veil",
+      "from": 59.7,
+      "to": 60,
+      "kind": "black",
+      "peak": 60,
+      "strength": 1
+    }
+  ],
+  "music": {
+    "direction": "Tek parça, kesintisiz, özgün müzik (bu depoda sentezlenir; kayıt ya da hazır müzik değildir). Modern, hafif gerilimli belgesel müziği: La minör, 100 BPM, nabız gibi atan bir bas ve altında yaylılar. Açılışta nabız ve hava; aile sahnesinde ısınır; eğitimde arp ve çellolar; zor işlerde ostinato ile gerilir; servet bölümünde koyulaşır. Son soruda yalnızca ince bir zemin kalır: müzik çekilir, anlatıcı öne çıkar ve soru sessizliğe bırakılır.",
+    "sections": [
+      {
+        "from": 0,
+        "to": 7.2,
+        "name": "açılış",
+        "chords": [
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.55,
+        "layers": [
+          "pulse",
+          "bass",
+          "air"
+        ],
+        "melody": []
+      },
+      {
+        "from": 7.2,
+        "to": 14.4,
+        "name": "ay sonu",
+        "chords": [
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "G1",
+            "D2",
+            "G2",
+            "B2"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.45,
+        "layers": [
+          "pad",
+          "arp",
+          "strings"
+        ],
+        "melody": []
+      },
+      {
+        "from": 14.4,
+        "to": 24.0,
+        "name": "eğitim",
+        "chords": [
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ],
+          [
+            "C2",
+            "G2",
+            "C3",
+            "E3"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.45,
+        "layers": [
+          "pad",
+          "harp",
+          "celli"
+        ],
+        "melody": []
+      },
+      {
+        "from": 24.0,
+        "to": 31.2,
+        "name": "zor işler",
+        "chords": [
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "E2",
+            "B2",
+            "E3",
+            "G3"
+          ],
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.65,
+        "layers": [
+          "pulse",
+          "bass",
+          "ostinato",
+          "celli"
+        ],
+        "melody": []
+      },
+      {
+        "from": 31.2,
+        "to": 40.8,
+        "name": "girişim",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ],
+          [
+            "G1",
+            "D2",
+            "G2",
+            "B2"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.6,
+        "layers": [
+          "arp",
+          "pulse",
+          "strings"
+        ],
+        "melody": []
+      },
+      {
+        "from": 40.8,
+        "to": 50.4,
+        "name": "servet",
+        "chords": [
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ],
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "E2",
+            "B2",
+            "E3",
+            "G#3"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.6,
+        "layers": [
+          "strings",
+          "celli",
+          "bass",
+          "pulse"
+        ],
+        "melody": []
+      },
+      {
+        "from": 50.4,
+        "to": 60,
+        "name": "soru",
+        "chords": [
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "F1",
+            "C2",
+            "F2",
+            "A2"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C3"
+          ]
+        ],
+        "barSeconds": 2.4,
+        "intensity": 0.2,
+        "layers": [
+          "pad",
+          "air"
+        ],
+        "melody": []
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "at": 0.05,
+      "type": "impact",
+      "gain": 0.24,
+      "note": "Açılış vuruşu: ilk kareyle birlikte."
+    },
+    {
+      "at": 0.15,
+      "type": "monitor",
+      "gain": 1.0,
+      "duration": 1.3,
+      "note": "Ameliyathane: hasta monitörü."
+    },
+    {
+      "at": 1.33,
+      "type": "machine",
+      "gain": 0.5,
+      "duration": 1.4,
+      "note": "Şantiye."
+    },
+    {
+      "at": "@n02:aynı-0.05",
+      "type": "notify",
+      "gain": 1.0,
+      "note": "İlk bildirim."
+    },
+    {
+      "at": "@n02:aynı+0.07",
+      "type": "notify",
+      "gain": 0.7,
+      "note": "İkinci bildirim."
+    },
+    {
+      "at": "@n02:aynı+0.19",
+      "type": "notify",
+      "gain": 0.6,
+      "note": "Üçüncü bildirim."
+    },
+    {
+      "at": 10.52,
+      "type": "crowd",
+      "gain": 0.4,
+      "duration": 5.2,
+      "note": "Ev ve sofra; 15. saniyenin üzerinden kütüphaneye sürer (ses köprüsü)."
+    },
+    {
+      "at": 16.3,
+      "type": "tick",
+      "gain": 0.8,
+      "note": "Duvar saati."
+    },
+    {
+      "at": 17.3,
+      "type": "tick",
+      "gain": 0.8,
+      "note": "Duvar saati."
+    },
+    {
+      "at": 17.9,
+      "type": "monitor",
+      "gain": 0.5,
+      "duration": 6.2,
+      "note": "Hastane: uzaktan monitör sesi."
+    },
+    {
+      "at": 24.32,
+      "type": "whoosh",
+      "gain": 0.2,
+      "duration": 0.9,
+      "note": "Şantiyeye geçiş."
+    },
+    {
+      "at": 24.82,
+      "type": "machine",
+      "gain": 1.4,
+      "duration": 7.13,
+      "note": "Şantiye, kaynak ve fabrika; 30. saniyenin üzerinden sürer (ses köprüsü)."
+    },
+    {
+      "at": 34.19,
+      "type": "shimmer",
+      "gain": 0.2,
+      "duration": 2.4,
+      "note": "Laboratuvar."
+    },
+    {
+      "at": 42.82,
+      "type": "crowd",
+      "gain": 0.6,
+      "duration": 3.8,
+      "note": "Sokak ve site; 45. saniyenin üzerinden sürer (ses köprüsü)."
+    },
+    {
+      "at": "@n18+0.15",
+      "type": "notify",
+      "gain": 0.9,
+      "note": "Aynı bildirim, iki ayrı eve."
+    },
+    {
+      "at": 50.7,
+      "type": "impact",
+      "gain": 0.18,
+      "note": "Son soru."
+    },
+    {
+      "at": 57.2,
+      "type": "crowd",
+      "gain": 0.7,
+      "duration": 2.2,
+      "note": "Caddedeki kalabalık."
+    }
+  ],
+  "assets": [
+    {
+      "id": "a-cerrah",
+      "kind": "photo",
+      "title": "Ameliyatta cerrah",
+      "files": [
+        "public/studio/plates/maas-cerrah.jpg",
+        "public/studio/plates/maas-cerrah-depth.png",
+        "studio/assets/plates/maas-cerrah.json"
+      ],
+      "origin": "Fotoğraf: scotth23 (Pixabay, no. 1049534). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/surgery-doctor-surgeon-operation-1049534/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-acilis"
+      ]
+    },
+    {
+      "id": "a-isci",
+      "kind": "photo",
+      "title": "Yüksekte çalışan iki işçi",
+      "files": [
+        "public/studio/plates/maas-isci.jpg",
+        "public/studio/plates/maas-isci-depth.png",
+        "studio/assets/plates/maas-isci.json"
+      ],
+      "origin": "Fotoğraf: wal_172619_II (Pixabay, no. 7571844). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/workers-construction-site-building-7571844/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-acilis"
+      ]
+    },
+    {
+      "id": "a-yonetici",
+      "kind": "photo",
+      "title": "Masasında yönetici",
+      "files": [
+        "public/studio/plates/maas-yonetici.jpg",
+        "public/studio/plates/maas-yonetici-depth.png",
+        "studio/assets/plates/maas-yonetici.json"
+      ],
+      "origin": "Fotoğraf: aathif_aarifeen (Pixabay, no. 6874912). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/man-businessman-office-workplace-6874912/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-acilis"
+      ]
+    },
+    {
+      "id": "a-telefon",
+      "kind": "photo",
+      "title": "Elde telefon",
+      "files": [
+        "public/studio/plates/maas-telefon.jpg",
+        "public/studio/plates/maas-telefon-depth.png",
+        "studio/assets/plates/maas-telefon.json"
+      ],
+      "origin": "Fotoğraf: adonyig (Pixabay, no. 3146387). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/phone-tablets-technology-3146387/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-acilis"
+      ]
+    },
+    {
+      "id": "a-butce",
+      "kind": "photo",
+      "title": "Hesap makinesi ve kâğıtta hesap",
+      "files": [
+        "public/studio/plates/maas-butce.jpg",
+        "public/studio/plates/maas-butce-depth.png",
+        "studio/assets/plates/maas-butce.json"
+      ],
+      "origin": "Fotoğraf: jarmoluk (Pixabay, no. 256305). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/money-bills-calculator-to-save-256305/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s2-esitlik"
+      ]
+    },
+    {
+      "id": "a-v-sofra",
+      "kind": "video",
+      "title": "Kahvaltı sofrası, tepeden",
+      "files": [
+        "public/studio/clips/maas-v2-sofra.mp4",
+        "studio/assets/clips/maas-v2-sofra.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 169349; yükleyen: emredoganfilms). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-169349/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s2-esitlik"
+      ]
+    },
+    {
+      "id": "a-kutuphane",
+      "kind": "photo",
+      "title": "Kütüphanede çalışan öğrenciler",
+      "files": [
+        "public/studio/plates/maas-kutuphane.jpg",
+        "public/studio/plates/maas-kutuphane-depth.png",
+        "studio/assets/plates/maas-kutuphane.json"
+      ],
+      "origin": "Fotoğraf: doctor-a (Pixabay, no. 2245807). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/library-people-study-desk-studying-2245807/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-egitim"
+      ]
+    },
+    {
+      "id": "a-v-saat",
+      "kind": "video",
+      "title": "Duvar saati",
+      "files": [
+        "public/studio/clips/maas-v2-saat.mp4",
+        "studio/assets/clips/maas-v2-saat.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 382918; yükleyen: Lim_LG5). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-382918/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-egitim"
+      ]
+    },
+    {
+      "id": "a-nobet",
+      "kind": "photo",
+      "title": "Hastane koridorunda sağlık çalışanı",
+      "files": [
+        "public/studio/plates/maas-nobet.jpg",
+        "public/studio/plates/maas-nobet-depth.png",
+        "studio/assets/plates/maas-nobet.json"
+      ],
+      "origin": "Fotoğraf: hysw001 (Pixabay, no. 7455446). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/doctor-nurse-hospital-break-rest-7455446/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-egitim"
+      ]
+    },
+    {
+      "id": "a-hekim",
+      "kind": "photo",
+      "title": "Görüntüye bakan hekim",
+      "files": [
+        "public/studio/plates/maas-hekim.jpg",
+        "public/studio/plates/maas-hekim-depth.png",
+        "studio/assets/plates/maas-hekim.json"
+      ],
+      "origin": "Fotoğraf: johnkihato (Pixabay, no. 3009300). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/young-dentist-work-3009300/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-egitim"
+      ]
+    },
+    {
+      "id": "a-v-vinc",
+      "kind": "video",
+      "title": "Şantiye ve kule vinç, tepeden",
+      "files": [
+        "public/studio/clips/maas-v2-vinc.mp4",
+        "studio/assets/clips/maas-v2-vinc.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 199375; yükleyen: LadislavBur). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-199375/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-zor"
+      ]
+    },
+    {
+      "id": "a-kaynak",
+      "kind": "photo",
+      "title": "Kaynak yapan işçi",
+      "files": [
+        "public/studio/plates/maas-kaynak.jpg",
+        "public/studio/plates/maas-kaynak-depth.png",
+        "studio/assets/plates/maas-kaynak.json"
+      ],
+      "origin": "Fotoğraf: StockSnap (Pixabay, no. 2566119). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/people-man-work-welder-welding-2566119/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-zor"
+      ]
+    },
+    {
+      "id": "a-guvenli",
+      "kind": "photo",
+      "title": "Koruyucu gözlüklü üretim işçisi",
+      "files": [
+        "public/studio/plates/maas-guvenli.jpg",
+        "public/studio/plates/maas-guvenli-depth.png",
+        "studio/assets/plates/maas-guvenli.json"
+      ],
+      "origin": "Fotoğraf: shixugang (Pixabay, no. 563802). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/factory-detect-operate-instrument-563802/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-zor"
+      ]
+    },
+    {
+      "id": "a-terzi",
+      "kind": "photo",
+      "title": "Sokakta dikiş makinesiyle terzi",
+      "files": [
+        "public/studio/plates/maas-terzi.jpg",
+        "public/studio/plates/maas-terzi-depth.png",
+        "studio/assets/plates/maas-terzi.json"
+      ],
+      "origin": "Fotoğraf: Pexels (Pixabay, no. 2178457). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/adult-and-art-chalk-city-clothes-2178457/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-girisim"
+      ]
+    },
+    {
+      "id": "a-bilim",
+      "kind": "photo",
+      "title": "Laboratuvarda araştırmacı",
+      "files": [
+        "public/studio/plates/maas-bilim.jpg",
+        "public/studio/plates/maas-bilim-depth.png",
+        "studio/assets/plates/maas-bilim.json"
+      ],
+      "origin": "Fotoğraf: FotoshopTofs (Pixabay, no. 1332292). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/microbiologist-scientist-pathologist-1332292/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-girisim"
+      ]
+    },
+    {
+      "id": "a-v-mikroskop",
+      "kind": "video",
+      "title": "Mikroskop altında numune",
+      "files": [
+        "public/studio/clips/maas-v2-mikroskop.mp4",
+        "studio/assets/clips/maas-v2-mikroskop.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 262188; yükleyen: Kost9n4). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-262188/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s5-girisim"
+      ]
+    },
+    {
+      "id": "a-cuzdan",
+      "kind": "photo",
+      "title": "Deri cüzdan",
+      "files": [
+        "public/studio/plates/maas-cuzdan.jpg",
+        "public/studio/plates/maas-cuzdan-depth.png",
+        "studio/assets/plates/maas-cuzdan.json"
+      ],
+      "origin": "Fotoğraf: lehafedor86 (Pixabay, no. 7006897). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/leather-wallet-leatherworking-7006897/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-v-ev",
+      "kind": "video",
+      "title": "Müstakil ev",
+      "files": [
+        "public/studio/clips/maas-v2-ev.mp4",
+        "studio/assets/clips/maas-v2-ev.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 143755; yükleyen: Walton592). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-143755/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-v-bloklar",
+      "kind": "video",
+      "title": "Toplu konut blokları",
+      "files": [
+        "public/studio/clips/maas-v2-bloklar.mp4",
+        "studio/assets/clips/maas-v2-bloklar.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 377372; yükleyen: mostafa_meraji). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-377372/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-anahtar",
+      "kind": "photo",
+      "title": "Eski anahtarlar",
+      "files": [
+        "public/studio/plates/maas-anahtar.jpg",
+        "public/studio/plates/maas-anahtar-depth.png",
+        "studio/assets/plates/maas-anahtar.json"
+      ],
+      "origin": "Fotoğraf: LoggaWiggler (Pixabay, no. 123554). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/key-keychain-close-up-123554/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-v-ikili",
+      "kind": "video",
+      "title": "İki ev: müstakil ev ve toplu konut",
+      "files": [
+        "public/studio/clips/maas-v2-ikili.mp4",
+        "studio/assets/clips/maas-v2-ikili.json"
+      ],
+      "origin": "Pixabay stok videosu (no. 143755, 377372; yükleyen: Walton592, mostafa_meraji). Gerçek kamera çekimidir; 'film' türünde ve yapay zekâ üretimi değil diye işaretli. İnsan görünmeyen bir çekimdir. Dikey kadraj kesildi ve kısaltıldı; hız değiştirilmedi. Temsilîdir.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/videos/id-143755/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-cerrah-yakin",
+      "kind": "photo",
+      "title": "Cerrah, yakından",
+      "files": [
+        "public/studio/plates/maas-cerrah-yakin.jpg",
+        "public/studio/plates/maas-cerrah-yakin-depth.png",
+        "studio/assets/plates/maas-cerrah-yakin.json"
+      ],
+      "origin": "Fotoğraf: scotth23 (Pixabay, no. 1049534). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/surgery-doctor-surgeon-operation-1049534/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-isci-yakin",
+      "kind": "photo",
+      "title": "İşçiler, yakından",
+      "files": [
+        "public/studio/plates/maas-isci-yakin.jpg",
+        "public/studio/plates/maas-isci-yakin-depth.png",
+        "studio/assets/plates/maas-isci-yakin.json"
+      ],
+      "origin": "Fotoğraf: wal_172619_II (Pixabay, no. 7571844). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/workers-construction-site-building-7571844/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-yonetici-yakin",
+      "kind": "photo",
+      "title": "Yönetici, yakından",
+      "files": [
+        "public/studio/plates/maas-yonetici-yakin.jpg",
+        "public/studio/plates/maas-yonetici-yakin-depth.png",
+        "studio/assets/plates/maas-yonetici-yakin.json"
+      ],
+      "origin": "Fotoğraf: aathif_aarifeen (Pixabay, no. 6874912). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/man-businessman-office-workplace-6874912/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-kalabalik",
+      "kind": "photo",
+      "title": "Caddede kalabalık",
+      "files": [
+        "public/studio/plates/maas-kalabalik.jpg",
+        "public/studio/plates/maas-kalabalik-depth.png",
+        "studio/assets/plates/maas-kalabalik.json"
+      ],
+      "origin": "Fotoğraf: yorgunum (Pixabay, no. 734232). Fotoğraf dikey kesildi, Real-ESRGAN ile büyütüldü ve Depth Anything V2 ile çıkarılan derinlik haritasıyla hareket ettirildi: video değildir, canlandırmadır. İçeriği değiştirilmedi. Anlatılan durumu temsilen kullanılır; görünen kişilerin gerçek gelirleri ya da görüşleriyle ilgisi yoktur.",
+      "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+      "url": "https://pixabay.com/photos/man-glasses-the-crowd-street-734232/",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-notice",
+      "kind": "procedural",
+      "title": "Telefon bildirimi kartı",
+      "files": [
+        "src/studio/film/overlays/text.tsx"
+      ],
+      "origin": "Bu depoda çizilen katman. Gerçek bir bankanın adı, logosu ya da arayüzü kullanılmaz; 50.000 TL varsayımsal bir örnektir ve kartın üzerinde 'varsayım' yazar.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-acilis",
+        "s6-servet"
+      ]
+    },
+    {
+      "id": "a-font",
+      "kind": "font",
+      "title": "Inter Variable",
+      "files": [
+        "public/fonts/InterVariable.woff2"
+      ],
+      "origin": "rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter",
+      "usedIn": [
+        "s1-acilis",
+        "s2-esitlik",
+        "s3-egitim",
+        "s4-zor",
+        "s5-girisim",
+        "s6-servet",
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-voice",
+      "kind": "voice",
+      "title": "Anlatım kaydı: Atakan (ElevenLabs)",
+      "files": [
+        "studio/productions/ep-004-maas-v2/anlatim.mp3"
+      ],
+      "origin": "Kanal sahibinin ElevenLabs hesabında ürettiği ve bu film için verdiği tek parça kayıt. Stüdyoda üretilmez. Olduğu gibi kullanılır: süzgeç, hız değişikliği ya da cümle bazında seviye ayarı yoktur; yalnızca paragraf aralarındaki sessizliklerden bölünür.",
+      "licence": "ElevenLabs ses kütüphanesi sesi. Yayın hakkı kanal sahibinin ElevenLabs planına bağlıdır (ücretsiz planda ticari kullanım yoktur); bu depoda doğrulanmadı, kanal sahibinin beyanına dayanır.",
+      "url": "https://elevenlabs.io/terms-of-use",
+      "usedIn": [
+        "s1-acilis",
+        "s2-esitlik",
+        "s3-egitim",
+        "s4-zor",
+        "s5-girisim",
+        "s6-servet",
+        "s7-final"
+      ]
+    },
+    {
+      "id": "a-score",
+      "kind": "music",
+      "title": "Özgün film müziği ve çevre sesleri",
+      "files": [
+        "scripts/studio/score.ts",
+        "scripts/lib/synth.mjs"
+      ],
+      "origin": "Bu depoda sentezlenir (nabız, bas, yaylılar, arp; bildirim sesi, hasta monitörü, makine, kalabalık ve saat de sentezdir). Kayıt, örnek ses ya da hazır müzik kullanılmaz; kliplerin kendi sesi kullanılmaz.",
+      "licence": "Özgün; üçüncü taraf içerik yok. Sosyal medyada kullanım için ayrı lisans gerekmez.",
+      "usedIn": [
+        "s1-acilis",
+        "s2-esitlik",
+        "s3-egitim",
+        "s4-zor",
+        "s5-girisim",
+        "s6-servet",
+        "s7-final"
+      ]
+    }
+  ],
+  "continuity": {
+    "rules": [
+      "15, 30 ve 45. saniyeler render parçası sınırıdır; bu anlarda açılış, kapanış, logo, kararma ya da görüntü değişimi yoktur.",
+      "Müzik, anlatım ve altyazı tek zaman çizelgesindedir; hiçbiri parça başında yeniden başlamaz.",
+      "Bir görüntüden ötekine yalnızca yavaş çözülmeyle geçilir; çözülmelerin hiçbiri render sınırının üzerinden geçmez.",
+      "Renk düzeni, pus, gren ve yazı konumları film boyunca aynıdır.",
+      "Görüntü, seslendirmenin ölçülen zamanlarına göre yerleştirilir; ses görüntüye uydurulmaz."
+    ],
+    "limits": {
+      "maxTurnPerFrame": 6,
+      "maxExposureStep": 1.12,
+      "maxFovStep": 1.2
+    }
+  },
+  "publish": {
+    "coverAt": 6.56,
+    "coverTitle": [
+      "Herkes",
+      "aynı maaşı",
+      "alsaydı?"
+    ],
+    "coverAccent": 1,
+    "caption": "Bir cerrah, bir inşaat işçisi ve bir şirket yöneticisi aynı maaşı alsaydı ne olurdu? 💭\n\nAy sonunu zor getirenler belki nefes alırdı. Ama fiyatlar ne olurdu? Uzun eğitimi, ağır ve tehlikeli işleri, risk almayı kim seçerdi? Belki para yerine koşullar değişirdi.\n\nBir de şu var: maaş, servet değildir. OECD ortalamasında en zengin yüzde 10, servetin yarısından fazlasına sahip. Maaşı eşitlemek evi, mirası, birikimi eşitlemez.\n\nSizce adalet hangisi: herkesin aynı parayı kazanması mı, herkesin emeğinin ve sorumluluğunun karşılığını alması mı? Yorumlara yazın. 👇\n\nBu bir düşünce deneyidir; öngörü ya da öneri değildir. 50.000 TL varsayımsal bir örnektir. Görüntüler temsilîdir: fotoğraftan canlandırma ve stok video (Pixabay).\nKaynaklar: OECD Society at a Glance 2024; Abramitzky (2008), Quarterly Journal of Economics; Adam Smith, Milletlerin Zenginliği; Goel ve ark. (2018), BMC Medical Education.",
+    "hashtags": [
+      "#yaşöyleolsaydı",
+      "#ekonomi",
+      "#maaş",
+      "#adalet",
+      "#eşitlik",
+      "#düşüncedeneyi",
+      "#toplum",
+      "#belgesel",
+      "#merakedilenler",
+      "#bilgi",
+      "#keşfet"
+    ]
+  }
+}

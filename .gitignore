@@ -1,0 +1,21 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Local model downloads and Python environments
+.cache
+.venv
+__pycache__
+
+# Stock clips cut from Pixabay footage. The Pixabay licence does not allow
+# passing the footage on by itself, so the cut files stay out of the public
+# repository; rebuild them from studio/assets/clips/*.json with
+# scripts/studio/assets/build-clip.py.
+public/studio/clips/maas-*.mp4
+
+# Plates made from Pixabay photographs, for the same reason.
+public/studio/plates/maas-*

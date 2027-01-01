@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-saray-cephe",
+  "title": "Dolmabahçe Sarayı'nın cephesi ve ziyaretçiler (bugün)",
+  "source": ".cache/reference/osmanli/oi/243bbc0a3f322e17.jpg",
+  "crop": [296, 0, 728, 768],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: Q8y_dream (Flickr), \"Dolmabahsha palace\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/243bbc0a3f322e17",
+  "url": "https://www.flickr.com/photos/q8y_dream/2768500754",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/243bbc0a3f322e17.jpg",
+  "credit": "Q8y_dream (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

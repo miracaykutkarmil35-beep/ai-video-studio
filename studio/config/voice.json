@@ -1,0 +1,28 @@
+{
+  "voice": "piper-fettah",
+  "pace": 0.95,
+  "style": "belgesel",
+  "styles": {
+    "belgesel": {
+      "label": "Belgesel",
+      "direction": "Tok, doğal ve güven veren bir belgesel anlatıcısı gibi oku. Akıcı İstanbul Türkçesi. Metni okumuyorsun, bir hikâye anlatıyorsun: merak uyandır, önemli kelimeleri hafifçe vurgula, cümle sonlarında doğal nefes payı bırak. Abartılı ya da teatral olma.",
+      "piperPace": 1.0
+    },
+    "sakin": {
+      "label": "Sakin",
+      "direction": "Sakin, yumuşak ve güven veren bir sesle, acele etmeden anlat. Cümle aralarında kısa duraksamalar bırak.",
+      "piperPace": 1.06
+    },
+    "heyecanli": {
+      "label": "Heyecanlı",
+      "direction": "Canlı ve merak dolu bir sesle anlat; önemli anlarda heyecanı hissettir ama bağırma, teatral olma.",
+      "piperPace": 0.96
+    }
+  },
+  "sentenceSilence": 0.12,
+  "maxTakes": 10,
+  "minGapSeconds": 0.2,
+  "sentencePauseSeconds": 0.38,
+  "postSpeed": 1,
+  "verification": "Her satır Whisper (small) ile geri okunur; yazılanla eşleşmeyen çekim kullanılmaz. Ses, üretildikten sonra hızlandırılmaz ya da yavaşlatılmaz."
+}

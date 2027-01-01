@@ -1,0 +1,17 @@
+{
+  "id": "roma-senato-2",
+  "title": "Modern Roma Senatosu: genel görünüm",
+  "source": ".cache/reference/roma/kolaj-4.png",
+  "crop": [
+    405,
+    622,
+    794,
+    1310
+  ],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.6
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roma-gri-2",
+  "title": "Yağmur sonrası sokakta lejyonerler",
+  "source": ".cache/reference/roma/kolaj-5.png",
+  "crop": [
+    2,
+    2,
+    398,
+    652
+  ],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.55
+}

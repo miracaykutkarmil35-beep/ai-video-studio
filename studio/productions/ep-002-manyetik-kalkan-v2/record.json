@@ -1,0 +1,139 @@
+{
+  "id": "ep-002-manyetik-kalkan-v2",
+  "topicId": "uzay-manyetik-alan",
+  "title": "Dünya'nın manyetik alanı 24 saatliğine yok olsaydı? (yeni seslendirme)",
+  "category": "Uzay",
+  "episode": 2,
+  "status": "review",
+  "createdAt": "2026-12-30T11:53:46.150Z",
+  "updatedAt": "2026-12-30T12:23:05.063Z",
+  "history": [
+    {
+      "at": "2026-12-30T11:53:46.151Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T11:53:46.195Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T11:53:58.853Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T12:00:18.544Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 374 sn"
+    },
+    {
+      "at": "2026-12-30T12:07:10.997Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 786 sn"
+    },
+    {
+      "at": "2026-12-30T12:11:49.584Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 1064 sn"
+    },
+    {
+      "at": "2026-12-30T12:15:15.589Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 1271 sn"
+    },
+    {
+      "at": "2026-12-30T12:15:31.486Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T12:17:30.042Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "31 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T12:17:30.043Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T12:20:17.078Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T12:20:17.126Z",
+      "event": "Seslendirme hazır",
+      "detail": "12 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T12:20:30.694Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-30T12:20:45.723Z",
+      "event": "Parça 1/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T12:20:45.723Z",
+      "event": "Parça 2/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T12:20:45.723Z",
+      "event": "Parça 3/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T12:20:45.723Z",
+      "event": "Parça 4/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T12:21:03.486Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T12:23:05.063Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "32 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-30T12:23:05.063Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 0.2,
+    "scoreSeconds": 10.9,
+    "mixSeconds": 1.8,
+    "bundleSeconds": 1.1,
+    "segment1Seconds": 374.3,
+    "segment4Seconds": 786.5,
+    "segment2Seconds": 1064.4,
+    "segment3Seconds": 1271.4,
+    "renderSeconds": 1274.6,
+    "secondsPerFrame": 0.708,
+    "joinSeconds": 3.4,
+    "coverSeconds": 1.9,
+    "qcSeconds": 115.9,
+    "totalSeconds": 1423.2,
+    "megabytes": 50.6,
+    "rerenderSeconds": 13.1
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 32,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-02-manyetik-kalkan-v2.mp4",
+    "megabytes": 50.6
+  },
+  "cover": {
+    "file": "studio/productions/ep-002-manyetik-kalkan-v2/kapak.jpg"
+  }
+}

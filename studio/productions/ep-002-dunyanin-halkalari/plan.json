@@ -1,0 +1,1667 @@
+{
+  "version": 1,
+  "id": "ep-002-dunyanin-halkalari",
+  "series": {
+    "name": "YA ŞÖYLE OLSAYDI?",
+    "episode": 2
+  },
+  "topic": {
+    "id": "uzay-dunyanin-halkalari",
+    "category": "Uzay",
+    "question": "Dünya'nın da Satürn gibi halkaları olsaydı?"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 60,
+    "renderSegments": 4
+  },
+  "research": {
+    "notes": [
+      "Satürn'ün halka sistemi gezegenden 282.000 km uzağa kadar uzanır; ana halkalarda dikey kalınlık tipik olarak yaklaşık 10 metredir (NASA).",
+      "Halkalar neredeyse tümüyle su buzundan oluşur; parçacıklar kum tanesinden dağ boyutuna kadar değişir (NASA / Cassini).",
+      "Roche sınırı: bir gezegene yeterince yaklaşan, yalnızca kendi kütle çekimiyle bir arada duran cisim gelgit kuvvetleriyle parçalanır. Dünya için, Ay yoğunluğunda akışkan bir cisimde bu sınır Dünya'nın merkezinden yaklaşık 18.400 km'dir (katı cisimde yaklaşık 9.500 km).",
+      "Tomkins, Martin ve Cawood (2024): Ordovisyen döneme ait 21 çarpma kraterinin tümü, oluştukları andaki konumlarına göre ekvatora 30 dereceden yakın. Yazarlar bunu yaklaşık 466 milyon yıl önce Dünya'nın bir halkası olmuş olabileceğine dair kanıt olarak yorumluyor.",
+      "Bu bir hipotezdir. Eos'un haberinde alıntılanan uzmanlar, bazı kraterlerin yaşının kesin olmadığını ve savın daha hassas tarihlendirmeyle sınanması gerektiğini belirtiyor. İklimle (Hirnantiyen soğuması) bağlantı da kanıtlanmış değil; filmde iklim iddiasına yer verilmedi.",
+      "Halkaların 41. enlemden görünüşü geometrik hesaptır: ekvator düzleminde 1,25-2,35 Dünya yarıçapı arasındaki bir halka, İstanbul'dan güney ufkunda ufuktan yaklaşık 27 dereceye kadar yükselen bir yay olarak görünür. Filmdeki gökyüzü bu geometriden ışın izlemeyle çizilmiştir."
+    ],
+    "sources": [
+      {
+        "id": "nasa-saturn",
+        "title": "Saturn: Facts",
+        "publisher": "NASA Science",
+        "url": "https://science.nasa.gov/saturn/facts/",
+        "accessed": "2026-12-29",
+        "short": "NASA"
+      },
+      {
+        "id": "nasa-cassini-rings",
+        "title": "Cassini: Saturn's Rings",
+        "publisher": "NASA Science",
+        "url": "https://science.nasa.gov/mission/cassini/science/rings/",
+        "accessed": "2026-12-29",
+        "short": "NASA / Cassini"
+      },
+      {
+        "id": "roche",
+        "title": "Roche limit",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roche_limit",
+        "accessed": "2026-12-29",
+        "short": "Gök mekaniği · Roche sınırı"
+      },
+      {
+        "id": "tomkins-2024",
+        "title": "Evidence suggesting that earth had a ring in the Ordovician",
+        "publisher": "Earth and Planetary Science Letters 646, 118991 (Tomkins, Martin, Cawood)",
+        "url": "https://doi.org/10.1016/j.epsl.2024.118991",
+        "accessed": "2026-12-29",
+        "short": "Tomkins vd., 2024 · EPSL"
+      },
+      {
+        "id": "monash-news",
+        "title": "Earth may have had a ring system 466 million years ago",
+        "publisher": "Monash University",
+        "url": "https://www.monash.edu/science/news-events/news/2024/earth-may-have-had-a-ring-system-466-million-years-ago",
+        "accessed": "2026-12-29",
+        "short": "Monash Üniversitesi"
+      },
+      {
+        "id": "eos-ring",
+        "title": "A Close Asteroid Encounter May Have Once Given Earth a Ring",
+        "publisher": "Eos (AGU)",
+        "url": "https://eos.org/articles/a-close-asteroid-encounter-may-have-once-given-earth-a-ring",
+        "accessed": "2026-12-29",
+        "short": "Eos"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-ice",
+        "text": "Satürn'ün halkaları neredeyse tümüyle su buzundan oluşur.",
+        "sourceIds": [
+          "nasa-cassini-rings"
+        ]
+      },
+      {
+        "id": "f-extent",
+        "text": "Satürn'ün halka sistemi gezegenden 282.000 km uzağa kadar uzanır.",
+        "sourceIds": [
+          "nasa-saturn"
+        ]
+      },
+      {
+        "id": "f-thin",
+        "text": "Ana halkaların dikey kalınlığı tipik olarak yaklaşık 10 metredir.",
+        "sourceIds": [
+          "nasa-saturn",
+          "nasa-cassini-rings"
+        ]
+      },
+      {
+        "id": "f-roche",
+        "text": "Roche sınırının içine giren, kendi kütle çekimiyle bir arada duran bir cisim gelgit kuvvetleriyle parçalanır; Dünya için Ay yoğunluğunda akışkan bir cisimde sınır merkezden yaklaşık 18.400 km'dir.",
+        "sourceIds": [
+          "roche"
+        ]
+      },
+      {
+        "id": "f-tomkins",
+        "text": "2024'te yayımlanan bir araştırma, Ordovisyen döneme ait 21 çarpma kraterinin tümünün ekvatora yakın oluştuğunu saptadı ve bunu Dünya'nın yaklaşık 466 milyon yıl önce bir halkası olmuş olabileceği şeklinde yorumladı.",
+        "sourceIds": [
+          "tomkins-2024",
+          "monash-news",
+          "eos-ring"
+        ]
+      }
+    ],
+    "inferences": [
+      {
+        "id": "i-formation",
+        "text": "Roche sınırının içinde parçalanan bir cismin kalıntıları ekvator düzleminde bir halkaya yayılabilir.",
+        "basis": "f-roche; farklı uzaklıktaki parçaların farklı hızla dönmesi (Kepler) kalıntıyı gezegenin çevresine yayar. Filmdeki oluşum sahnesi zamanı çok sıkıştırılmış şematik bir canlandırmadır."
+      },
+      {
+        "id": "i-sky",
+        "text": "İstanbul'dan bakıldığında halkalar güney ufkunda bir kemer (yay) olarak görünürdü.",
+        "basis": "Geometri: halka ekvator düzlemindedir; 41° kuzey enleminden bakınca güneyde, ufuktan yaklaşık 27°'ye kadar yükselir."
+      },
+      {
+        "id": "i-night",
+        "text": "Halkalar geceleri Güneş ışığını yansıtıp gökyüzünü aydınlatırdı; Dünya'nın gölgesi yayın bir bölümünü karartırdı.",
+        "basis": "Halkalar Dünya'nın gölge konisinin dışında kalan bölümlerinde Güneş'i görmeye devam eder; buz parçacıkları ışığı yansıtır (f-ice)."
+      },
+      {
+        "id": "i-shadow",
+        "text": "Kışın halkaların gölgesi kış yarımküresinin üzerine düşerdi.",
+        "basis": "Geometri: Güneş ekvator düzleminin güneyindeyken halkanın gölgesi kuzeye düşer."
+      }
+    ]
+  },
+  "script": {
+    "logline": "Satürn'ün halkalarını Dünya'ya getiriyoruz: nasıl oluşurdu, gökyüzümüz nasıl görünürdü - ve belki de bu bir zamanlar gerçekten oldu.",
+    "arc": "Film tek bir kesintisiz kamera hareketidir. Halkalı Dünya ile açılır; aynı kadrajda Satürn'e dönüşür ve halkaların gerçekte ne olduğunu gösterir; halka düzleminin içinden geçerken Dünya'ya geri döner ve bir uydunun Roche sınırında parçalanıp halkaya dönüşmesini izler; yörüngeden İstanbul'a iner, gündüz ve gece gökyüzünü gösterir; yeniden yükselip kış gölgesini ve 2024 hipotezini anlatır; izleyiciye soruyla kapanır. Gerçek veri, varsayım ve hipotez üst bantta her an ayrı ayrı etiketlenir."
+  },
+  "narration": {
+    "language": "tr",
+    "voice": "piper:tr_TR-fahrettin-medium",
+    "direction": "Sakin, meraklı, güven veren belgesel anlatıcısı. Acele yok; cümle sonlarında kısa nefes. Varsayım cümleleri kesinlik tonuyla okunmaz.",
+    "lines": [
+      {
+        "id": "n01",
+        "at": 0.35,
+        "pages": [
+          "Ya Dünya'nın da",
+          "Satürn gibi halkaları olsaydı?"
+        ],
+        "emphasis": [
+          "halkaları"
+        ],
+        "claim": "hypothetical",
+        "pace": 1.04
+      },
+      {
+        "id": "n02",
+        "at": 4.0,
+        "pages": [
+          "Satürn'ün halkaları",
+          "neredeyse tümüyle su buzundan oluşur."
+        ],
+        "emphasis": [
+          "su",
+          "buzundan"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-ice"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n03",
+        "at": 8.2,
+        "pages": [
+          "Yüz binlerce kilometreye yayılırlar,",
+          "ama çoğu yerde kalınlıkları",
+          "yalnızca on metre kadardır."
+        ],
+        "spoken": "Yüz binlerce kilometreye yayılırlar, ama çoğu yerde kalınlıkları yalnızca on metre kadardır.",
+        "emphasis": [
+          "on",
+          "metre"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-extent",
+          "f-thin"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n04",
+        "at": 15.5,
+        "pages": [
+          "Peki böyle bir halka",
+          "Dünya'da nasıl oluşurdu?"
+        ],
+        "emphasis": [],
+        "claim": "hypothetical",
+        "pace": 1.04
+      },
+      {
+        "id": "n05",
+        "at": 18.4,
+        "pages": [
+          "Her gezegenin çevresinde",
+          "Roche sınırı denen bir bölge vardır."
+        ],
+        "spoken": "Her gezegenin çevresinde Roş sınırı denen bir bölge vardır.",
+        "emphasis": [
+          "Roche",
+          "sınırı"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-roche"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n06",
+        "at": 22.2,
+        "pages": [
+          "Bu sınırın içine giren büyük bir cisim,",
+          "gelgit kuvvetleriyle parçalanır."
+        ],
+        "emphasis": [
+          "parçalanır"
+        ],
+        "claim": "fact",
+        "basis": [
+          "f-roche"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n07",
+        "at": 26.6,
+        "pages": [
+          "Parçalar zamanla",
+          "bir halkaya dönüşebilir."
+        ],
+        "emphasis": [
+          "halkaya"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-formation"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n08",
+        "at": 30.6,
+        "pages": [
+          "O zaman gökyüzümüz değişirdi."
+        ],
+        "emphasis": [
+          "gökyüzümüz"
+        ],
+        "claim": "hypothetical",
+        "pace": 1.04
+      },
+      {
+        "id": "n09",
+        "at": 33.0,
+        "pages": [
+          "İstanbul'dan bakınca güney ufkunda",
+          "dev bir kemer yükselirdi."
+        ],
+        "emphasis": [
+          "dev",
+          "kemer"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-sky"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n10",
+        "at": 37.0,
+        "pages": [
+          "Gece olunca Güneş ışığını yansıtıp",
+          "gökyüzünü aydınlatırdı."
+        ],
+        "emphasis": [
+          "aydınlatırdı"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-night"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n11",
+        "at": 41.4,
+        "pages": [
+          "Kışın ise gölgesi",
+          "kuzey yarımkürenin üzerine düşerdi."
+        ],
+        "emphasis": [
+          "gölgesi"
+        ],
+        "claim": "hypothetical",
+        "basis": [
+          "i-shadow"
+        ],
+        "pace": 1.04
+      },
+      {
+        "id": "n12a",
+        "at": 45.2,
+        "pages": [
+          "Şaşırtıcı olan şu:"
+        ],
+        "spoken": "Şaşırtıcı olan şu:",
+        "emphasis": [],
+        "claim": "hypothesis",
+        "basis": [
+          "f-tomkins"
+        ],
+        "pace": 1.02
+      },
+      {
+        "id": "n12b",
+        "at": 46.5,
+        "pages": [
+          "2024 yılında yayımlanan bir araştırmaya göre",
+          "Dünya'nın 466 milyon yıl önce",
+          "gerçekten bir halkası olmuş olabilir."
+        ],
+        "spoken": "İki bin yirmi dört yılında yayımlanan bir araştırmaya göre, Dünya'nın dört yüz altmış altı milyon yıl önce gerçekten bir halkası olmuş olabilir.",
+        "emphasis": [
+          "466",
+          "milyon",
+          "gerçekten"
+        ],
+        "claim": "hypothesis",
+        "basis": [
+          "f-tomkins"
+        ],
+        "pace": 1.02
+      },
+      {
+        "id": "n13",
+        "at": 53.4,
+        "pages": [
+          "Kanıt: o döneme ait 21 kraterin",
+          "hepsi ekvatora yakın oluşmuş."
+        ],
+        "spoken": "Kanıt: o döneme ait yirmi bir kraterin hepsi ekvatora yakın oluşmuş.",
+        "emphasis": [
+          "21",
+          "ekvatora"
+        ],
+        "claim": "hypothesis",
+        "basis": [
+          "f-tomkins"
+        ],
+        "pace": 1.02
+      },
+      {
+        "id": "n14",
+        "at": 57.2,
+        "pages": [
+          "Sen o gökyüzünün altında",
+          "yaşamak ister miydin?"
+        ],
+        "emphasis": [],
+        "claim": "question",
+        "pace": 1.04,
+        "captioned": false
+      }
+    ]
+  },
+  "visualBible": {
+    "realism": "Fiziksel temelli bilimsel görselleştirme. Gezegen, halkalar, atmosfer ve gölgeler tek bir ışın izleme modelinden hesaplanır; hiçbir kare fotoğraf ya da belgesel görüntüsü olarak sunulmaz. Varsayımsal her görüntü üst bantta 'VARSAYIMSAL SENARYO' olarak etiketlenir.",
+    "cinematography": "Tek kesintisiz çekim. Kamera ağır, kütlesi olan bir uzay aracı gibi davranır: uzun yaylar, yavaş hızlanma, ani yön değişimi yok. Çekim ölçeği kameranın yaklaşıp uzaklaşmasıyla değişir, kesmeyle değil.",
+    "lens": "Uzayda 40° dikey görüş açısı (normal-tele), yerde 60° (geniş). Dikey kadrajda halkalar 30-55° yatırılır ki çapraz boyunca sığsın. Özne üst-orta bölgede tutulur (lens kaydırma), alt üçte bir altyazıya kalır.",
+    "lighting": "Tek ışık kaynağı: Güneş. Gezegenin gölgesi halkalara, halkaların gölgesi gezegene düşer. Gece sahnesinde ışık yalnızca halkalardan ve şehir ışıklarından gelir.",
+    "grade": "Derin lacivert-siyah uzay, buz beyazı halkalar, tek sıcak vurgu rengi (amber). ACES ton eşleme, hafif kontrast, doygunluk doğal. Satürn bölümünde beyaz dengesi bir tık sıcak, gece bölümünde bir tık soğuk.",
+    "grain": 0.22,
+    "vignette": 0.42,
+    "atmosphere": "Sessiz, büyük, sakin. Hayranlık; korku ya da felaket tonu yok.",
+    "motionLanguage": "Her hareketin anlatısal bir nedeni var: geri çekilme = ortaya çıkarma, halka düzlemine iniş = inceliği gösterme, dalış = bakış açısını insana indirme, yükseliş = büyük resme dönme. Yazılar maske içinden yükselir, etiketler bağlı oldukları noktayı takip eder. Aynı hareket iki kez art arda kullanılmaz.",
+    "palette": {
+      "night": "#050B1A",
+      "ice": "#EEF3FB",
+      "muted": "#8FA3BF",
+      "accent": "#F5C26B",
+      "accentDeep": "#E08A3C",
+      "cool": "#8EC5FF"
+    },
+    "typography": {
+      "family": "Inter Variable (SIL OFL), depoda gömülü",
+      "rules": [
+        "Başlıklar 740-760 ağırlık, sıkı harf aralığı; etiketler büyük harf, geniş harf aralığı.",
+        "Her yazı Reels güvenli alanının içinde: üstte 270, altta 672, yanlarda 90 piksel boşluk.",
+        "Ekrandaki her sayı kaynağıyla aynı anda görünür.",
+        "Altyazı en çok iki satır; sığmazsa punto küçülür, taşmaz."
+      ]
+    },
+    "characters": [],
+    "locations": [
+      {
+        "id": "orbit",
+        "name": "Dünya yörüngesi",
+        "properties": "NASA Blue Marble gündüz ve gece dokuları, prosedürel bulut örtüsü, fiziksel atmosfer saçılması. Halka: 1,25-2,35 Dünya yarıçapı, ekvator düzlemi."
+      },
+      {
+        "id": "saturn",
+        "name": "Satürn",
+        "properties": "Prosedürel kuşaklı gaz devi; aynı halka geometrisi. Gerçek bir Satürn fotoğrafı değildir."
+      },
+      {
+        "id": "istanbul",
+        "name": "İstanbul, 41° K 29° D, güneye bakış",
+        "properties": "Stilize tarihî yarımada silueti (prosedürel SVG: tepeler, kubbeler, minareler, selviler). Gerçek yapıların tasviri değildir. Gökyüzü yörünge sahnesiyle aynı 3B dünyadan hesaplanır."
+      }
+    ],
+    "rules": [
+      "Bütün sahneler tek bir 3B dünyadan çizilir; halka geometrisi, Güneş yönü ve gezegen dokusu film boyunca aynıdır.",
+      "Güneş yönü yalnızca zamanın aktığı anlarda (gün-gece geçişi, mevsim) ve sürekli olarak değişir.",
+      "Vurgu rengi yalnızca anlam taşıyan öğelerde kullanılır: vurgulanan sözcük, ölçü, hipotez.",
+      "Fotoğraf gerçekliği iddia edilmez: gerçek fotoğraf ya da arşiv görüntüsü yoktur.",
+      "Neon, rastgele parçacık, hazır geçiş efekti kullanılmaz."
+    ],
+    "consistency": "Tutarlılık garantilidir, çünkü görüntüler üretken bir yapay zekâ modelinden değil, deterministik bir çizim motorundan gelir: aynı plan her zaman aynı kareyi verir. Bu sürümde üretken görsel sağlayıcı yoktur; ileride eklenirse karakter ve mekân tutarlılığı sağlayıcının referans görsel/seed desteğine bağlı olacaktır."
+  },
+  "world": {
+    "ringSeed": "ep-002",
+    "camera": {
+      "takes": [
+        {
+          "frame": "earth",
+          "keys": [
+            {
+              "t": 0,
+              "lat": 3,
+              "lon": 64,
+              "alt": 2.1,
+              "look": {
+                "lat": 0,
+                "lon": 64,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 48,
+              "shift": 0.1
+            },
+            {
+              "t": 2.9,
+              "lat": 22,
+              "lon": 58,
+              "alt": 6.3,
+              "look": {
+                "lat": 0,
+                "lon": 58,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 46,
+              "shift": 0.1
+            },
+            {
+              "t": 4.6,
+              "lat": 17,
+              "lon": 55,
+              "alt": 5.4,
+              "look": {
+                "lat": 0,
+                "lon": 55,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 43,
+              "shift": 0.1
+            },
+            {
+              "t": 6.8,
+              "lat": 8,
+              "lon": 51,
+              "alt": 2.3,
+              "look": {
+                "lat": 0,
+                "lon": 51,
+                "alt": -0.3
+              },
+              "fov": 44,
+              "roll": 30,
+              "shift": 0.1
+            },
+            {
+              "t": 10.0,
+              "lat": 15,
+              "lon": 47.5,
+              "alt": 7.6,
+              "look": {
+                "lat": 0,
+                "lon": 47.5,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 40,
+              "shift": 0.1
+            },
+            {
+              "t": 12.6,
+              "lat": 1.5,
+              "lon": 45.5,
+              "alt": 5.6,
+              "look": {
+                "lat": 0,
+                "lon": 45.5,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 36,
+              "shift": 0.1
+            },
+            {
+              "t": 13.9,
+              "lat": 0,
+              "lon": 44.6,
+              "alt": 5.5,
+              "look": {
+                "lat": 0,
+                "lon": 44.6,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 38,
+              "shift": 0.1
+            },
+            {
+              "t": 17.8,
+              "lat": 30,
+              "lon": 42,
+              "alt": 8.5,
+              "look": {
+                "lat": 0,
+                "lon": 42,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 70,
+              "shift": 0.08
+            },
+            {
+              "t": 23.6,
+              "lat": 34,
+              "lon": 39,
+              "alt": 8.2,
+              "look": {
+                "lat": 0,
+                "lon": 39,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 70,
+              "shift": 0.08
+            },
+            {
+              "t": 28.6,
+              "lat": 30,
+              "lon": 35,
+              "alt": 6.0,
+              "look": {
+                "lat": 0,
+                "lon": 35,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 58,
+              "shift": 0.08
+            },
+            {
+              "t": 29.6,
+              "lat": 38,
+              "lon": 31,
+              "alt": 0.6,
+              "look": {
+                "lat": 41,
+                "lon": 29,
+                "alt": 0
+              },
+              "fov": 44,
+              "roll": 24,
+              "shift": 0.04
+            },
+            {
+              "t": 30.5,
+              "lat": 40.6,
+              "lon": 29.3,
+              "alt": 0.012,
+              "look": {
+                "az": 180,
+                "el": -38
+              },
+              "fov": 52,
+              "roll": 6,
+              "shift": 0.01,
+              "up": "zenith"
+            },
+            {
+              "t": 31.7,
+              "lat": 41,
+              "lon": 29,
+              "alt": 2e-05,
+              "look": {
+                "az": 180,
+                "el": 10
+              },
+              "fov": 60,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 36.0,
+              "lat": 41,
+              "lon": 29,
+              "alt": 2e-05,
+              "look": {
+                "az": 184,
+                "el": 11
+              },
+              "fov": 60,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 40.3,
+              "lat": 41,
+              "lon": 29,
+              "alt": 2e-05,
+              "look": {
+                "az": 190,
+                "el": 15
+              },
+              "fov": 58,
+              "roll": 0,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 41.0,
+              "lat": 42,
+              "lon": 27,
+              "alt": 0.02,
+              "look": {
+                "az": 190,
+                "el": 18
+              },
+              "fov": 56,
+              "roll": 4,
+              "shift": 0,
+              "up": "zenith"
+            },
+            {
+              "t": 42.6,
+              "lat": 30,
+              "lon": 16,
+              "alt": 4.2,
+              "look": {
+                "lat": 0,
+                "lon": 16,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 30,
+              "shift": 0.1,
+              "up": "north"
+            },
+            {
+              "t": 45.2,
+              "lat": 30,
+              "lon": 10,
+              "alt": 4.8,
+              "look": {
+                "lat": 0,
+                "lon": 10,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 34,
+              "shift": 0.1
+            },
+            {
+              "t": 50.0,
+              "lat": 24,
+              "lon": 0,
+              "alt": 6.6,
+              "look": {
+                "lat": 0,
+                "lon": 0,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 44,
+              "shift": 0.1
+            },
+            {
+              "t": 56.6,
+              "lat": 18,
+              "lon": -12,
+              "alt": 6.0,
+              "look": {
+                "lat": 0,
+                "lon": -12,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 46,
+              "shift": 0.1
+            },
+            {
+              "t": 60,
+              "lat": 14,
+              "lon": -18,
+              "alt": 7.4,
+              "look": {
+                "lat": 0,
+                "lon": -18,
+                "alt": -1
+              },
+              "fov": 40,
+              "roll": 48,
+              "shift": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    "tracks": {
+      "sunLat": [
+        [0, 12],
+        [40, 12],
+        [42.4, -23.4],
+        [45.2, -23.4],
+        [48.4, 14],
+        [60, 14]
+      ],
+      "sunLon": [
+        [0, 85],
+        [36.0, 85],
+        [39.6, -121],
+        [40.6, -121],
+        [42.6, -324],
+        [60, -345]
+      ],
+      "ringInner": [
+        [0, 1.25]
+      ],
+      "ringOuter": [
+        [0, 2.35]
+      ],
+      "ringOpacity": [
+        [0, 1],
+        [13.3, 1],
+        [14.0, 0],
+        [27.4, 0],
+        [29.6, 1],
+        [60, 1]
+      ],
+      "skin": [
+        [0, 0],
+        [3.0, 0],
+        [3.8, 1],
+        [14.3, 1],
+        [15.5, 0]
+      ],
+      "air": [
+        [0, 1],
+        [3.0, 1],
+        [3.8, 0],
+        [14.3, 0],
+        [15.5, 1]
+      ],
+      "scaleHeight": [
+        [0, 0.003],
+        [28.8, 0.003],
+        [31.0, 0.00126],
+        [40.6, 0.00126],
+        [42.4, 0.003]
+      ],
+      "exposure": [
+        [0, 0.3],
+        [0.5, 0.62],
+        [30.8, 0.62],
+        [31.8, 0.5],
+        [38.3, 0.5],
+        [39.9, 1.5],
+        [40.6, 1.5],
+        [42.4, 0.62],
+        [57.0, 0.62],
+        [58.4, 0.46],
+        [60, 0.46]
+      ],
+      "nightLights": [
+        [0, 1]
+      ],
+      "clouds": [
+        [0, 1]
+      ],
+      "stars": [
+        [0, 1],
+        [30.4, 1],
+        [31.4, 0],
+        [38.5, 0],
+        [39.9, 1.4],
+        [40.6, 1.4],
+        [42.4, 1]
+      ],
+      "warmth": [
+        [0, 0],
+        [3.0, 0],
+        [3.8, 0.3],
+        [14.3, 0.3],
+        [15.5, 0],
+        [31.2, 0.2],
+        [36.6, 0.2],
+        [39.2, -0.5],
+        [40.6, -0.5],
+        [42.6, -0.25],
+        [45.4, -0.25],
+        [48.4, 0.1],
+        [60, 0.1]
+      ],
+      "contrast": [
+        [0, 1.04]
+      ],
+      "saturation": [
+        [0, 1.05],
+        [36.6, 1.05],
+        [39.2, 0.9],
+        [40.6, 0.9],
+        [42.6, 1.05]
+      ],
+      "moonLat": [
+        [0, 0]
+      ],
+      "moonLon": [
+        [16, -75],
+        [20, -38],
+        [23, 6],
+        [24.9, 58]
+      ],
+      "moonDistance": [
+        [15.6, 8],
+        [20, 5.2],
+        [23.6, 2.9],
+        [24.9, 2.62]
+      ],
+      "moonRadius": [
+        [0, 0],
+        [15.4, 0],
+        [16, 0.13],
+        [24.7, 0.13],
+        [25.5, 0]
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1-hook",
+      "from": 0,
+      "to": 3.4,
+      "role": "hook",
+      "title": "Halkalı Dünya",
+      "purpose": "İlk karede soruyu göstermek: tanıdık gezegen, tanımadığımız bir şeyle.",
+      "shot": "Halka düzleminin hemen üstünden çok yakın plan; halkalar kadrajı çapraz keser.",
+      "motion": "Hızlı ama yumuşak geri çekilip yükselme: gezegenin ve halkaların tamamı ortaya çıkar.",
+      "transitionIn": {
+        "type": "opening",
+        "motivation": "Siyahtan açılış; filmin tek gerçek açılışı.",
+        "sound": "none"
+      }
+    },
+    {
+      "id": "s2-saturn",
+      "from": 3.4,
+      "to": 13.9,
+      "role": "premise",
+      "title": "Satürn'ün halkaları gerçekte nedir?",
+      "purpose": "Varsayımı gerçek bir örneğe dayandırmak: buz, devasa genişlik, kâğıt inceliği.",
+      "shot": "Aynı kadraj, aynı halka eğimi; Dünya yerine Satürn. Halkalara yaklaş, geri çekil, halka düzlemine in.",
+      "motion": "Yaklaşma (buz), geri çekilme (genişlik), düzleme iniş (incelik): her hareket söylenen şeyi gösterir.",
+      "transitionIn": {
+        "type": "graphicMatch",
+        "motivation": "Dünya ile Satürn aynı konumda, aynı boyutta ve aynı halka eğimiyle üst üste biner; 'Satürn gibi' sözü görüntüde gerçekleşir. Kamera kesilmez.",
+        "sound": "bridge"
+      }
+    },
+    {
+      "id": "s3-formation",
+      "from": 13.9,
+      "to": 29.4,
+      "role": "explanation",
+      "title": "Bir halka nasıl oluşur?",
+      "purpose": "Mekanizmayı göstermek: Roche sınırı, parçalanma, halkaya yayılma.",
+      "shot": "Ekvator düzlemine yukarıdan bakan geniş plan; uydu yörüngesi ve Roche sınırı kadrajda.",
+      "motion": "Yavaş yükseliş, sonra halka oluşurken hafif yaklaşma.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Kamera halka düzleminin tam içinden geçer; halkalar o an kenardan göründüğü için kaybolur ve gezegen Dünya'ya döner. Halkasız Dünya'ya geçişin nedeni kameranın konumudur.",
+        "sound": "bridge"
+      }
+    },
+    {
+      "id": "s4-sky",
+      "from": 29.4,
+      "to": 40.5,
+      "role": "consequences",
+      "title": "İstanbul'un gökyüzü",
+      "purpose": "Sonucu insan ölçeğine indirmek: gündüz yay, gece ışık.",
+      "shot": "Yerden, güneye bakan geniş açı; ufukta şehir silueti, gökyüzünde halka yayı.",
+      "motion": "Yörüngeden yere tek hamlede dalış; yerde yavaş yukarı bakış; gündüzden geceye hızlandırılmış zaman.",
+      "transitionIn": {
+        "type": "seamlessZoom",
+        "motivation": "'O zaman gökyüzümüz değişirdi' - bakış açısı yörüngeden insana iner. Bulut katmanından geçiş dalışı tek harekete bağlar.",
+        "sound": "jCut"
+      }
+    },
+    {
+      "id": "s5-shadow",
+      "from": 40.5,
+      "to": 45.8,
+      "role": "consequences",
+      "title": "Kış gölgesi",
+      "purpose": "Beklenmedik sonuç: halkalar yalnızca güzel değil, gölge de düşürür.",
+      "shot": "Kuzey yarımküre üzerinden geniş plan; halka gölgesi orta enlemlerde koyu bir kuşak.",
+      "motion": "Yerden yörüngeye yükseliş, ardından yavaş süzülme.",
+      "transitionIn": {
+        "type": "motivatedCamera",
+        "motivation": "Gölgenin tamamı ancak yukarıdan görülür; kamera yükselir.",
+        "sound": "bridge"
+      }
+    },
+    {
+      "id": "s6-insight",
+      "from": 45.8,
+      "to": 57.0,
+      "role": "insight",
+      "title": "Belki de oldu",
+      "purpose": "Varsayımı gerçek bir bilimsel hipoteze bağlamak; hipotez olduğunu açıkça söylemek.",
+      "shot": "Halkalı Dünya'nın tam görünümü; ekvator kuşağı vurgulanır.",
+      "motion": "Yavaş geri çekilme ve hafif dönüş.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Aynı çekim sürer; mevsim yaza dönerken halkalar yeniden aydınlanır. Anlatıcı yeni düşünceye sahne ve müzik değişmeden yarım saniye önce başlar.",
+        "sound": "jCut"
+      }
+    },
+    {
+      "id": "s7-question",
+      "from": 57.0,
+      "to": 60,
+      "role": "question",
+      "title": "Soru",
+      "purpose": "İzleyiciyi yoruma çağırmak.",
+      "shot": "Aynı geniş plan, biraz daha uzaktan.",
+      "motion": "Son geri çekilme; siyaha kapanış.",
+      "transitionIn": {
+        "type": "continuous",
+        "motivation": "Kapanış aynı çekimin son hareketidir.",
+        "sound": "none"
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "type": "hookTitle",
+      "from": 0.3,
+      "to": 3.3,
+      "lines": [
+        "Ya Dünya'nın",
+        "halkaları",
+        "olsaydı?"
+      ],
+      "emphasis": "halkaları",
+      "y": 392
+    },
+    {
+      "type": "stat",
+      "from": 8.3,
+      "to": 10.9,
+      "value": 282000,
+      "countFrom": 0,
+      "suffix": "km",
+      "label": "Satürn'ün halka sisteminin gezegenden uzandığı mesafe",
+      "y": 392,
+      "align": "left"
+    },
+    {
+      "type": "stat",
+      "from": 11.5,
+      "to": 14.3,
+      "prefix": "≈ ",
+      "value": 10,
+      "suffix": "metre",
+      "label": "Ana halkaların tipik kalınlığı",
+      "y": 392,
+      "align": "left"
+    },
+    {
+      "type": "orbitCircle",
+      "from": 18.6,
+      "to": 28.8,
+      "radius": 2.9,
+      "title": "ROCHE SINIRI",
+      "detail": "≈ 18.000 km",
+      "labelLon": -165,
+      "offset": [56, -30]
+    },
+    {
+      "type": "ringParticles",
+      "from": 24.9,
+      "to": 29.9,
+      "breakAt": 24.9,
+      "spread": 2.2,
+      "shear": 3.2,
+      "count": 14000,
+      "fadeFrom": 28.6
+    },
+    {
+      "type": "veil",
+      "from": 30.25,
+      "to": 31.9,
+      "kind": "cloud",
+      "peak": 31.0,
+      "strength": 0.8
+    },
+    {
+      "type": "foreground",
+      "from": 30.2,
+      "to": 42.4,
+      "kind": "city",
+      "seed": "istanbul"
+    },
+    {
+      "type": "locationTag",
+      "from": 32.2,
+      "to": 36.2,
+      "title": "İSTANBUL",
+      "detail": "41° KUZEY · GÜNEYE BAKIŞ",
+      "y": 392
+    },
+    {
+      "type": "anchorLabel",
+      "from": 43.0,
+      "to": 45.3,
+      "anchor": {
+        "lat": 27,
+        "lon": 22,
+        "alt": 0
+      },
+      "title": "KIŞ",
+      "detail": "Halkaların gölgesi",
+      "offset": [90, -150]
+    },
+    {
+      "type": "stat",
+      "from": 48.8,
+      "to": 53.2,
+      "prefix": "≈ ",
+      "value": 466,
+      "countFrom": 0,
+      "suffix": "milyon yıl önce",
+      "label": "Dünya'nın bir halkası olmuş olabilir",
+      "y": 392,
+      "align": "left"
+    },
+    {
+      "type": "latitudeBand",
+      "from": 53.5,
+      "to": 57.0,
+      "lat": 30,
+      "title": "21 KRATERİN 21'İ",
+      "detail": "ekvatora 30°'den yakın · şematik gösterim",
+      "y": 400
+    },
+    {
+      "type": "outro",
+      "from": 57.1,
+      "to": 60,
+      "question": [
+        "Sen o gökyüzünün",
+        "altında yaşamak",
+        "ister miydin?"
+      ],
+      "y": 392
+    },
+    {
+      "type": "veil",
+      "from": 59.6,
+      "to": 60,
+      "kind": "black",
+      "peak": 60,
+      "strength": 1
+    }
+  ],
+  "music": {
+    "direction": "Tek parça, kesintisiz, özgün sentez müzik. Re minör. Geniş ve sakin başlar, mekanizma bölümünde nabız kazanır, gökyüzü bölümünde açılır, hipotezde doruğa çıkar, soruda tek bir notaya iner. Hiçbir bölümde yeniden başlamaz; anlatıcı konuşurken geri çekilir.",
+    "sections": [
+      {
+        "from": 0,
+        "to": 3.4,
+        "name": "soru",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ]
+        ],
+        "barSeconds": 3.4,
+        "intensity": 0.55,
+        "layers": [
+          "pad",
+          "air"
+        ]
+      },
+      {
+        "from": 3.4,
+        "to": 13.9,
+        "name": "hayranlık",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "F3",
+            "A3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "D3",
+            "F3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "E3",
+            "G3"
+          ]
+        ],
+        "barSeconds": 2.8,
+        "intensity": 0.45,
+        "layers": [
+          "pad",
+          "arp",
+          "air"
+        ]
+      },
+      {
+        "from": 13.9,
+        "to": 29.4,
+        "name": "mekanizma",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "F3"
+          ],
+          [
+            "D2",
+            "A2",
+            "E3",
+            "G3"
+          ],
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 3.95,
+        "intensity": 0.7,
+        "layers": [
+          "pad",
+          "pulse",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 29.4,
+        "to": 40.5,
+        "name": "gökyüzü",
+        "chords": [
+          [
+            "A#1",
+            "F2",
+            "D3",
+            "A3"
+          ],
+          [
+            "F2",
+            "C3",
+            "A3",
+            "C4"
+          ],
+          [
+            "C2",
+            "G2",
+            "E3",
+            "G3"
+          ],
+          [
+            "D2",
+            "A2",
+            "F3",
+            "A3"
+          ]
+        ],
+        "barSeconds": 2.75,
+        "intensity": 0.5,
+        "layers": [
+          "pad",
+          "arp",
+          "air"
+        ]
+      },
+      {
+        "from": 40.5,
+        "to": 45.8,
+        "name": "gölge",
+        "chords": [
+          [
+            "G1",
+            "D2",
+            "A#2",
+            "D3"
+          ],
+          [
+            "A1",
+            "E2",
+            "A2",
+            "C#3"
+          ]
+        ],
+        "barSeconds": 2.2,
+        "intensity": 0.5,
+        "layers": [
+          "pad",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 45.8,
+        "to": 57.0,
+        "name": "keşif",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "F3",
+            "A3"
+          ],
+          [
+            "A#1",
+            "F2",
+            "D3",
+            "F3"
+          ],
+          [
+            "F2",
+            "C3",
+            "F3",
+            "A3"
+          ],
+          [
+            "C2",
+            "G2",
+            "E3",
+            "G3"
+          ]
+        ],
+        "barSeconds": 2.8,
+        "intensity": 0.85,
+        "layers": [
+          "pad",
+          "pulse",
+          "arp",
+          "bass",
+          "air"
+        ]
+      },
+      {
+        "from": 57.0,
+        "to": 60,
+        "name": "soru-kapanış",
+        "chords": [
+          [
+            "D2",
+            "A2",
+            "D3",
+            "A3"
+          ]
+        ],
+        "barSeconds": 3,
+        "intensity": 0.4,
+        "layers": [
+          "pad",
+          "air"
+        ]
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "at": 0.05,
+      "type": "impact",
+      "gain": 0.6,
+      "note": "Açılış vuruşu: ilk kareyle birlikte."
+    },
+    {
+      "at": 0.2,
+      "type": "whoosh",
+      "gain": 0.4,
+      "duration": 2.6,
+      "note": "Geri çekilme."
+    },
+    {
+      "at": 2.7,
+      "type": "shimmer",
+      "gain": 0.45,
+      "duration": 1.6,
+      "note": "Ses köprüsü: Satürn'e dönüşüm görüntüden önce duyulur."
+    },
+    {
+      "at": 6.0,
+      "type": "whoosh",
+      "gain": 0.3,
+      "duration": 1.6,
+      "note": "Halkalara yaklaşma."
+    },
+    {
+      "at": 13.2,
+      "type": "riser",
+      "gain": 0.4,
+      "duration": 1.9,
+      "note": "Halka düzleminden geçiş; 15. saniyeyi kesintisiz aşar."
+    },
+    {
+      "at": 14.4,
+      "type": "shimmer",
+      "gain": 0.4,
+      "duration": 1.6,
+      "note": "Dünya'ya dönüş; 15. saniyenin iki yanında sürer."
+    },
+    {
+      "at": 23.6,
+      "type": "tick",
+      "gain": 0.5,
+      "note": "Uydu Roche sınırını geçer."
+    },
+    {
+      "at": 24.9,
+      "type": "impact",
+      "gain": 0.75,
+      "note": "Parçalanma."
+    },
+    {
+      "at": 25.0,
+      "type": "rumble",
+      "gain": 0.5,
+      "duration": 3.2,
+      "note": "Kalıntıların yayılması."
+    },
+    {
+      "at": 28.4,
+      "type": "riser",
+      "gain": 0.55,
+      "duration": 1.9,
+      "note": "Dalış öncesi gerilim; 30. saniyeyi kesintisiz aşar (J-kesme: dalışın sesi görüntüden önce gelir)."
+    },
+    {
+      "at": 29.5,
+      "type": "whoosh",
+      "gain": 0.6,
+      "duration": 1.9,
+      "note": "Atmosfere dalış; 30. saniyenin iki yanında sürer."
+    },
+    {
+      "at": 36.8,
+      "type": "shimmer",
+      "gain": 0.4,
+      "duration": 2.6,
+      "note": "Gece: halkalar parlar."
+    },
+    {
+      "at": 40.4,
+      "type": "whoosh",
+      "gain": 0.5,
+      "duration": 1.8,
+      "note": "Yükseliş."
+    },
+    {
+      "at": 44.2,
+      "type": "riser",
+      "gain": 0.4,
+      "duration": 1.5,
+      "note": "Keşif bölümüne köprü; 45. saniyeyi kesintisiz aşar."
+    },
+    {
+      "at": 48.8,
+      "type": "impact",
+      "gain": 0.5,
+      "note": "466 milyon yıl."
+    },
+    {
+      "at": 57.0,
+      "type": "shimmer",
+      "gain": 0.35,
+      "duration": 2.4,
+      "note": "Soru."
+    }
+  ],
+  "continuity": {
+    "rules": [
+      "Film tek çekimdir; hiçbir sahne sınırında kamera konumu, yönü ya da görüş açısı sıçramaz.",
+      "Halka geometrisi (1,25-2,35 yarıçap, ekvator düzlemi) ve halka dokusu film boyunca aynıdır.",
+      "15, 30 ve 45. saniyeler render parçası sınırıdır; bu anlarda açılış, kapanış, logo ya da kararma yoktur. Her üçünde de bir hareket ve bir ses sınırın üzerinden geçer.",
+      "Müzik, anlatım ve altyazı tek zaman çizelgesindedir; hiçbiri parça başında yeniden başlamaz.",
+      "Üst bant ve altyazı konumu film boyunca sabittir."
+    ],
+    "limits": {
+      "maxTurnPerFrame": 6,
+      "maxExposureStep": 1.12,
+      "maxFovStep": 1.2
+    }
+  },
+  "assets": [
+    {
+      "id": "a-earth-day",
+      "kind": "texture",
+      "title": "Blue Marble: Dünya gündüz haritası",
+      "files": [
+        "public/studio/world/earth-day.jpg"
+      ],
+      "origin": "NASA Earth Observatory / Visible Earth (Blue Marble). three-globe npm paketinin örnek dosyalarından alındı.",
+      "licence": "NASA görselleri telif hakkıyla korunmaz (kamu malı); kaynak gösterimi önerilir. three-globe: MIT.",
+      "url": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+      "usedIn": [
+        "s1-hook",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    },
+    {
+      "id": "a-earth-night",
+      "kind": "texture",
+      "title": "Black Marble: Dünya gece ışıkları",
+      "files": [
+        "public/studio/world/earth-night.jpg"
+      ],
+      "origin": "NASA Earth Observatory (Earth at Night). three-globe npm paketinin örnek dosyalarından alındı.",
+      "licence": "NASA görselleri telif hakkıyla korunmaz (kamu malı). three-globe: MIT.",
+      "url": "https://earthobservatory.nasa.gov/features/NightLights",
+      "usedIn": [
+        "s1-hook",
+        "s3-formation",
+        "s5-shadow",
+        "s6-insight"
+      ]
+    },
+    {
+      "id": "a-earth-water",
+      "kind": "texture",
+      "title": "Su maskesi",
+      "files": [
+        "public/studio/world/earth-water.jpg"
+      ],
+      "origin": "three-globe npm paketinin örnek dosyası (NASA Blue Marble verisinden türetilmiş).",
+      "licence": "three-globe: MIT.",
+      "url": "https://github.com/vasturiano/three-globe",
+      "usedIn": [
+        "s1-hook",
+        "s3-formation",
+        "s6-insight"
+      ]
+    },
+    {
+      "id": "a-clouds",
+      "kind": "procedural",
+      "title": "Bulut örtüsü",
+      "files": [
+        "public/studio/world/clouds.jpg",
+        "scripts/studio/build-clouds.py"
+      ],
+      "origin": "Bu depoda üretildi (küre üzerinde gradyan gürültüsü).",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "usedIn": [
+        "s1-hook",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    },
+    {
+      "id": "a-rings",
+      "kind": "procedural",
+      "title": "Halka sistemi, gaz devi dokusu, yıldızlar, atmosfer",
+      "files": [
+        "src/studio/world/shader.ts",
+        "src/studio/world/ringProfile.ts"
+      ],
+      "origin": "Bu depoda yazılan ışın izleme gölgelendiricisi.",
+      "licence": "Özgün; üçüncü taraf içerik yok.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s1-hook",
+        "s2-saturn",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    },
+    {
+      "id": "a-debris",
+      "kind": "procedural",
+      "title": "Parçalanan uydu ve kalıntı bulutu",
+      "files": [
+        "src/studio/film/overlays/RingParticles.tsx"
+      ],
+      "origin": "Bu depoda yazılan parçacık canlandırması (Kepler hızlarıyla).",
+      "licence": "Özgün.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s3-formation"
+      ]
+    },
+    {
+      "id": "a-skyline",
+      "kind": "procedural",
+      "title": "Stilize şehir silueti",
+      "files": [
+        "src/studio/film/overlays/Foreground.tsx"
+      ],
+      "origin": "Bu depoda üretilen prosedürel SVG.",
+      "licence": "Özgün; gerçek yapıların tasviri değildir.",
+      "depictsHypothetical": true,
+      "usedIn": [
+        "s4-sky"
+      ]
+    },
+    {
+      "id": "a-font",
+      "kind": "font",
+      "title": "Inter Variable",
+      "files": [
+        "public/fonts/InterVariable.woff2"
+      ],
+      "origin": "rsms/inter",
+      "licence": "SIL Open Font License 1.1",
+      "url": "https://github.com/rsms/inter",
+      "usedIn": [
+        "s1-hook",
+        "s2-saturn",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    },
+    {
+      "id": "a-voice",
+      "kind": "voice",
+      "title": "Piper tr_TR-fahrettin-medium",
+      "origin": "rhasspy/piper-voices; yerelde sentezlenir.",
+      "licence": "Ses modeli CC0 veriyle eğitilmiştir; üretilen ses için lisans yükümlülüğü yoktur.",
+      "url": "https://huggingface.co/rhasspy/piper-voices",
+      "usedIn": [
+        "s1-hook",
+        "s2-saturn",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    },
+    {
+      "id": "a-score",
+      "kind": "music",
+      "title": "Özgün film müziği ve ses efektleri",
+      "files": [
+        "scripts/studio/score.ts",
+        "scripts/lib/synth.mjs"
+      ],
+      "origin": "Bu depodaki yazılım sentezleyicisiyle, plandaki müzik çizelgesinden üretilir.",
+      "licence": "Özgün; örnek ya da hazır döngü yok.",
+      "usedIn": [
+        "s1-hook",
+        "s2-saturn",
+        "s3-formation",
+        "s4-sky",
+        "s5-shadow",
+        "s6-insight",
+        "s7-question"
+      ]
+    }
+  ],
+  "publish": {
+    "coverAt": 51.0,
+    "coverTitle": [
+      "Dünya'nın",
+      "halkaları",
+      "olsaydı?"
+    ],
+    "caption": "Dünya'nın da Satürn gibi halkaları olsaydı gökyüzümüz nasıl görünürdü? 🪐\n\nİşin ilginç yanı: 2024'te yayımlanan bir araştırma, yaklaşık 466 milyon yıl önce Dünya'nın gerçekten bir halkası olmuş olabileceğini öne sürüyor. Bu henüz bir hipotez - ama düşünmesi bile güzel.\n\nSen o gökyüzünün altında yaşamak ister miydin? Yorumlara yaz. 👇\n\nKaynaklar: NASA (Satürn'ün halkaları); Tomkins, Martin ve Cawood, Earth and Planetary Science Letters, 2024.\nGörüntüler bilgisayarla üretilmiş bilimsel canlandırmadır; gerçek fotoğraf değildir.",
+    "hashtags": [
+      "#yaşöyleolsaydı",
+      "#uzay",
+      "#bilim",
+      "#dünya",
+      "#satürn",
+      "#astronomi",
+      "#evren",
+      "#bilimkurgu",
+      "#belgesel",
+      "#merakedilenler",
+      "#bilgi",
+      "#keşfet"
+    ]
+  }
+}

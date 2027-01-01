@@ -1,0 +1,22 @@
+{
+  "id": "maas-isci",
+  "title": "Yüksekte çalışan iki işçi",
+  "source": ".cache/reference/maas/7571844.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: wal_172619_II (Pixabay, no. 7571844)",
+  "reference": "Pixabay 7571844",
+  "url": "https://pixabay.com/photos/workers-construction-site-building-7571844/",
+  "credit": "wal_172619_II",
+  "pixabayId": 7571844,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "window": {
+    "centre": 0.5,
+    "size": [
+      576,
+      1024
+    ]
+  },
+  "note": "Pixabay'in 1280 piksellik kopyası kullanıldı; dikey kadraj kesildi, 576x1024'e getirildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4
+}

@@ -1,0 +1,12 @@
+{
+  "id": "osmanli-halic",
+  "title": "Haliç, akşam ışığında (fotokrom, y. 1890-1900)",
+  "source": ".cache/reference/osmanli/loc/06081.tif",
+  "crop": [1000, 50, 2288, 2340],
+  "origin": "Library of Congress, Prints & Photographs Division, Photochrom Print Collection",
+  "reference": "LC-DIG-ppmsc-06081",
+  "url": "https://www.loc.gov/pictures/item/2001699446/",
+  "licence": "No known restrictions on reproduction (kamu malı sayılır)",
+  "note": "Arşiv taraması; kaynak dosya depoda tutulmaz, yukarıdaki adresten indirilir (master TIFF). Yalnızca dikey kadraj kesildi; görüntü yeniden boyanmadı.",
+  "depthBlur": 12
+}

@@ -1,0 +1,29 @@
+YA ŞÖYLE OLSAYDI?
+BÖLÜM 01 — İnsanlar 200 yıl yaşayabilseydi?
+
+Seslendirme metni · 35 saniye · Türkçe
+Ton: doğal, derin, sakin bir belgesel anlatıcısı. Acele etmeden, cümle
+sonlarında kısa duraklarla. Bu metin varsayımsal bir senaryoyu anlatır;
+kesin bilimsel sonuç gibi okunmamalıdır.
+
+Zaman      Metin
+---------  ---------------------------------------------------------------
+00:01,5    Ya insanlar iki yüz yıl yaşayabilseydi?
+00:05,7    Seksen yaş, hayatın yarısı bile olmazdı.
+00:09,7    Bir ömre birden fazla kariyer, sayısız deneyim ve yeni
+           başlangıçlar sığabilirdi.
+00:16,1    Belki de torunlarımızın torunlarını tanırdık.
+00:21,5    Ama daha uzun yaşam, nüfus, doğal kaynaklar ve emeklilik
+           konusunda yeni sorunlar da yaratabilirdi.
+00:28,5    Peki, daha uzun yaşamak gerçekten daha iyi yaşamak mı demek?
+00:32,5    Sen iki yüz yıl yaşamak ister miydin?
+
+Notlar
+- Zamanlar, satırın videoda başladığı saniyedir. Kendi sesinizle
+  kaydedecekseniz her satırı ayrı kaydedip bu zamanlara yerleştirin ve
+  "ya-soyle-olsaydi-01-seslendirmesiz.mp4" dosyasını altlık olarak kullanın
+  (müzik ve efektler tam seviyede, anlatıcı yok; kendi sesinizi eklerken
+  müziği konuşma sırasında biraz kısın).
+- Sayılar yazıyla okunur: "iki yüz", "seksen".
+- Videodaki hazır seslendirme, açık kaynaklı Piper konuşma sentezleyicisi ve
+  CC0 lisanslı "tr_TR-fahrettin-medium" sesiyle üretilmiştir.

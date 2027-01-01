@@ -1,0 +1,332 @@
+{
+  "production": "ep-002-roma",
+  "checkedAt": "2026-12-30T15:28:33.399Z",
+  "automated": "pass",
+  "humanReview": "pending",
+  "summary": {
+    "pass": 32,
+    "warn": 2,
+    "fail": 0
+  },
+  "boundaries": [
+    {
+      "seconds": 15,
+      "frameDifference": 2.261,
+      "neighbourDifference": 1.32,
+      "ratio": 1.71
+    },
+    {
+      "seconds": 30,
+      "frameDifference": 2.996,
+      "neighbourDifference": 2.433,
+      "ratio": 1.23
+    },
+    {
+      "seconds": 45,
+      "frameDifference": 2.776,
+      "neighbourDifference": 1.667,
+      "ratio": 1.66
+    }
+  ],
+  "checks": [
+    {
+      "id": "format.video",
+      "title": "Görüntü biçimi",
+      "status": "pass",
+      "detail": "h264 High, 1080x1920, 30/1 fps, yuv420p, bt709"
+    },
+    {
+      "id": "format.audio",
+      "title": "Ses biçimi",
+      "status": "pass",
+      "detail": "aac, 48000 Hz, 2 kanal"
+    },
+    {
+      "id": "format.frames",
+      "title": "Kare sayısı",
+      "status": "pass",
+      "detail": "1800 kare (beklenen 1800)"
+    },
+    {
+      "id": "format.duration",
+      "title": "Süre",
+      "status": "pass",
+      "detail": "60.000 sn (beklenen 60.000 sn)"
+    },
+    {
+      "id": "format.size",
+      "title": "Dosya boyutu",
+      "status": "pass",
+      "detail": "63.4 MB, 8.5 Mbit/sn"
+    },
+    {
+      "id": "picture.dark",
+      "title": "Siyah / boş kare",
+      "status": "pass",
+      "detail": "Kapanış dışında karanlık kare yok (en düşük ortalama parlaklık 72.9)"
+    },
+    {
+      "id": "picture.frozen",
+      "title": "Donmuş görüntü",
+      "status": "pass",
+      "detail": "0,7 sn'den uzun donma yok"
+    },
+    {
+      "id": "boundary.15",
+      "title": "15. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 2.26 (çevresindeki karelerde 1.32, oran 1.71), parlaklık adımı 0.27"
+    },
+    {
+      "id": "boundary.30",
+      "title": "30. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 3.00 (çevresindeki karelerde 2.43, oran 1.23), parlaklık adımı 0.17"
+    },
+    {
+      "id": "boundary.45",
+      "title": "45. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 2.78 (çevresindeki karelerde 1.67, oran 1.66), parlaklık adımı 0.47"
+    },
+    {
+      "id": "picture.cuts",
+      "title": "Beklenmeyen sıçrama",
+      "status": "pass",
+      "detail": "Film boyunca plansız ani değişim yok (tipik kare farkı 1.96, en büyük 26.13; planlı kesme: 0)"
+    },
+    {
+      "id": "boundary.equivalence",
+      "title": "Parçalı render = tek parça render",
+      "status": "pass",
+      "detail": "Birleşim kareleri, aynı karelerin doğrudan (parçasız) render'ıyla karşılaştırıldı. 15. sn: 29.1 dB (birleşimden uzak karelerde 28.4 dB); 30. sn: 30.0 dB (birleşimden uzak karelerde 29.4 dB); 45. sn: 29.5 dB (birleşimden uzak karelerde 28.2 dB). Fark yalnızca video sıkıştırmasından."
+    },
+    {
+      "id": "audio.loudness",
+      "title": "Ses yüksekliği",
+      "status": "pass",
+      "detail": "-14.2 LUFS (hedef -14), dinamik aralık 6.1 LU"
+    },
+    {
+      "id": "audio.peak",
+      "title": "Tepe seviyesi",
+      "status": "pass",
+      "detail": "-1.3 dBFS (sınır -1)"
+    },
+    {
+      "id": "audio.silence",
+      "title": "Sessiz boşluk",
+      "status": "pass",
+      "detail": "0,8 sn'den uzun sessizlik yok"
+    },
+    {
+      "id": "audio.boundary.15",
+      "title": "15. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -26.3 dB, sonra -24.0 dB"
+    },
+    {
+      "id": "audio.boundary.30",
+      "title": "30. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -21.9 dB, sonra -23.9 dB"
+    },
+    {
+      "id": "audio.boundary.45",
+      "title": "45. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -12.5 dB, sonra -12.0 dB"
+    },
+    {
+      "id": "audio.bursts",
+      "title": "Ses patlaması",
+      "status": "warn",
+      "detail": "6 kısa patlama adayı"
+    },
+    {
+      "id": "narration.sync",
+      "title": "Seslendirme - altyazı eşzamanı",
+      "status": "pass",
+      "detail": "Teslim edilen dosyadaki ses, altyazı zamanlarının alındığı seslendirme parçasına göre 5.0 ms kaymış"
+    },
+    {
+      "id": "narration.readback",
+      "title": "Seslendirme doğruluğu (konuşma tanıma)",
+      "status": "pass",
+      "detail": "16 satırın tümü yazıldığı gibi geri okundu"
+    },
+    {
+      "id": "narration.fits",
+      "title": "Seslendirme süreye sığıyor",
+      "status": "pass",
+      "detail": "Son satır 57.11. sn'de bitiyor"
+    },
+    {
+      "id": "plan.continuity",
+      "title": "Plan düzeyi süreklilik",
+      "status": "pass",
+      "detail": "Tek karede en büyük kamera dönüşü 0°, pozlama adımı 1x"
+    },
+    {
+      "id": "plan.sources",
+      "title": "Kaynak ve lisans kayıtları",
+      "status": "pass",
+      "detail": "5 gerçek 6 kaynağa bağlı; 2 anlatım satırı kaynaklı, 14 satır varsayım/soru olarak etiketli; 18 görsel/ses varlığının tümünde lisans kaydı var"
+    },
+    {
+      "id": "voice.pace",
+      "title": "Ses hızlandırılmadı",
+      "status": "pass",
+      "detail": "Kanal sahibinin verdiği kayıt; kayıttan sonra hız değiştirme yok. Ölçülen hız 8.5 birim/sn; bu ses için örnek ölçümü yok"
+    },
+    {
+      "id": "voice.untouched",
+      "title": "Verilen kayıt değiştirilmedi",
+      "status": "pass",
+      "detail": "Filmin anlatım kanalı, verilen kayıtla örnek örnek karşılaştırıldı: en düşük benzerlik 1.00000 (1 = birebir). Hız, perde ve tını aynı; yalnızca genel seviye ve paragraf aralarındaki sessizlik değişti"
+    },
+    {
+      "id": "voice.peaks",
+      "title": "Son kattaki tepe sınırlayıcı",
+      "status": "pass",
+      "detail": "Filmin son ses katında tek bir tepe sınırlayıcı vardır. Konuşma sırasında 2 ms'lik pencerelerin %0.8'inde 1 dB'den fazla, en çok 2.1 dB indirme yaptı; geri kalan her yerde anlatım +1.9 dB sabit kazançla geçti"
+    },
+    {
+      "id": "voice.licence",
+      "title": "Ses lisansı",
+      "status": "warn",
+      "detail": "Bu sesin yayın hakkı depoda doğrulanamaz; kanal sahibinin beyanına dayanır. ElevenLabs ses kütüphanesi sesi; kayıt kanal sahibinin hesabından üretildi. Yayın hakkı hesabın planına bağlıdır (ElevenLabs ücretsiz planda ticari kullanıma izin vermez)."
+    },
+    {
+      "id": "voice.length",
+      "title": "Metin uzunluğu ve bitiş",
+      "status": "pass",
+      "detail": "93 kelime, 38.51 sn konuşma, 144.9 kelime/dk; son söz 57.11 sn'de biter (film 60 sn)"
+    },
+    {
+      "id": "sync.scenes",
+      "title": "Söz ve görüntü eşleşmesi",
+      "status": "pass",
+      "detail": "16 anlatım satırının her biri, planda kendisi için yazılan sahnenin üzerinde söyleniyor"
+    },
+    {
+      "id": "plan.standard",
+      "title": "Kalite standardı",
+      "status": "pass",
+      "detail": "Plan 2. standarda göre yazılmış: her satırın sahnesi belli, görüntü türleri izinli ve etiketli, anlatıcı sesi lisanslı"
+    },
+    {
+      "id": "plan.providers",
+      "title": "Görsel kaynakları",
+      "status": "pass",
+      "detail": "Her sahne açık bir kaynaktan: plate25d"
+    },
+    {
+      "id": "assets.media",
+      "title": "Görüntü dosyaları kayıtlı",
+      "status": "pass",
+      "detail": "28 görüntü dosyasının tümü depoda ve lisans kaydında"
+    },
+    {
+      "id": "assets.labels",
+      "title": "Görüntü türü ekranda belirtiliyor",
+      "status": "pass",
+      "detail": "Gerçek görüntü ve yapay zekâ görseli kullanan her sahnede ekranda tür etiketi var"
+    }
+  ],
+  "files": {
+    "contactSheet": "studio/productions/ep-002-roma/kareler.jpg",
+    "joins": "studio/productions/ep-002-roma/birlesimler.jpg"
+  },
+  "humanChecklist": [
+    {
+      "id": "voice.natural",
+      "title": "Ses doğallığı",
+      "automated": null,
+      "human": "Ölçülemez. Anlatıcı robotik mi, güven veriyor mu: dinleyerek karar verin.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "voice.turkish",
+      "title": "Türkçe telaffuz",
+      "automated": "narration.readback: pass",
+      "human": "Konuşma tanıma yanlış vurguyu yakalamaz; özel adları ve terimleri dinleyin.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "voice.flow",
+      "title": "Anlatım akıcılığı",
+      "automated": "voice.pace: pass, voice.length: pass",
+      "human": "Duraksamalar doğal mı, cümleler birbirine bağlanıyor mu.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "picture.realism",
+      "title": "Görsel gerçekçilik",
+      "automated": "assets.labels: pass",
+      "human": "Ölçülemez. Hangi sahnenin gerçek, hangisinin canlandırma olduğu etiketli; inandırıcılığı siz değerlendirin.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "picture.motion",
+      "title": "Fiziksel hareket",
+      "automated": null,
+      "human": "Derinlik haritalı fotoğraf sahneleri video değildir; hareketin yapay durup durmadığına bakın.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "picture.characters",
+      "title": "Karakter devamlılığı",
+      "automated": null,
+      "human": "Karakter yalnızca tek sahnede yer alıyorsa değerlendirilecek bir şey yoktur.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "picture.camera",
+      "title": "Kamera kalitesi",
+      "automated": "plan.continuity: pass",
+      "human": "Kamera dönüş ve pozlama sınırları ölçülür; kadrajın güzelliği ölçülmez.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "picture.transitions",
+      "title": "Sahne geçişleri",
+      "automated": "picture.cuts: pass, boundary.equivalence: pass, audio.bursts: warn",
+      "human": "15, 30 ve 45. saniyeleri izleyin: kesinti, atlama ya da yeniden başlama var mı.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "sync",
+      "title": "Ses ve görüntü uyumu",
+      "automated": "narration.sync: pass, sync.scenes: pass",
+      "human": "Önemli kelimelerde görüntü değişiyor mu, efektler olaylarla örtüşüyor mu.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "story",
+      "title": "Hikâye bütünlüğü",
+      "automated": null,
+      "human": "Ölçülemez. Film tek bir bütün gibi mi, dört ayrı parça gibi mi.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "science",
+      "title": "Bilimsel doğruluk",
+      "automated": "plan.sources: pass",
+      "human": "Yalnızca her iddianın bir kaynağa bağlı olduğu denetlenir; kaynağın iddiayı desteklediğini bir insan doğrulamalıdır.",
+      "verdict": "bekliyor"
+    },
+    {
+      "id": "licences",
+      "title": "Lisans uygunluğu",
+      "automated": "plan.sources: pass, assets.media: pass",
+      "human": "Kayıtlar tamdır; lisans metinlerinin yorumu sizdedir.",
+      "verdict": "bekliyor"
+    }
+  ],
+  "limits": [
+    "Otomatik kontrol görüntünün estetik kalitesini, anlatımın akıcılığını ve seslendirmenin doğallığını ölçemez.",
+    "Bilimsel doğruluk için yalnızca 'her iddianın bir kaynağı var mı' denetlenir; kaynağın iddiayı gerçekten destekleyip desteklemediğini bir insan doğrulamalıdır.",
+    "Konuşma tanıma yanlış telaffuzu her zaman yakalayamaz."
+  ]
+}

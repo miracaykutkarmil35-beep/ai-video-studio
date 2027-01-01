@@ -1,0 +1,33 @@
+{
+  "series": "YA ŞÖYLE OLSAYDI?",
+  "tagline": "Bilimin izinde, hayal gücünün sınırında.",
+  "logo": null,
+  "logoNote": "Gerçek bir logo dosyası yok; marka adı sade tipografiyle gösterilir.",
+  "palette": {
+    "night": "#050B1A",
+    "ice": "#EEF3FB",
+    "muted": "#8FA3BF",
+    "accent": "#F5C26B",
+    "accentDeep": "#E08A3C",
+    "cool": "#8EC5FF"
+  },
+  "typography": {
+    "family": "Inter Variable",
+    "licence": "SIL Open Font License 1.1"
+  },
+  "tone": [
+    "Belgesel anlatıcısı: sakin, meraklı, abartısız.",
+    "Gerçek veri ile varsayım ekranda her zaman ayrı etiketlenir.",
+    "Her film bir soruyla açılır, izleyiciye bir soruyla kapanır."
+  ],
+  "categories": [
+    "Bilim",
+    "Uzay",
+    "İnsanlık",
+    "Gelecek",
+    "Teknoloji",
+    "Alternatif tarih",
+    "Doğa",
+    "Varsayımsal dünya senaryoları"
+  ]
+}

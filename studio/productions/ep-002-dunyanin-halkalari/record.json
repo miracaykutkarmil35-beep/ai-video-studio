@@ -1,0 +1,151 @@
+{
+  "id": "ep-002-dunyanin-halkalari",
+  "topicId": "uzay-dunyanin-halkalari",
+  "title": "Dünya'nın da Satürn gibi halkaları olsaydı?",
+  "category": "Uzay",
+  "episode": 2,
+  "status": "review",
+  "createdAt": "2026-12-30T00:09:13.491Z",
+  "updatedAt": "2026-12-30T00:52:56.401Z",
+  "history": [
+    {
+      "at": "2026-12-30T00:09:13.491Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T00:12:58.961Z",
+      "event": "Seslendirme hazır",
+      "detail": "15 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T00:13:13.661Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -2.6 dBFS"
+    },
+    {
+      "at": "2026-12-30T00:20:11.254Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 409 sn"
+    },
+    {
+      "at": "2026-12-30T00:20:14.949Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 415 sn"
+    },
+    {
+      "at": "2026-12-30T00:20:38.532Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 439 sn"
+    },
+    {
+      "at": "2026-12-30T00:21:58.198Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 518 sn"
+    },
+    {
+      "at": "2026-12-30T00:22:15.217Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T00:23:55.577Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "23 geçti, 1 uyarı"
+    },
+    {
+      "at": "2026-12-30T00:23:55.577Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T00:25:25.170Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-30T00:29:11.386Z",
+      "event": "Seslendirme hazır",
+      "detail": "15 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-30T00:29:24.534Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.0 LUFS, tepe -2.6 dBFS"
+    },
+    {
+      "at": "2026-12-30T00:29:33.270Z",
+      "event": "Parça 1/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T00:29:33.270Z",
+      "event": "Parça 2/4 yeniden kullanıldı"
+    },
+    {
+      "at": "2026-12-30T00:33:59.032Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 262 sn"
+    },
+    {
+      "at": "2026-12-30T00:36:07.356Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 390 sn"
+    },
+    {
+      "at": "2026-12-30T00:36:24.358Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-30T00:38:05.442Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "24 geçti, 0 uyarı"
+    },
+    {
+      "at": "2026-12-30T00:38:05.442Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    },
+    {
+      "at": "2026-12-30T00:38:26.832Z",
+      "event": "Film depoya eklendi",
+      "detail": "renders/ya-soyle-olsaydi-02.mp4 (test filmi; sonraki filmler Releases'a yüklenir)"
+    },
+    {
+      "at": "2026-12-30T00:52:56.401Z",
+      "event": "Kapak yeniden üretildi",
+      "detail": "İlk kapak, kapak düzeni yerine altyazılı film karesiyle basılmıştı; düzeltildi"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 225.4,
+    "scoreSeconds": 12.5,
+    "mixSeconds": 2.2,
+    "bundleSeconds": 1.2,
+    "segment2Seconds": 408.6,
+    "segment4Seconds": 415.4,
+    "segment1Seconds": 439.1,
+    "segment3Seconds": 518.3,
+    "renderSeconds": 522.2,
+    "secondsPerFrame": 0.29,
+    "joinSeconds": 3.9,
+    "coverSeconds": 1.7,
+    "qcSeconds": 98.6,
+    "totalSeconds": 882.1,
+    "megabytes": 58.2,
+    "rerenderSeconds": 400.5
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 24,
+    "warn": 0,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-02.mp4",
+    "megabytes": 58.2
+  },
+  "cover": {
+    "file": "studio/productions/ep-002-dunyanin-halkalari/kapak.jpg"
+  }
+}

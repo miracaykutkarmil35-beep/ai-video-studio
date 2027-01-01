@@ -1,0 +1,22 @@
+{
+  "id": "maas-kaynak",
+  "title": "Kaynak yapan işçi",
+  "source": ".cache/reference/maas/2566119.jpg",
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: StockSnap (Pixabay, no. 2566119)",
+  "reference": "Pixabay 2566119",
+  "url": "https://pixabay.com/photos/people-man-work-welder-welding-2566119/",
+  "credit": "StockSnap",
+  "pixabayId": 2566119,
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil; içerik tek başına dağıtılamaz. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "window": {
+    "centre": 0.5,
+    "size": [
+      576,
+      1024
+    ]
+  },
+  "note": "Pixabay'in 1280 piksellik kopyası kullanıldı; dikey kadraj kesildi, 576x1024'e getirildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak ve üretilen katman depoda tutulmaz; bu dosyadan yeniden üretilir.",
+  "depthBlur": 4
+}

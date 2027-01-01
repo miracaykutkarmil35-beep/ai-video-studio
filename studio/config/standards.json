@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "note": "Stüdyonun kalıcı kalite standardı. Üretim hattı (run-slot, produce, qc) bu dosyayı okur ve uygular; CLAUDE.md aynı kuralları plan yazan için anlatır.",
+  "narration": {
+    "startingWordsFor60s": [
+      110,
+      140
+    ],
+    "mustEndBeforeEndSeconds": 1.5,
+    "timeStretchAllowed": false,
+    "maxPaceRatioToSample": 1.15,
+    "oneVoicePerFilm": true,
+    "voiceMustBeLicensedForFilms": true,
+    "everyLineNamesItsScene": true
+  },
+  "picture": {
+    "allowedMedia": [
+      "footage",
+      "render3d",
+      "plate25d",
+      "visualisation"
+    ],
+    "forbidden": [
+      "çizgi film",
+      "vektör illüstrasyon",
+      "emoji",
+      "ikon animasyonu",
+      "yalnızca yakınlaştırılan fotoğraf",
+      "PowerPoint benzeri geçiş"
+    ],
+    "labelOnScreen": {
+      "footage": "real",
+      "plate25d": "generated"
+    },
+    "plateIsNeverCalledVideo": true
+  },
+  "review": {
+    "humanApprovalRequired": true,
+    "inventedScoresAllowed": false,
+    "dailyAutomationNeedsApprovedTestFilm": true
+  }
+}

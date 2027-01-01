@@ -1,0 +1,95 @@
+{
+  "id": "ep-004-maas-v2",
+  "topicId": "ozel-maas",
+  "title": "Herkes aynı maaşı alsaydı? (2. kurgu)",
+  "category": "Ekonomi",
+  "episode": 4,
+  "status": "review",
+  "createdAt": "2026-12-31T11:27:01.028Z",
+  "updatedAt": "2026-12-31T11:41:28.627Z",
+  "history": [
+    {
+      "at": "2026-12-31T11:27:01.029Z",
+      "event": "Üretim başladı",
+      "detail": "4 parça, CRF 23"
+    },
+    {
+      "at": "2026-12-31T11:27:01.066Z",
+      "event": "Seslendirme hazır",
+      "detail": "20 satır doğrulandı"
+    },
+    {
+      "at": "2026-12-31T11:27:38.449Z",
+      "event": "Ses miksi hazır",
+      "detail": "-14.1 LUFS, tepe -1.4 dBFS"
+    },
+    {
+      "at": "2026-12-31T11:38:32.292Z",
+      "event": "Parça 2/4 render edildi",
+      "detail": "kare 450-899, 646 sn"
+    },
+    {
+      "at": "2026-12-31T11:38:36.550Z",
+      "event": "Parça 4/4 render edildi",
+      "detail": "kare 1350-1799, 651 sn"
+    },
+    {
+      "at": "2026-12-31T11:38:40.722Z",
+      "event": "Parça 3/4 render edildi",
+      "detail": "kare 900-1349, 655 sn"
+    },
+    {
+      "at": "2026-12-31T11:39:06.224Z",
+      "event": "Parça 1/4 render edildi",
+      "detail": "kare 0-449, 681 sn"
+    },
+    {
+      "at": "2026-12-31T11:39:25.710Z",
+      "event": "Parçalar birleştirildi",
+      "detail": "1800 kare, yeniden kodlama yok"
+    },
+    {
+      "at": "2026-12-31T11:41:28.627Z",
+      "event": "Otomatik kalite kontrol geçti",
+      "detail": "33 geçti, 2 uyarı"
+    },
+    {
+      "at": "2026-12-31T11:41:28.627Z",
+      "event": "İnceleme bekliyor",
+      "detail": "Yayın için kullanıcı onayı gerekli"
+    }
+  ],
+  "metrics": {
+    "narrationSeconds": 0.4,
+    "scoreSeconds": 35.2,
+    "mixSeconds": 2.2,
+    "bundleSeconds": 1.2,
+    "segment2Seconds": 646.1,
+    "segment4Seconds": 651.3,
+    "segment3Seconds": 655.4,
+    "segment1Seconds": 681.3,
+    "renderSeconds": 685.4,
+    "secondsPerFrame": 0.381,
+    "joinSeconds": 3.5,
+    "coverSeconds": 2.3,
+    "qcSeconds": 119.9,
+    "totalSeconds": 866.9,
+    "megabytes": 63.9
+  },
+  "qc": {
+    "automated": "pass",
+    "pass": 33,
+    "warn": 2,
+    "fail": 0
+  },
+  "video": {
+    "file": "renders/ya-soyle-olsaydi-04-maas-v2.mp4",
+    "megabytes": 63.9
+  },
+  "cover": {
+    "file": "studio/productions/ep-004-maas-v2/kapak.jpg"
+  },
+  "subtitles": {
+    "file": "studio/productions/ep-004-maas-v2/altyazi.srt"
+  }
+}

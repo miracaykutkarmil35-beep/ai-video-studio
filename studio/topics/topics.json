@@ -1,0 +1,2006 @@
+{
+  "version": 1,
+  "note": "Durumlar: available (kullanılabilir), reserved (üretimde), review (inceleme bekliyor), used (kullanıldı), skipped (atlandı). Bir konu yalnızca bir kez üretilir.",
+  "topics": [
+    {
+      "id": "t-001",
+      "question": "Dünya'nın da Satürn gibi halkaları olsaydı?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "review",
+      "productionId": "ep-002-dunyanin-halkalari",
+      "producedAt": "2026-12-30T00:38:26.832Z"
+    },
+    {
+      "id": "t-002",
+      "question": "Ay bir anda yok olsaydı?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-003",
+      "question": "Dünya'nın iki Ay'ı olsaydı?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-004",
+      "question": "Ay, Dünya'ya şimdikinin yarısı kadar yakın olsaydı?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-005",
+      "question": "Dünya dönmeyi bıraksaydı?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-006",
+      "question": "Dünya'nın eksen eğikliği hiç olmasaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-007",
+      "question": "Bir gün 24 değil 8 saat sürseydi?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-008",
+      "question": "Dünya'nın bir yüzü hep Güneş'e baksaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-009",
+      "question": "Güneş bir anda sönseydi?",
+      "category": "Uzay",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-010",
+      "question": "Dünya, Güneş'e Venüs kadar yakın olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-011",
+      "question": "Dünya, Güneş'e Mars kadar uzak olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-012",
+      "question": "Gökyüzünde iki Güneş olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-013",
+      "question": "Dünya ters yöne dönseydi?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-014",
+      "question": "Ay'ın da kalın bir atmosferi olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-015",
+      "question": "Mars'ın okyanusları hâlâ yerinde olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-016",
+      "question": "Jüpiter hiç var olmasaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-017",
+      "question": "Güneş Sistemi'nde Dünya'ya ikiz bir gezegen daha olsaydı?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-018",
+      "question": "Dünya bir gaz devinin uydusu olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-019",
+      "question": "Samanyolu'nun merkezine yakın bir yıldızın çevresinde yaşasaydık?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-020",
+      "question": "Yakınımızdaki bir yıldız süpernova olarak patlasaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-021",
+      "question": "Güneş, kırmızı bir cüce yıldız olsaydı?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-022",
+      "question": "Dünya'nın yerçekimi iki katı olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-023",
+      "question": "Gece gökyüzünde hiç yıldız görünmeseydi?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-024",
+      "question": "Işık hızı saatte yalnızca 100 kilometre olsaydı?",
+      "category": "Uzay",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-025",
+      "question": "Uzay sessiz değil, sesi iletebilen bir ortam olsaydı?",
+      "category": "Uzay",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-026",
+      "question": "Dünya'nın manyetik alanı bir günde kaybolsaydı?",
+      "category": "Bilim",
+      "priority": 1,
+      "kit": "world",
+      "status": "review",
+      "productionId": "ep-002-manyetik-kalkan",
+      "producedAt": "2026-12-30T09:19:53.000Z"
+    },
+    {
+      "id": "t-027",
+      "question": "Atmosferdeki oksijen oranı iki katına çıksaydı?",
+      "category": "Bilim",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-028",
+      "question": "Ozon tabakası tamamen yok olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-029",
+      "question": "Gökyüzü mavi değil yeşil olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-030",
+      "question": "Dünya'nın atmosferi Mars'ınki kadar ince olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-031",
+      "question": "Su 0 derecede değil 20 derecede donsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-032",
+      "question": "Buz suda batsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-033",
+      "question": "Sürtünme kuvveti bir anda ortadan kalksaydı?",
+      "category": "Bilim",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-034",
+      "question": "İnsan gözü kızılötesi ışığı görebilseydi?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-035",
+      "question": "Ses, ışıktan hızlı yayılsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-036",
+      "question": "Periyodik tabloda demir hiç olmasaydı?",
+      "category": "Bilim",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-037",
+      "question": "Vücudumuzdaki bakterilerin tümü yok olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-038",
+      "question": "Antibiyotikler hiç keşfedilmeseydi?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-039",
+      "question": "İnsanlar fotosentez yapabilseydi?",
+      "category": "Bilim",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-040",
+      "question": "Uyumaya hiç ihtiyaç duymasaydık?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-041",
+      "question": "Beynimizin kapasitesi iki katı olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-042",
+      "question": "DNA'mız dört değil altı harfli olsaydı?",
+      "category": "Bilim",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-043",
+      "question": "Virüsler hiç var olmasaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-044",
+      "question": "Mutlak sıfıra gerçekten ulaşabilseydik?",
+      "category": "Bilim",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-045",
+      "question": "Yerçekimi her yıl biraz azalsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-046",
+      "question": "Hava gözle görülebilir olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-047",
+      "question": "Zaman herkes için aynı hızda akmasaydı?",
+      "category": "Bilim",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-048",
+      "question": "Tuz, tatlı sularda da denizlerdeki kadar bol olsaydı?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-049",
+      "question": "Elektronlar pozitif, protonlar negatif yüklü olsaydı?",
+      "category": "Bilim",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-050",
+      "question": "Acıyı hiç hissetmeseydik?",
+      "category": "Bilim",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-051",
+      "question": "İnsanlar 200 yıl yaşayabilseydi?",
+      "category": "İnsanlık",
+      "priority": 1,
+      "kit": null,
+      "status": "used",
+      "productionId": "ya-soyle-olsaydi-01",
+      "producedAt": null
+    },
+    {
+      "id": "t-052",
+      "question": "Dünyada tek bir dil konuşulsaydı?",
+      "category": "İnsanlık",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-053",
+      "question": "Para hiç icat edilmeseydi?",
+      "category": "İnsanlık",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-054",
+      "question": "İnsanlar gece hayvanı olsaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-055",
+      "question": "Herkes aynı anda aynı rüyayı görseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-056",
+      "question": "İnsanlar yalan söyleyemeseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-057",
+      "question": "Hiç kimse unutmasaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-058",
+      "question": "Dünya nüfusunun tamamı tek bir şehirde yaşasaydı?",
+      "category": "İnsanlık",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-059",
+      "question": "Yazı hiç icat edilmeseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-060",
+      "question": "İnsanlar kış uykusuna yatsaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-061",
+      "question": "Herkes yalnızca dört saat çalışsaydı?",
+      "category": "İnsanlık",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-062",
+      "question": "Dünyada sınırlar hiç olmasaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-063",
+      "question": "İnsanların ortalama boyu üç metre olsaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-064",
+      "question": "Müzik hiç var olmasaydı?",
+      "category": "İnsanlık",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-065",
+      "question": "Herkes aynı gün doğsaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-066",
+      "question": "İnsanlar düşünceleri duyabilseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-067",
+      "question": "Renkleri hiç göremeseydik?",
+      "category": "İnsanlık",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-068",
+      "question": "Çocukluk 30 yıl sürseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-069",
+      "question": "Dünya nüfusu yalnızca bir milyon olsaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-070",
+      "question": "Saatler ve takvim hiç icat edilmeseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-071",
+      "question": "İnsanlar yalnızca bitkilerle beslenseydi?",
+      "category": "İnsanlık",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-072",
+      "question": "Şehirler hiç kurulmasaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-073",
+      "question": "Herkesin serveti bir gecede eşitlenseydi?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-074",
+      "question": "İnsanların kuyruğu olsaydı?",
+      "category": "İnsanlık",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-075",
+      "question": "Utanma duygusu hiç olmasaydı?",
+      "category": "İnsanlık",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-076",
+      "question": "İnsanlık yarın Dünya'yı terk etmek zorunda kalsaydı?",
+      "category": "Gelecek",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-077",
+      "question": "Yörüngeye çıkan bir uzay asansörü inşa edilseydi?",
+      "category": "Gelecek",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-078",
+      "question": "Ay'da bir milyon kişilik bir şehir kurulsaydı?",
+      "category": "Gelecek",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-079",
+      "question": "Dünya'nın çevresine dev bir güneş kalkanı yerleştirilseydi?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-080",
+      "question": "Geceleri yörüngedeki aynalarla aydınlatsaydık?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-081",
+      "question": "Yaşlanma tamamen durdurulabilseydi?",
+      "category": "Gelecek",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-082",
+      "question": "Mars'a ilk yerleşimciler yarın inseydi?",
+      "category": "Gelecek",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-083",
+      "question": "Tüm enerjimizi füzyondan elde etseydik?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-084",
+      "question": "Et tamamen laboratuvarda üretilseydi?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-085",
+      "question": "Okullar tamamen ortadan kalksaydı?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-086",
+      "question": "Herkes haftada yalnızca üç gün çalışsaydı?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-087",
+      "question": "Uyku bir hapla yerine konabilseydi?",
+      "category": "Gelecek",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-088",
+      "question": "Anılar başka birine aktarılabilseydi?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-089",
+      "question": "Şehirler denizin üzerine kurulsaydı?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-090",
+      "question": "Okyanusların dibinde yaşamaya başlasaydık?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-091",
+      "question": "Nakit para tamamen kalksaydı?",
+      "category": "Gelecek",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-092",
+      "question": "Tüm arabalar sürücüsüz olsaydı?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-093",
+      "question": "İklimi istediğimiz gibi ayarlayabilseydik?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-094",
+      "question": "Nesli tükenen türleri geri getirebilseydik?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-095",
+      "question": "Dünya'da tek bir ortak saat dilimi kullanılsaydı?",
+      "category": "Gelecek",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-096",
+      "question": "Çöp diye bir şey kalmasaydı?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-097",
+      "question": "Asteroitlerden maden çıkarmaya başlasaydık?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-098",
+      "question": "İnsanlar başka bir yıldıza yüz yıl sürecek bir yolculuğa çıksaydı?",
+      "category": "Gelecek",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-099",
+      "question": "Tüm hastalıklar doğmadan önce düzeltilebilseydi?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-100",
+      "question": "Bir gün Dünya dışı bir sinyal alsaydık?",
+      "category": "Gelecek",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-101",
+      "question": "İnternet bir gün tamamen çökseydi?",
+      "category": "Teknoloji",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-102",
+      "question": "Dünyadaki tüm elektrik bir hafta kesilseydi?",
+      "category": "Teknoloji",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-103",
+      "question": "Yörüngedeki tüm uydular aynı anda dursaydı?",
+      "category": "Teknoloji",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-104",
+      "question": "GPS bir gecede çalışmayı bıraksaydı?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-105",
+      "question": "Dünyadaki tüm ışıklar aynı anda sönseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-106",
+      "question": "Yapay zekâ tüm işleri yapabilseydi?",
+      "category": "Teknoloji",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-107",
+      "question": "Akıllı telefonlar hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-108",
+      "question": "Piller hiç bitmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-109",
+      "question": "Işınlanma mümkün olsaydı?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-110",
+      "question": "Herkesin evinde bir robot yardımcı olsaydı?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-111",
+      "question": "Tüm şifreler bir anda kırılabilseydi?",
+      "category": "Teknoloji",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-112",
+      "question": "Tekerlek hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-113",
+      "question": "Matbaa hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-114",
+      "question": "Uçaklar hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-115",
+      "question": "Plastik hiç bulunmasaydı?",
+      "category": "Teknoloji",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-116",
+      "question": "Bilgisayarlar sıcaklık üretmeseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-117",
+      "question": "Kablosuz elektrik her yere ulaşsaydı?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-118",
+      "question": "Sosyal medya bir günde kapansaydı?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-119",
+      "question": "Fotoğraf makinesi hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-120",
+      "question": "Her şeyi üç boyutlu yazıcıyla evde üretebilseydik?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-121",
+      "question": "Kuantum bilgisayarlar herkesin cebine girseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-122",
+      "question": "Saat hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-123",
+      "question": "Düşünceyle yazı yazabilseydik?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-124",
+      "question": "Tüm veriler bir anda silinseydi?",
+      "category": "Teknoloji",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-125",
+      "question": "Motor hiç icat edilmeseydi?",
+      "category": "Teknoloji",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-126",
+      "question": "Dinozorları yok eden asteroit Dünya'yı ıskalasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-127",
+      "question": "Kıtalar hiç ayrılmasaydı, Pangea hâlâ tek parça olsaydı?",
+      "category": "Alternatif tarih",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-128",
+      "question": "Son buzul çağı hiç bitmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-129",
+      "question": "Akdeniz yeniden kurusaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-130",
+      "question": "Bering Kara Köprüsü hâlâ yerinde olsaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-131",
+      "question": "İskenderiye Kütüphanesi hiç yanmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-132",
+      "question": "Roma İmparatorluğu hiç yıkılmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 1,
+      "kit": null,
+      "status": "used",
+      "productionId": "ep-002-roma",
+      "producedAt": "2026-12-30"
+    },
+    {
+      "id": "t-133",
+      "question": "Sanayi Devrimi bin yıl önce başlasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-134",
+      "question": "Amerika kıtası hiç keşfedilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-135",
+      "question": "İpek Yolu hiç kurulmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-136",
+      "question": "Tarım hiç icat edilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-137",
+      "question": "Neandertaller yok olmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-138",
+      "question": "Ateş hiç kontrol altına alınmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-139",
+      "question": "Kara Veba hiç yaşanmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-140",
+      "question": "Elektrik 500 yıl önce keşfedilseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-141",
+      "question": "İstanbul hiç başkent olmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-142",
+      "question": "Atlar hiç evcilleştirilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-143",
+      "question": "Barut hiç bulunmasaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-144",
+      "question": "Ay'a hiç gidilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-145",
+      "question": "Antik Yunan'daki buhar makinesi geliştirilseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-146",
+      "question": "Sıfır rakamı hiç icat edilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-147",
+      "question": "Buzul çağında insanlar hiç göç etmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-148",
+      "question": "Kâğıt hiç icat edilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-149",
+      "question": "Köpekler hiç evcilleştirilmeseydi?",
+      "category": "Alternatif tarih",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-150",
+      "question": "Göbeklitepe'yi kuranlar yazıyı da bulmuş olsaydı?",
+      "category": "Alternatif tarih",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-151",
+      "question": "Tüm buzullar bir gecede eriseydi?",
+      "category": "Doğa",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-152",
+      "question": "Okyanuslar bir anda kurusaydı?",
+      "category": "Doğa",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-153",
+      "question": "Sahra Çölü yeniden yeşerseydi?",
+      "category": "Doğa",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-154",
+      "question": "Dünya'da hiç bulut olmasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-155",
+      "question": "Amazon ormanları tamamen yok olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-156",
+      "question": "Dünya'nın tamamı okyanuslarla kaplı olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-157",
+      "question": "Gece hiç olmasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-158",
+      "question": "Arılar yok olsaydı?",
+      "category": "Doğa",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-159",
+      "question": "Tüm yanardağlar aynı anda patlasaydı?",
+      "category": "Doğa",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-160",
+      "question": "Ağaçlar yürüyebilseydi?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-161",
+      "question": "Dinozorlar bugün aramızda yaşasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-162",
+      "question": "Böcekler insan boyutunda olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-163",
+      "question": "Okyanuslar tatlı su olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-164",
+      "question": "Hiç yağmur yağmasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-165",
+      "question": "Bitkiler yeşil değil siyah olsaydı?",
+      "category": "Doğa",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-166",
+      "question": "Sivrisinekler tamamen yok olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-167",
+      "question": "Mevsimler hiç değişmeseydi?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-168",
+      "question": "Depremler önceden tam olarak bilinebilseydi?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-169",
+      "question": "Hayvanlar konuşabilseydi?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-170",
+      "question": "Mantarlar yeryüzünden silinseydi?",
+      "category": "Doğa",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-171",
+      "question": "Rüzgâr hiç esmeseydi?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-172",
+      "question": "Köpek balıkları yok olsaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-173",
+      "question": "Kar siyah yağsaydı?",
+      "category": "Doğa",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-174",
+      "question": "Dağlar hiç oluşmasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-175",
+      "question": "Kuşlar hiç uçamasaydı?",
+      "category": "Doğa",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-176",
+      "question": "Dünya küp şeklinde olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-177",
+      "question": "Dünya iki katı büyüklükte olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-178",
+      "question": "Dünya'da hiç kara parçası olmasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 1,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-179",
+      "question": "Dünya'nın yarısı sürekli gece olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-180",
+      "question": "Dünya'da tek bir kıta ve tek bir okyanus olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-181",
+      "question": "Dünya'nın merkezine bir tünel kazılsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-182",
+      "question": "Ekvator boyunca kesintisiz bir sıradağ uzansaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": "world",
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-183",
+      "question": "Herkes aynı anda zıplasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-184",
+      "question": "Yerçekimi beş saniyeliğine kapansaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 1,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-185",
+      "question": "Bir yıl yalnızca 100 gün sürseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-186",
+      "question": "Yeryüzündeki tüm kum altına dönüşseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-187",
+      "question": "Deniz seviyesi 100 metre yükselseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-188",
+      "question": "Dünya'da hiç metal olmasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-189",
+      "question": "Herkes bir günlüğüne görünmez olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-190",
+      "question": "İnsanlar suyun altında nefes alabilseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-191",
+      "question": "İnsanlar uçabilseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-192",
+      "question": "Bir gün Güneş doğmasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-193",
+      "question": "Zaman bir saatliğine dursaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-194",
+      "question": "Her şey olduğundan on kat büyük olsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-195",
+      "question": "Petrol yarın tükenseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-196",
+      "question": "Dünyada hiç tuz olmasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-197",
+      "question": "Tüm insanlar bir yıl boyunca evden çıkmasaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-198",
+      "question": "Gölgemiz bizden bağımsız hareket etseydi?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 3,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-199",
+      "question": "Dünya'nın çekirdeği soğusaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    },
+    {
+      "id": "t-200",
+      "question": "Gökten yağmur yerine tuzlu su yağsaydı?",
+      "category": "Varsayımsal dünya senaryoları",
+      "priority": 2,
+      "kit": null,
+      "status": "available",
+      "productionId": null,
+      "producedAt": null
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "production": "ep-002-dunyanin-halkalari",
+  "checkedAt": "2026-12-30T00:38:04.761Z",
+  "automated": "pass",
+  "humanReview": "pending",
+  "summary": {
+    "pass": 24,
+    "warn": 0,
+    "fail": 0
+  },
+  "boundaries": [
+    {
+      "seconds": 15,
+      "frameDifference": 0.716,
+      "neighbourDifference": 0.685,
+      "ratio": 1.05
+    },
+    {
+      "seconds": 30,
+      "frameDifference": 10.606,
+      "neighbourDifference": 12.979,
+      "ratio": 0.82
+    },
+    {
+      "seconds": 45,
+      "frameDifference": 1.426,
+      "neighbourDifference": 0.94,
+      "ratio": 1.52
+    }
+  ],
+  "checks": [
+    {
+      "id": "format.video",
+      "title": "Görüntü biçimi",
+      "status": "pass",
+      "detail": "h264 High, 1080x1920, 30/1 fps, yuv420p, bt709"
+    },
+    {
+      "id": "format.audio",
+      "title": "Ses biçimi",
+      "status": "pass",
+      "detail": "aac, 48000 Hz, 2 kanal"
+    },
+    {
+      "id": "format.frames",
+      "title": "Kare sayısı",
+      "status": "pass",
+      "detail": "1800 kare (beklenen 1800)"
+    },
+    {
+      "id": "format.duration",
+      "title": "Süre",
+      "status": "pass",
+      "detail": "60.000 sn (beklenen 60.000 sn)"
+    },
+    {
+      "id": "format.size",
+      "title": "Dosya boyutu",
+      "status": "pass",
+      "detail": "58.2 MB, 7.8 Mbit/sn"
+    },
+    {
+      "id": "picture.dark",
+      "title": "Siyah / boş kare",
+      "status": "pass",
+      "detail": "Kapanış dışında karanlık kare yok (en düşük ortalama parlaklık 19.6)"
+    },
+    {
+      "id": "picture.frozen",
+      "title": "Donmuş görüntü",
+      "status": "pass",
+      "detail": "0,7 sn'den uzun donma yok"
+    },
+    {
+      "id": "boundary.15",
+      "title": "15. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 0.72 (çevresindeki karelerde 0.69, oran 1.05), parlaklık adımı 0.23"
+    },
+    {
+      "id": "boundary.30",
+      "title": "30. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 10.61 (çevresindeki karelerde 12.98, oran 0.82), parlaklık adımı 0.40"
+    },
+    {
+      "id": "boundary.45",
+      "title": "45. saniye: parça birleşimi",
+      "status": "pass",
+      "detail": "Kareler arası fark 1.43 (çevresindeki karelerde 0.94, oran 1.52), parlaklık adımı 0.07"
+    },
+    {
+      "id": "picture.cuts",
+      "title": "Beklenmeyen sıçrama",
+      "status": "pass",
+      "detail": "Film boyunca plansız ani değişim yok (tipik kare farkı 1.19, en büyük 45.85; planlı kesme: 0)"
+    },
+    {
+      "id": "boundary.equivalence",
+      "title": "Parçalı render = tek parça render",
+      "status": "pass",
+      "detail": "Birleşim kareleri, aynı karelerin doğrudan (parçasız) render'ıyla karşılaştırıldı. 15. sn: 37.4 dB (birleşimden uzak karelerde 37.6 dB); 30. sn: 29.3 dB (birleşimden uzak karelerde 27.7 dB); 45. sn: 29.8 dB (birleşimden uzak karelerde 31.7 dB). Fark yalnızca video sıkıştırmasından."
+    },
+    {
+      "id": "audio.loudness",
+      "title": "Ses yüksekliği",
+      "status": "pass",
+      "detail": "-14.0 LUFS (hedef -14), dinamik aralık 2.5 LU"
+    },
+    {
+      "id": "audio.peak",
+      "title": "Tepe seviyesi",
+      "status": "pass",
+      "detail": "-2.6 dBFS (sınır -1)"
+    },
+    {
+      "id": "audio.silence",
+      "title": "Sessiz boşluk",
+      "status": "pass",
+      "detail": "0,8 sn'den uzun sessizlik yok"
+    },
+    {
+      "id": "audio.boundary.15",
+      "title": "15. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -22.9 dB, sonra -21.6 dB"
+    },
+    {
+      "id": "audio.boundary.30",
+      "title": "30. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -23.3 dB, sonra -21.8 dB"
+    },
+    {
+      "id": "audio.boundary.45",
+      "title": "45. saniye: ses sürekliliği",
+      "status": "pass",
+      "detail": "Sınırdan önce -28.4 dB, sonra -24.0 dB"
+    },
+    {
+      "id": "audio.bursts",
+      "title": "Ses patlaması",
+      "status": "pass",
+      "detail": "Çevresinden 14 dB'den fazla yüksek ani seviye yok"
+    },
+    {
+      "id": "narration.sync",
+      "title": "Seslendirme - altyazı eşzamanı",
+      "status": "pass",
+      "detail": "Teslim edilen dosyadaki ses, altyazı zamanlarının alındığı seslendirme parçasına göre 5.0 ms kaymış"
+    },
+    {
+      "id": "narration.readback",
+      "title": "Seslendirme doğruluğu (konuşma tanıma)",
+      "status": "pass",
+      "detail": "15 satırın tümü yazıldığı gibi geri okundu"
+    },
+    {
+      "id": "narration.fits",
+      "title": "Seslendirme süreye sığıyor",
+      "status": "pass",
+      "detail": "Son satır 59.53. sn'de bitiyor"
+    },
+    {
+      "id": "plan.continuity",
+      "title": "Plan düzeyi süreklilik",
+      "status": "pass",
+      "detail": "Tek karede en büyük kamera dönüşü 5.18°, pozlama adımı 1.077x"
+    },
+    {
+      "id": "plan.sources",
+      "title": "Kaynak ve lisans kayıtları",
+      "status": "pass",
+      "detail": "5 gerçek 6 kaynağa bağlı; 7 anlatım satırı kaynaklı, 8 satır varsayım/soru olarak etiketli; 10 görsel/ses varlığının tümünde lisans kaydı var"
+    }
+  ],
+  "files": {
+    "contactSheet": "studio/productions/ep-002-dunyanin-halkalari/kareler.jpg",
+    "joins": "studio/productions/ep-002-dunyanin-halkalari/birlesimler.jpg"
+  },
+  "limits": [
+    "Otomatik kontrol görüntünün estetik kalitesini, anlatımın akıcılığını ve seslendirmenin doğallığını ölçemez.",
+    "Bilimsel doğruluk için yalnızca 'her iddianın bir kaynağı var mı' denetlenir; kaynağın iddiayı gerçekten destekleyip desteklemediğini bir insan doğrulamalıdır.",
+    "Konuşma tanıma yanlış telaffuzu her zaman yakalayamaz."
+  ]
+}

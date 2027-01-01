@@ -1,0 +1,65 @@
+{
+  "name": "ai-video-studio",
+  "version": "1.0.0",
+  "description": "Modular Remotion studio for brand motion-graphics films",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/bundler": "4.0.552",
+    "@remotion/captions": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/fonts": "4.0.552",
+    "@remotion/layout-utils": "4.0.552",
+    "@remotion/media": "4.0.552",
+    "@remotion/motion-blur": "4.0.552",
+    "@remotion/noise": "4.0.552",
+    "@remotion/paths": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/transitions": "4.0.552",
+    "@remotion/zod-types": "4.0.552",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.552",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "tsx": "4.23.18",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render GeropitalReel out/geropital-reel.mp4",
+    "render:draft": "remotion render GeropitalReel out/geropital-reel-draft.mp4 --scale=0.5 --crf=24 --props='{\"motionBlur\":{\"enabled\":false,\"samples\":1,\"shutterAngle\":180}}'",
+    "render:what-if-200": "remotion render YaSoyleOlsaydi01 out/ya-soyle-olsaydi-01.mp4 --crf=23",
+    "cover:what-if-200": "remotion still YaSoyleOlsaydi01Kapak out/ya-soyle-olsaydi-01-kapak.png",
+    "qc": "node scripts/qc-frames.mjs",
+    "soundtrack": "node scripts/generate-soundtrack.mjs",
+    "score:what-if-200": "node scripts/generate-what-if-200-score.mjs",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src scripts/studio && tsc",
+    "studio:produce": "tsx scripts/studio/produce.ts",
+    "studio:narrate": "python scripts/studio/narrate.py",
+    "studio:conform": "tsx scripts/studio/conform.ts",
+    "studio:handoff": "tsx scripts/studio/handoff.ts",
+    "studio:subtitles": "tsx scripts/studio/subtitles.ts",
+    "studio:voices": "python scripts/studio/voice-samples.py",
+    "studio:continuity": "tsx scripts/studio/continuity.ts",
+    "studio:qc": "tsx scripts/studio/qc.ts",
+    "studio:frames": "tsx scripts/studio/frames.ts",
+    "studio:slot": "tsx scripts/studio/run-slot.ts",
+    "studio:test": "tsx scripts/studio/test-automation.ts",
+    "panel": "npm --prefix panel run dev"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

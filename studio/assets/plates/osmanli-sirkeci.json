@@ -1,0 +1,16 @@
+{
+  "id": "osmanli-sirkeci",
+  "title": "Sirkeci Garı (bugün)",
+  "source": ".cache/reference/osmanli/oi/bcbe8e356b48d0ea.jpg",
+  "crop": [592, 0, 1024, 768],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "origin": "Fotoğraf: David Jones (Flickr), \"Istanbul Sirkeci railway station\"; Open Images Dataset V7 üzerinden",
+  "reference": "Open Images train/bcbe8e356b48d0ea",
+  "url": "https://www.flickr.com/photos/davidcjones/5862392583",
+  "download": "https://open-images-dataset.s3.amazonaws.com/train/bcbe8e356b48d0ea.jpg",
+  "credit": "David Jones (CC BY 2.0)",
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/); lisans ve yazar bilgisi Open Images veri kümesinin kayıtlarından alındı. Atıf gerekir",
+  "note": "Veri kümesindeki 1024 piksellik kopya kullanıldı; dikey kadraj kesildi ve Real-ESRGAN ile dört kat büyütüldü. Görüntünün içeriği değiştirilmedi. Kaynak dosya depoda tutulmaz.",
+  "depthBlur": 4
+}

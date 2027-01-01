@@ -1,0 +1,12 @@
+{
+  "id": "sdo-2017-09-10-limb",
+  "title": "Güneş'in batı kenarı, X8.2 patlamasının ardından oluşan ilmekler",
+  "start": "2017-09-10T16:48:00Z",
+  "stop": "2017-09-10T22:04:00Z",
+  "crop": [3380, 1300, 1620, 2880],
+  "size": [1296, 2304],
+  "interpolate": 3,
+  "fps": 30,
+  "crf": 22,
+  "output": "public/studio/clips/sdo-2017-09-10-limb.mp4"
+}

@@ -1,0 +1,10 @@
+# Narration: Piper voices (CC0) and Whisper read-back through sherpa-onnx.
+# CPU only, no accounts. Gemini voices need GEMINI_API_KEY and nothing extra.
+piper-tts==1.9.3
+sherpa-onnx==2.0.4
+numpy
+
+# Asset builders (scripts/studio/assets): only needed when new footage or
+# plates are prepared, not to produce a film from assets already in the repo.
+#   build-sdo-clip.py : astropy opencv-python-headless
+#   build-plate.py    : torch==2.6.0 opencv-python-headless onnxruntime

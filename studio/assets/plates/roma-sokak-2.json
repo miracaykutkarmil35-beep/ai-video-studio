@@ -1,0 +1,17 @@
+{
+  "id": "roma-sokak-2",
+  "title": "Antik Roma sokağı: togalılar, sancaklar, uzakta Kolezyum",
+  "source": ".cache/reference/roma/kolaj-1.png",
+  "crop": [
+    2,
+    2,
+    395,
+    650
+  ],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.6
+}

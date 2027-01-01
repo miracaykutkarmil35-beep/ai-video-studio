@@ -1,0 +1,17 @@
+{
+  "id": "roma-gri-1",
+  "title": "Kapalı havada Kolezyum ve modern cadde",
+  "source": ".cache/reference/roma/kolaj-5.png",
+  "crop": [
+    804,
+    2,
+    1197,
+    652
+  ],
+  "upscale": 4,
+  "keepPlain": 0.2,
+  "note": "Kanal sahibinin yüklediği yapay zekâ üretimi kolajın tek paneli. Kolajın tamamı filmde kullanılmaz.",
+  "depthBlur": 3.5,
+  "depthDilate": 6,
+  "nearFrom": 0.6
+}

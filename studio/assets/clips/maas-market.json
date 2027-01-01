@@ -1,0 +1,16 @@
+{
+  "id": "maas-market",
+  "title": "Market arabasından reyonlar",
+  "url": "https://pixabay.com/videos/id-47601/",
+  "credit": "Engin_Akyurt",
+  "pixabayId": 47601,
+  "origin": "Pixabay",
+  "licence": "Pixabay İçerik Lisansı: ticari kullanım serbest, kaynak gösterme zorunlu değil. Tanınabilir kişiler için model izni Pixabay tarafından güvence altına alınmaz.",
+  "source": ".cache/clips/pixabay-47601.mp4",
+  "download": "https://cdn.pixabay.com/video/2020/08/19/47601-451623945_large.mp4",
+  "start": 6.0,
+  "duration": 2.7,
+  "centre": 0.5,
+  "zoom": 1,
+  "centreY": 0.5
+}
