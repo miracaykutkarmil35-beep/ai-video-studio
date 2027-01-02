@@ -122,10 +122,14 @@ olup olmadığına kanal sahibi karar verir.
 - **Dudak senkronu.** Bölümler anlatıcı sesiyle ilerler; karakterler
   konuşmaz. Ağız hareketini sese bağlayan bir düzenek yok.
 - **Otomatik senaryo yazarı.** Aşağıya bakın.
-- **ElevenLabs otomatik modu.** Kapalı; anahtar tanımlı değil ve kod yolu
-  yazılmadı.
 
 ## Denenmemiş yollar
+
+- **ElevenLabs otomatik modu** (`scripts/dizi/seslendir.ts`). Yazıldı;
+  ElevenLabs'in yayımladığı API tanımına göre kuruldu ve anahtarsız/yanlış
+  anahtarlı durumlarda doğru biçimde durduğu görüldü. Gerçek bir anahtarla
+  henüz ses üretilmedi. Varsayılan olarak kapalıdır (`seslendirme.mod:
+  "manuel"`).
 
 - `.github/workflows/dizi.yml` GitHub üzerinde hiç çalıştırılmadı. İçindeki
   adımların her biri geliştirme ortamında elle çalıştırıldı, ama iş akışının
@@ -188,6 +192,15 @@ dizin olarak `panel` seçin ve şu ortam değişkenlerini tanımlayın:
   yazabilmesi ve işçiyi başlatabilmesi için. Jetonun bu depoda `Contents` ve
   `Actions` için okuma-yazma yetkisi olmalıdır.
 
+Otomatik seslendirme için ayrıca GitHub deposunda `ELEVENLABS_API_KEY` adlı
+bir gizli değişken gerekir (Settings → Secrets and variables → Actions). Ses
+kimliği gizli değildir; panelde Dizi → Ayarlar sayfasından girilir.
+
+Otomatik mod açıkken işçi, kaydı olmayan bölümü ElevenLabs hesabınıza
+okutur. Önce hesabın kalan kredisine bakar; metin sığmıyorsa üretim durur ve
+bölüm `Başarısız` olarak işaretlenir. Ek kredi satın alınmaz. Sizin
+yüklediğiniz bir kayıt varsa o kullanılır; üzerine yazılmaz.
+
 Anahtarlar yalnızca Vercel ve GitHub'ın gizli değişkenlerinde durur; depoya
 ya da tarayıcıya gönderilen koda yazılmaz.
 
@@ -198,6 +211,7 @@ npx tsx scripts/dizi/conform.ts yanlis-numara 1    # planı zamanla
 npx tsx scripts/dizi/uret.ts yanlis-numara 1       # seslendirmeli üretim
 npx tsx scripts/dizi/uret.ts yanlis-numara 1 --taslak   # seslendirmesiz taslak
 npx tsx scripts/dizi/kontrol.ts yanlis-numara 1    # kalite kontrol
+npx tsx scripts/dizi/seslendir.ts --hesap          # ElevenLabs planı, kredisi, sesleri
 scripts/dizi/blender/fetch_assets.sh               # yeni karakter için araçlar
 ```
 

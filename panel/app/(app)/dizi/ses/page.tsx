@@ -27,12 +27,20 @@ const VoiceCentre = async () => {
         <Row
           title="Manuel mod"
           sub="Metni kopyalayın, ElevenLabs'te okutun, MP3'ü bölümün sayfasından yükleyin. Görüntü ve altyazı kaydın gerçek zamanlarına göre çizilir."
-          value={<span className="pill good">Açık</span>}
+          value={
+            <span className={`pill ${settings.seslendirme.mod === "manuel" ? "good" : ""}`}>
+              {settings.seslendirme.mod === "manuel" ? "Açık" : "Yedek"}
+            </span>
+          }
         />
         <Row
           title="Otomatik mod"
           sub={`${settings.seslendirme.otomatik.not} Gerekenler: ${settings.seslendirme.otomatik.gerekenler.join(", ")}.`}
-          value={<span className="pill">Kapalı</span>}
+          value={
+            <span className={`pill ${settings.seslendirme.mod === "otomatik" ? "warn" : ""}`}>
+              {settings.seslendirme.mod === "otomatik" ? "Açık" : "Kapalı"}
+            </span>
+          }
         />
       </div>
       <p className="note">

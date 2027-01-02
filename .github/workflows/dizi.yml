@@ -91,6 +91,16 @@ jobs:
           path: .cache/whisper-small
           key: sherpa-whisper-small
 
+      # Automatic mode only (dizi/ayarlar.json): the owner's ElevenLabs
+      # account reads the episode. Does nothing in manual mode or when a
+      # recording is already there; stops when the account's credits do not
+      # cover the text.
+      - name: Automatic narration
+        if: steps.plan.outputs.karar == 'uret' && inputs.taslak != 'true'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: npx tsx scripts/dizi/seslendir.ts "${{ steps.plan.outputs.dizi }}" "${{ steps.plan.outputs.bolum }}"
+
       # The recording is listened to, never altered: this only measures when
       # each line and word is spoken.
       - name: Measure the narration

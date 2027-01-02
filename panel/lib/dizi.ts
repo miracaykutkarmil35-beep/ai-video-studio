@@ -141,7 +141,14 @@ export type DiziSettings = {
   seslendirme: {
     mod: "manuel" | "otomatik";
     anlatici: string;
-    otomatik: { durum: string; gerekenler: string[]; not: string };
+    otomatik: {
+      durum: string;
+      sesKimligi?: string;
+      sesAdi?: string;
+      model?: string;
+      gerekenler: string[];
+      not: string;
+    };
   };
   yazar: { saglayici: string; not: string };
   secimModu: boolean;

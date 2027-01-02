@@ -7,9 +7,10 @@
  * Daily production is off by default (dizi/ayarlar.json -> otomasyon.acik).
  * While it is off, the scheduled run ends here in seconds and nothing is
  * rendered. When it is on, the worker takes the first episode of the active
- * series whose narration recording has been uploaded and that has not been
- * produced with it yet. An episode without a recording is never produced by
- * the schedule: no other voice is put in the narrator's place.
+ * series that has a narration and has not been produced with it yet: in
+ * manual mode that means an uploaded recording, in automatic mode the worker
+ * has the owner's ElevenLabs account read the episode first. No other voice
+ * is ever put in the narrator's place.
  *
  * Writes `dizi`, `bolum` and `karar` to $GITHUB_OUTPUT for the workflow.
  */
@@ -17,7 +18,11 @@ import { appendFileSync } from "node:fs";
 import path from "node:path";
 import { DIZI, type EpisodeRecord, episodePaths, exists, note, readJson, writeJson } from "./lib";
 
-type Settings = { otomasyon: { acik: boolean }; aktifDizi: string | null };
+type Settings = {
+  otomasyon: { acik: boolean };
+  aktifDizi: string | null;
+  seslendirme: { mod: "manuel" | "otomatik" };
+};
 type Series = { id: string; bolumler: { no: number; baslik: string; durum: string }[] };
 
 const output = (values: Record<string, string>) => {
@@ -42,7 +47,10 @@ if (!settings.aktifDizi) {
 const series = readJson<Series>(episodePaths(settings.aktifDizi, 1).series);
 const next = series.bolumler.find((b) => {
   const paths = episodePaths(series.id, b.no);
-  if (!exists(paths.source) || !exists(paths.recording)) {
+  // In manual mode an episode waits for the owner's recording. In automatic
+  // mode the worker has the owner's ElevenLabs account read it first.
+  const voiced = exists(paths.recording) || settings.seslendirme.mod === "otomatik";
+  if (!exists(paths.source) || !voiced) {
     return false;
   }
   const record = exists(paths.record) ? readJson<EpisodeRecord>(paths.record) : null;

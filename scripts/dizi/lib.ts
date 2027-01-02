@@ -86,6 +86,7 @@ export type EpisodeRecord = {
     mod: "manuel" | "otomatik";
     durum: "bekleniyor" | "yuklendi" | "hizalandi";
     dosya?: string;
+    yuklendi?: string;
     sure?: number;
   };
   video?: { dosya: string; megabayt: number; sure: number; taslak: boolean; uretildi: string };

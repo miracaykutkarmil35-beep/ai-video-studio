@@ -2,7 +2,10 @@
   "otomasyon": {
     "acik": false,
     "saatDilimi": "Europe/Istanbul",
-    "saatler": ["12:30", "20:30"],
+    "saatler": [
+      "12:30",
+      "20:30"
+    ],
     "gunlukBolum": 2,
     "not": "Kapalıyken zamanlanmış görev saniyeler içinde biter ve hiçbir şey üretmez. Yalnızca kanal sahibi bir test bölümünü onayladıktan sonra, onun isteğiyle açılır."
   },
@@ -12,8 +15,15 @@
     "anlatici": "Atakan (ElevenLabs, kanal sahibinin hesabı)",
     "otomatik": {
       "durum": "kapalı",
-      "gerekenler": ["ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"],
-      "not": "Otomatik mod ElevenLabs API erişimi ister; bu ücretli bir özelliktir ve kanal sahibinin onayı olmadan açılmaz. Henüz denenmedi."
+      "sesKimligi": "",
+      "sesAdi": "",
+      "model": "eleven_multilingual_v2",
+      "kararlilik": 0.5,
+      "benzerlik": 0.75,
+      "gerekenler": [
+        "ELEVENLABS_API_KEY"
+      ],
+      "not": "Otomatik mod, ElevenLabs hesabınızın API anahtarıyla çalışır ve hesabınızın kredisini harcar (bölüm başına yaklaşık 650 karakter). Anahtar yalnızca gizli değişken olarak girilir. Kredi yetmezse üretim durur; ek kredi satın alınmaz."
     }
   },
   "yazar": {

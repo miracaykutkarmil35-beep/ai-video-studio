@@ -385,6 +385,18 @@ export const saveDiziSettings = async (form: FormData) => {
   settings.otomasyon.saatler = times.sort();
   settings.otomasyon.acik = wantsOn;
   settings.secimModu = form.get("secim") === "on";
+  const voiceId = text(form, "sesKimligi", 64);
+  if (voiceId && !/^[A-Za-z0-9]{8,64}$/.test(voiceId)) {
+    back("/dizi/ayarlar", "Ses kimliği yalnızca harf ve rakamdan oluşur.");
+  }
+  const wantsAuto = form.get("sesModu") === "otomatik";
+  if (wantsAuto && !voiceId) {
+    back("/dizi/ayarlar", "Otomatik seslendirme için önce bir ses kimliği girin.");
+  }
+  settings.seslendirme.mod = wantsAuto ? "otomatik" : "manuel";
+  settings.seslendirme.otomatik.durum = wantsAuto ? "açık" : "kapalı";
+  settings.seslendirme.otomatik.sesKimligi = voiceId;
+  settings.seslendirme.otomatik.sesAdi = text(form, "sesAdi", 60);
   await saveDiziJson(DIZI_SETTINGS, settings, "Dizi ayarları güncellendi");
   revalidatePath("/dizi", "layout");
   back("/dizi/ayarlar", "Ayarlar kaydedildi.");
