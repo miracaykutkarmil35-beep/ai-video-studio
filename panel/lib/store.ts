@@ -18,10 +18,14 @@ export type Store = {
   read(file: string): Promise<string | null>;
   list(dir: string): Promise<string[]>;
   write(file: string, content: string, message: string): Promise<void>;
+  /** Writes a binary file (an uploaded recording). */
+  writeBinary(file: string, bytes: Uint8Array, message: string): Promise<void>;
   /** Raw bytes of a repository file (GitHub only), optionally a byte range. */
   fetchRaw?(file: string, range: string | null): Promise<Response>;
   /** Starts the production workflow. Absent when it cannot be started from here. */
   dispatch?(inputs: Record<string, string>): Promise<void>;
+  /** Starts another workflow of the repository by its file name. */
+  dispatchWorkflow?(workflow: string, inputs: Record<string, string>): Promise<void>;
 };
 
 export const LOCAL_ROOT = path.resolve(
@@ -43,6 +47,11 @@ const local = (): Store => ({
     const full = path.join(LOCAL_ROOT, file);
     await mkdir(path.dirname(full), { recursive: true });
     await writeFile(full, content);
+  },
+  writeBinary: async (file, bytes) => {
+    const full = path.join(LOCAL_ROOT, file);
+    await mkdir(path.dirname(full), { recursive: true });
+    await writeFile(full, bytes);
   },
 });
 
@@ -119,6 +128,26 @@ const github = (repo: string, branch: string, token: string): Store => {
         throw new Error(`GitHub ${response.status}: ${file} kaydedilemedi`);
       }
     },
+    writeBinary: async (file, bytes, message) => {
+      const current = await api(
+        `contents/${encode(file)}?ref=${encodeURIComponent(branch)}`,
+      );
+      const sha = current.ok
+        ? ((await current.json()) as { sha: string }).sha
+        : undefined;
+      const response = await api(`contents/${encode(file)}`, {
+        method: "PUT",
+        body: JSON.stringify({
+          message,
+          branch,
+          sha,
+          content: Buffer.from(bytes).toString("base64"),
+        }),
+      });
+      if (!response.ok) {
+        throw new Error(`GitHub ${response.status}: ${file} yüklenemedi`);
+      }
+    },
     fetchRaw: async (file, range) => {
       const url = `https://raw.githubusercontent.com/${repo}/${encode(branch)}/${encode(file)}`;
       const headers: Record<string, string> = range ? { Range: range } : {};
@@ -137,6 +166,15 @@ const github = (repo: string, branch: string, token: string): Store => {
         method: "POST",
         body: JSON.stringify({ ref: branch, inputs }),
       });
+      if (!response.ok) {
+        throw new Error(`GitHub ${response.status}: iş akışı başlatılamadı`);
+      }
+    },
+    dispatchWorkflow: async (workflow, inputs) => {
+      const response = await api(
+        `actions/workflows/${encodeURIComponent(workflow)}/dispatches`,
+        { method: "POST", body: JSON.stringify({ ref: branch, inputs }) },
+      );
       if (!response.ok) {
         throw new Error(`GitHub ${response.status}: iş akışı başlatılamadı`);
       }

@@ -17,12 +17,15 @@ const TYPES: Record<string, string> = {
   ".png": "image/png",
   ".jpg": "image/jpeg",
   ".m4a": "audio/mp4",
+  ".mp3": "audio/mpeg",
 };
 const ALLOWED = [
   "out/studio/",
   "renders/",
   "studio/productions/",
   "public/studio/voices/",
+  "public/dizi/characters/",
+  "dizi/diziler/",
 ];
 
 export const GET = async (request: NextRequest) => {

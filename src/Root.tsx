@@ -20,6 +20,11 @@ import { WhatIf200 } from "./films/what-if-200/WhatIf200";
 import episode002 from "../studio/productions/ep-002-dunyanin-halkalari/plan.json";
 import { StudioFilm, studioFilmSchema } from "./studio/film/StudioFilm";
 import { masterFilmPlanSchema } from "./studio/plan/schema";
+import { RigTest } from "./dizi/dev/RigTest";
+import { Bolum, type BolumProps } from "./dizi/Bolum";
+import { Kapak, type KapakProps } from "./dizi/Kapak";
+import type { ConformedPlan } from "./dizi/plan";
+import yanlisNumara01 from "../dizi/diziler/yanlis-numara/bolum-01.json";
 
 /**
  * Every film is a template; every brand is a set of props.
@@ -234,6 +239,47 @@ export const RemotionRoot: React.FC = () => {
             ice: "#EAF2FF",
             gold: "#F5C26B",
           }}
+        />
+      </Folder>
+      <Folder name="Dizi">
+        <Still
+          id="DiziKapak"
+          component={Kapak}
+          width={1080}
+          height={1920}
+          defaultProps={
+            {
+              plan: yanlisNumara01 as unknown as ConformedPlan,
+              diziAdi: "Yanlış Numaradan Gelen Mesaj",
+            } satisfies KapakProps
+          }
+        />
+        <Composition
+          id="DiziBolum"
+          component={Bolum}
+          durationInFrames={Math.round((yanlisNumara01 as unknown as ConformedPlan).sure * 30)}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={
+            {
+              plan: yanlisNumara01 as unknown as ConformedPlan,
+              altyazi: true,
+              guvenliAlan: false,
+            } satisfies BolumProps
+          }
+          calculateMetadata={({ props }) => ({
+            durationInFrames: Math.round(props.plan.sure * 30),
+          })}
+        />
+        <Composition
+          id="DiziRigTest"
+          component={RigTest}
+          durationInFrames={59 * 30}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ character: "emre", view: "genis" }}
         />
       </Folder>
       <Folder name="Studio">

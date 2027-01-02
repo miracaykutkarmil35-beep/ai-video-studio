@@ -1,0 +1,18 @@
+{
+  "id": "cevdet",
+  "name": "Cevdet Karaca",
+  "height": 1.809,
+  "eyeHeight": 1.695,
+  "pieces": [
+    "cevdet.govde",
+    "cevdet.high-poly",
+    "cevdet.eyebrow005",
+    "cevdet.eyelashes01",
+    "cevdet.teeth_base",
+    "cevdet.tongue01",
+    "cevdet.short04",
+    "cevdet.male_elegantsuit01",
+    "cevdet.shoes02"
+  ],
+  "triangles": 44718
+}

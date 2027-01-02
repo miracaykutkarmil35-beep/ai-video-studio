@@ -1,0 +1,12 @@
+{
+  "id": "emre",
+  "name": "Emre Aksoy",
+  "body": { "gender": 1.0, "age": 0.5, "muscle": 0.5, "weight": 0.47, "height": 0.56, "proportions": 0.62, "african": 0.05, "asian": 0.2, "caucasian": 0.75 },
+  "skin": { "texture": "young_caucasian_male2" },
+  "eyes": { "colour": "brownlight", "brows": "eyebrow001", "lashes": "eyelashes01" },
+  "hair": { "style": "short02", "colour": "#7d6a5e" },
+  "clothes": [
+    { "item": "male_casualsuit03", "parts": { "ust": { "plain": "#c9d6e6" }, "alt": { "tint": "#5a6478" } } },
+    "shoes03"
+  ]
+}

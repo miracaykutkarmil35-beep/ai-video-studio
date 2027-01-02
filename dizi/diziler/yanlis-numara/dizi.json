@@ -1,0 +1,541 @@
+{
+  "id": "yanlis-numara",
+  "ad": "Yanlış Numaradan Gelen Mesaj",
+  "tur": "aile ve iş yeri gerilimi",
+  "durum": "test",
+  "bolumSayisi": 10,
+  "anlatici": "Emre (birinci tekil, geçmiş zaman)",
+  "tanitim": "Sıradan bir ofis çalışanına, gece mesaisinde babasının adıyla bir mesaj gelir. Yazan kişi, bilmemesi gereken şeyleri biliyor.",
+  "anaHikaye": {
+    "baslangic": "Emre Aksoy, babasının dokuz yıl önce sessizce ayrıldığı lojistik şirketinde muhasebe asistanıdır. Bir gece mesaisinde tanımadığı bir numara ona babasının adıyla yazar ve oturduğu masanın çekmecesindeki gizli bir anahtarı gösterir.",
+    "gelisme": "Anahtar, babasının yıllar önce kiraladığı bir eşya deposunu açar. İçindeki mavi dosya, dokuz yıl önceki depo yangınından iki gün önce deponun boşaltıldığını kanıtlar. Emre; yangının sigorta parası için çıkarıldığını, suçun babasına yıkıldığını ve kendi üniversite bursunun sus payı olduğunu öğrenir. Patronu onu terfiyle susturmaya, patronun yeğeni ise adım adım izlemeye çalışır.",
+    "son": "Mesajları yazan kişi, sahte yangın tutanağını hazırlayan emekli muhasebeci Sevgi Hanım'dır. Şirketin satılacağı gün baba, oğlunu korumak için dosyayı patrona teslim ediyormuş gibi görünür; oysa asıl dosya ve Sevgi Hanım'ın yazılı itirafı o sabah alıcı şirketin avukatına ve savcılığa verilmiştir. Satış durur, gerçek ortaya çıkar, baba ile oğul dokuz yıllık sessizliği bitirir."
+  },
+  "tema": "Sevdiklerimizi korumak için sustuğumuz şeyler, onları en çok yaralayan şeylerdir.",
+  "dogaustuYok": true,
+  "karakterler": [
+    {
+      "id": "emre",
+      "ad": "Emre Aksoy",
+      "yas": 27,
+      "rol": "Baş karakter ve anlatıcı. Karaca Lojistik'te muhasebe asistanı.",
+      "kisilik": "Sessiz, dikkatli, haksızlığa dayanamayan ama çatışmadan kaçan biri. Babasına hem kırgın hem düşkün.",
+      "fiziksel": "Orta boylu, ince yapılı, kısa koyu kahverengi saç, açık kahverengi göz.",
+      "kiyafet": "Açık mavi gömlek, lacivert kumaş pantolon, koyu ayakkabı. Ofis dışında aynı gömleğin üstüne koyu mont.",
+      "ses": "Anlatıcı sesi: Atakan (ElevenLabs, kanal sahibinin kaydı).",
+      "iliskiler": {
+        "halil": "babası",
+        "nermin": "annesi",
+        "cevdet": "patronu",
+        "tolga": "müdürü",
+        "sevgi": "eski iş arkadaşı, mesajların sahibi"
+      },
+      "kutuphane": "emre"
+    },
+    {
+      "id": "halil",
+      "ad": "Halil Aksoy",
+      "yas": 61,
+      "rol": "Emre'nin babası. Karaca Lojistik'in eski depo şefi; dokuz yıl önce yangının sorumlusu gösterilip ayrıldı.",
+      "kisilik": "Az konuşan, gururlu, ailesi için her yükü tek başına taşıyan bir adam.",
+      "fiziksel": "Uzun boylu, geniş omuzlu, kısa kır saç, yorgun bakışlar.",
+      "kiyafet": "Gri örme kazak, koyu pantolon.",
+      "ses": "Konuşmaları anlatıcı aktarır.",
+      "iliskiler": {
+        "emre": "oğlu",
+        "nermin": "eşi",
+        "cevdet": "eski patronu",
+        "sevgi": "eski iş arkadaşı"
+      },
+      "kutuphane": "halil"
+    },
+    {
+      "id": "nermin",
+      "ad": "Nermin Aksoy",
+      "yas": 54,
+      "rol": "Emre'nin annesi. Sırrı bilen ama evin huzuru için susan kişi.",
+      "kisilik": "Sıcak, koruyucu, tedirgin.",
+      "fiziksel": "Orta boylu, küt kesim koyu saç.",
+      "kiyafet": "Bordo hırka, koyu etek.",
+      "ses": "Konuşmaları anlatıcı aktarır.",
+      "iliskiler": {
+        "emre": "oğlu",
+        "halil": "eşi"
+      },
+      "kutuphane": "nermin"
+    },
+    {
+      "id": "sevgi",
+      "ad": "Sevgi Hanım (Sevgi Doğan)",
+      "yas": 58,
+      "rol": "Geçen ay emekli olan muhasebe memuru. Mesajları yazan kişi.",
+      "kisilik": "Titiz, vicdanı rahat etmeyen, korkusunu yenmeye geç karar vermiş biri.",
+      "fiziksel": "Kısa boylu, kır küt saç, gözlüksüz.",
+      "kiyafet": "Koyu yeşil ceket, sade elbise.",
+      "ses": "Konuşmaları anlatıcı aktarır.",
+      "iliskiler": {
+        "halil": "eski iş arkadaşı",
+        "cevdet": "eski patronu",
+        "emre": "mesaj yazdığı kişi"
+      },
+      "kutuphane": "sevgi"
+    },
+    {
+      "id": "cevdet",
+      "ad": "Cevdet Karaca",
+      "yas": 63,
+      "rol": "Karaca Lojistik'in sahibi. Yangını sigorta parası için planlayan kişi.",
+      "kisilik": "Babacan görünen, tehdidini iltifatın içine saklayan biri.",
+      "fiziksel": "İri yapılı, seyrek kır saç.",
+      "kiyafet": "Koyu takım elbise.",
+      "ses": "Konuşmaları anlatıcı aktarır.",
+      "iliskiler": {
+        "tolga": "yeğeni",
+        "halil": "eski çalışanı",
+        "emre": "çalışanı"
+      },
+      "kutuphane": "cevdet"
+    },
+    {
+      "id": "tolga",
+      "ad": "Tolga Karaca",
+      "yas": 34,
+      "rol": "Operasyon müdürü, patronun yeğeni. Emre'yi izlemekle görevlendirilir.",
+      "kisilik": "Güler yüzlü, meraklı, amcasından korkan biri.",
+      "fiziksel": "Uzun boylu, kısa siyah saç.",
+      "kiyafet": "Koyu gri gömlek, siyah pantolon.",
+      "ses": "Konuşmaları anlatıcı aktarır.",
+      "iliskiler": {
+        "cevdet": "amcası",
+        "emre": "astı"
+      },
+      "kutuphane": "tolga"
+    }
+  ],
+  "mekanlar": [
+    {
+      "id": "ofis",
+      "ad": "Karaca Lojistik açık ofisi (gece)",
+      "tanim": "Şehir manzaralı cam cepheli kat; Emre'nin masası babasının eski masasıdır. Cam bölmenin ardında sensörlü ışıklı koridor.",
+      "set": "ofis"
+    },
+    {
+      "id": "ev-mutfak",
+      "ad": "Aksoy ailesinin mutfağı",
+      "tanim": "Küçük, sıcak ışıklı bir apartman mutfağı; dört kişilik masa.",
+      "set": null
+    },
+    {
+      "id": "esya-deposu",
+      "ad": "Kiralık eşya deposu, D koridoru",
+      "tanim": "Numaralı metal kapıların dizildiği uzun koridor; D-14 numaralı bölme.",
+      "set": null
+    },
+    {
+      "id": "patron-odasi",
+      "ad": "Cevdet Karaca'nın odası",
+      "tanim": "Ahşap masa, deri koltuk, duvarda eski depo fotoğrafları.",
+      "set": null
+    },
+    {
+      "id": "cay-bahcesi",
+      "ad": "Sahildeki çay bahçesi",
+      "tanim": "Sevgi Hanım'la buluşma yeri; gündüz, deniz kenarı.",
+      "set": null
+    },
+    {
+      "id": "toplanti-odasi",
+      "ad": "Camlı toplantı odası",
+      "tanim": "Satış imzasının atılacağı uzun masalı oda; koridordan içerisi görünür.",
+      "set": null
+    }
+  ],
+  "zamanCizelgesi": [
+    {
+      "zaman": "9 yıl önce, yangından 2 gün önce",
+      "olay": "Halil depo sayımını yapar; Depo 3'teki mallar başka yere taşınmıştır. Sayım tutanağını mavi dosyaya koyar."
+    },
+    {
+      "zaman": "9 yıl önce, yangın gecesi",
+      "olay": "Depo 3 yanar. Halil o gece depoda değildir. Sevgi, Cevdet'in emriyle tutanağa Halil'in adını yazar ve imzasını taklit eder."
+    },
+    {
+      "zaman": "9 yıl önce, yangından sonra",
+      "olay": "Cevdet, Halil'e susması karşılığında oğlunun okul masrafını 'şirket bursu' adıyla öder; konuşursa sahte tutanakla suçlanacağını söyler. Halil mavi dosyayı D-14 numaralı eşya deposuna kaldırır, anahtarı masasının çekmecesine gizler ve işten ayrılır."
+    },
+    {
+      "zaman": "5 yıl önce",
+      "olay": "Halil'in eski telefon hattı Emre'ye devredilir."
+    },
+    {
+      "zaman": "2 yıl önce",
+      "olay": "Emre, Cevdet'in 'baba dostu' jestiyle şirkette işe başlar; ona babasının eski masası verilir."
+    },
+    {
+      "zaman": "1 ay önce",
+      "olay": "Sevgi emekli olur. Şirketin on gün içinde satılacağını ve arşivin imha edileceğini öğrenir."
+    },
+    {
+      "zaman": "1. bölüm, perşembe 22.47",
+      "olay": "Sevgi, Halil'in eski numarasına yazar; karşısına Emre çıkar."
+    },
+    {
+      "zaman": "10. bölüm, satış günü",
+      "olay": "Dosya ve itiraf alıcı şirketin avukatına ve savcılığa ulaşır; satış durur."
+    }
+  ],
+  "onemliNesneler": [
+    {
+      "id": "anahtar",
+      "ad": "D-14 etiketli anahtar",
+      "anlam": "Babanın eşya deposunu açar. 1. bölümde çekmecede bulunur."
+    },
+    {
+      "id": "mavi-dosya",
+      "ad": "Mavi dosya",
+      "anlam": "Yangından iki gün önce deponun boş olduğunu gösteren asıl sayım tutanakları."
+    },
+    {
+      "id": "telefon",
+      "ad": "Emre'nin telefonu",
+      "anlam": "Babasının eski hattı. Mesajların yanlış kişiye gitmesinin nedeni."
+    },
+    {
+      "id": "personel-fotografi",
+      "ad": "Eski personel fotoğrafı",
+      "anlam": "Yangın günü çekilmiş; Halil, Sevgi ve Cevdet aynı karede."
+    },
+    {
+      "id": "burs-yazisi",
+      "ad": "Burs yazısı",
+      "anlam": "Emre'nin bursunun şirket kasasından ödendiğini gösterir."
+    }
+  ],
+  "sirlar": [
+    {
+      "sir": "Mesajları Sevgi Hanım yazıyor.",
+      "ipuclari": [
+        1,
+        3,
+        6
+      ],
+      "aciklandigiBolum": 7
+    },
+    {
+      "sir": "Emre'nin telefon hattı babasının eski numarası; mesaj aslında Halil'e yazılmıştı.",
+      "ipuclari": [
+        1,
+        2
+      ],
+      "aciklandigiBolum": 7
+    },
+    {
+      "sir": "Emre'nin masası babasının eski masası; anahtarı oraya Halil sakladı.",
+      "ipuclari": [
+        1,
+        3
+      ],
+      "aciklandigiBolum": 8
+    },
+    {
+      "sir": "D-14 bir eşya deposu bölmesi.",
+      "ipuclari": [
+        1,
+        3
+      ],
+      "aciklandigiBolum": 4
+    },
+    {
+      "sir": "Depo yangından önce boşaltılmıştı; yangın sigorta parası için çıkarıldı.",
+      "ipuclari": [
+        4
+      ],
+      "aciklandigiBolum": 4
+    },
+    {
+      "sir": "Emre'nin bursu sus payıydı.",
+      "ipuclari": [
+        4
+      ],
+      "aciklandigiBolum": 5
+    },
+    {
+      "sir": "Koridordaki kişi Tolga'ydı; Emre'yi amcasının emriyle izliyor.",
+      "ipuclari": [
+        1,
+        2,
+        6
+      ],
+      "aciklandigiBolum": 10
+    },
+    {
+      "sir": "Yangın tutanağındaki imza Halil'in değil; Sevgi attı.",
+      "ipuclari": [
+        4,
+        6
+      ],
+      "aciklandigiBolum": 7
+    },
+    {
+      "sir": "'Babana söyleme' uyarısının nedeni: Halil oğlunu korumak için onu durdururdu.",
+      "ipuclari": [
+        1,
+        2
+      ],
+      "aciklandigiBolum": 8
+    },
+    {
+      "sir": "Halil dosyayı patrona teslim etmedi; verdiği kopyaydı.",
+      "ipuclari": [
+        8,
+        9
+      ],
+      "aciklandigiBolum": 10
+    }
+  ],
+  "bolumler": [
+    {
+      "no": 1,
+      "baslik": "Babamın Adıyla Gelen Mesaj",
+      "ozet": "Gece mesaisinde Emre'ye tanımadığı bir numaradan babasının adıyla mesaj gelir. Yazan kişi Emre'nin adını ve oturduğu masayı bilmektedir. Çekmecede D-14 etiketli bir anahtar çıkar.",
+      "kanca": "Gece on bire çeyrek vardı. Tanımadığım bir numara, bana babamın adıyla yazdı.",
+      "bitis": {
+        "tur": "beklenmedik varlık",
+        "metin": "Koridorun sensörlü ışığı yanar: Emre o katta yalnız değildir."
+      },
+      "mekanlar": [
+        "ofis"
+      ],
+      "karakterler": [
+        "emre"
+      ],
+      "ipuclari": [
+        "Mesaj Halil'e hitap ediyor",
+        "Anahtar babanın eski masasında",
+        "Uyarı: babana söyleme"
+      ],
+      "durum": "cekim-plani"
+    },
+    {
+      "no": 2,
+      "baslik": "Koridordaki Adam",
+      "ozet": "Işığı yakan Tolga'dır; şarj aletini unuttuğunu söyler ama gözü açık çekmecededir. Emre anahtarı cebine atar. Akşam yemeğinde 'mavi dosya' sözünü ağzından kaçırır; babasının kaşığı havada kalır.",
+      "kanca": "Işık yandığında elimde, babamın sakladığı bir anahtar vardı. Ve koridorda biri bana bakıyordu.",
+      "bitis": {
+        "tur": "duygusal tepki",
+        "metin": "Babası sofradan kalkar; annesi fısıldar: 'O dosyayı bu evde bir daha sorma.'"
+      },
+      "mekanlar": [
+        "ofis",
+        "ev-mutfak"
+      ],
+      "karakterler": [
+        "emre",
+        "tolga",
+        "halil",
+        "nermin"
+      ],
+      "ipuclari": [
+        "Tolga çekmeceyi fark eder",
+        "Anne dosyayı biliyor"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 3,
+      "baslik": "D-14",
+      "ozet": "Emre şirkette D-14'ü arar; arşivde de soyunma dolaplarında da yoktur. Yemekhanedeki eski personel fotoğrafında babasını, Sevgi Hanım'ı ve patronu yan yana görür. Numara bir adres gönderir.",
+      "kanca": "Annem o dosyayı sormamı yasakladı. Ben de ertesi sabah aramaya başladım.",
+      "bitis": {
+        "tur": "keşif",
+        "metin": "Fotoğrafın altındaki tarih, depo yangınının olduğu gündür. O sırada telefona bir adres düşer: 'D koridoru, 14.'"
+      },
+      "mekanlar": [
+        "ofis"
+      ],
+      "karakterler": [
+        "emre",
+        "tolga"
+      ],
+      "ipuclari": [
+        "Fotoğrafta Sevgi Hanım var",
+        "Yangın tarihi"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 4,
+      "baslik": "Mavi Dosya",
+      "ozet": "Emre gece eşya deposuna gider. D-14'ün içinde tek bir arşiv kutusu ve mavi bir dosya vardır. Sayım tutanakları, yangından iki gün önce deponun bomboş olduğunu gösterir.",
+      "kanca": "Babamın dokuz yıldır kirasını ödediği bir depo vardı. Ve anahtarı bendeydi.",
+      "bitis": {
+        "tur": "belge ve ters köşe",
+        "metin": "Son sayfada babasının el yazısı: 'Emre okulunu bitirene kadar susacağım.'"
+      },
+      "mekanlar": [
+        "esya-deposu"
+      ],
+      "karakterler": [
+        "emre"
+      ],
+      "ipuclari": [
+        "Tutanakta iki imza var: Halil ve Cevdet",
+        "Babanın notu bursa işaret ediyor"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 5,
+      "baslik": "Burs",
+      "ozet": "Emre eski burs yazısını bulur: para şirket kasasından ödenmiştir. Annesiyle yüzleşir; Nermin, babasının onu okutmak için sustuğunu kabul eder. Ertesi gün için patrondan çağrı gelir.",
+      "kanca": "Beni dört yıl okutan bursun üstünde bir imza vardı. Patronumun imzası.",
+      "bitis": {
+        "tur": "ikilem",
+        "metin": "İki mesaj aynı anda gelir. Patronun sekreteri: 'Cevdet Bey yarın dokuzda sizi bekliyor.' Numara: 'Dosyayı yanında götürme.'"
+      },
+      "mekanlar": [
+        "ev-mutfak",
+        "ofis"
+      ],
+      "karakterler": [
+        "emre",
+        "nermin",
+        "tolga"
+      ],
+      "ipuclari": [
+        "Sus payı",
+        "Patron bir şeylerden haberdar"
+      ],
+      "secim": {
+        "soru": "Sen olsan dosyayı yanında götürür müydün?",
+        "a": "Götürürdüm",
+        "b": "Saklardım"
+      },
+      "durum": "ozet"
+    },
+    {
+      "no": 6,
+      "baslik": "Cevdet Bey",
+      "ozet": "Patron Emre'yi güler yüzle karşılar, hemen bu hafta başlamak üzere İzmir şubesinde terfi önerir. Emre'nin depoya gittiğini bilmektedir. Babasını överken onu tehdit eder.",
+      "kanca": "Patronum bana terfi teklif etti. Tek şartı vardı: bu hafta şehirden gitmem.",
+      "bitis": {
+        "tur": "üstü kapalı tehdit",
+        "metin": "Kapıdan çıkarken Cevdet seslenir: 'Sana yazan kişiye söyle. Emekli maaşını ben bağlattım.'"
+      },
+      "mekanlar": [
+        "patron-odasi"
+      ],
+      "karakterler": [
+        "emre",
+        "cevdet",
+        "tolga"
+      ],
+      "ipuclari": [
+        "Yazan kişi emekli biri",
+        "Tolga Emre'yi izliyor"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 7,
+      "baslik": "Sevgi Hanım",
+      "ozet": "Emre, geçen ay emekli olan Sevgi Hanım'ı bulur. Sevgi, mesajı aslında Halil'e yazdığını, numaranın Emre'ye geçtiğini bilmediğini anlatır. Sahte sigorta dosyasını kendisinin hazırladığını itiraf eder.",
+      "kanca": "Bana haftalardır yazan kişiyi buldum. Beni çocukluğumdan tanıyordu.",
+      "bitis": {
+        "tur": "itiraf",
+        "metin": "'Yangın tutanağındaki imza babanın değil, Emre. O imzayı ben attım.'"
+      },
+      "mekanlar": [
+        "cay-bahcesi"
+      ],
+      "karakterler": [
+        "emre",
+        "sevgi"
+      ],
+      "ipuclari": [
+        "Numara babanın eski hattı",
+        "Şirket on gün içinde satılıyor, arşiv imha edilecek"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 8,
+      "baslik": "Babam",
+      "ozet": "Emre uyarıyı çiğner ve her şeyi babasına anlatır. Halil anahtarı masaya kendisinin sakladığını, oğlunu korumak için sustuğunu söyler; dosyayı alır ve 'Bu iş burada biter' der.",
+      "kanca": "Bana 'babana söyleme' demişlerdi. O gece babama her şeyi söyledim.",
+      "bitis": {
+        "tur": "kayıp",
+        "metin": "Sabah Emre uyandığında mavi dosya da babası da evde yoktur."
+      },
+      "mekanlar": [
+        "ev-mutfak"
+      ],
+      "karakterler": [
+        "emre",
+        "halil",
+        "nermin"
+      ],
+      "ipuclari": [
+        "Uyarının nedeni",
+        "Halil bir karar verdi"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 9,
+      "baslik": "Satış Günü",
+      "ozet": "Şirketin satış imzası bugündür. Emre'nin giriş kartı iptal edilmiştir; Tolga onu kapıda durdurur. Cam duvarın ardında babasını, patronun karşısında, mavi dosyayla görür.",
+      "kanca": "Babam mavi dosyayı alıp gitmişti. Gittiği yer, dokuz yıl önce kovulduğu şirketti.",
+      "bitis": {
+        "tur": "görünür ihanet",
+        "metin": "Halil mavi dosyayı masanın üstünden Cevdet'e doğru iter."
+      },
+      "mekanlar": [
+        "ofis",
+        "toplanti-odasi"
+      ],
+      "karakterler": [
+        "emre",
+        "tolga",
+        "halil",
+        "cevdet"
+      ],
+      "ipuclari": [
+        "Masadaki dosya ince: içi eksik"
+      ],
+      "durum": "ozet"
+    },
+    {
+      "no": 10,
+      "baslik": "Yanlış Numara Değildi",
+      "ozet": "Halil'in verdiği dosya kopyadır. Asılları ve Sevgi Hanım'ın yazılı itirafı o sabah alıcı şirketin avukatına ve savcılığa teslim edilmiştir. İmza durur. Tolga, Emre'yi amcasının emriyle izlediğini kabul eder. Baba ile oğul ilk kez açık konuşur.",
+      "kanca": "Babamın dosyayı patronuma verdiğini gördüm. Dokuz yılın en doğru hamlesiymiş.",
+      "bitis": {
+        "tur": "çözüm",
+        "metin": "Son mesaj artık kayıtlı bir isimden gelir: 'Sevgi Hanım: Yanlış numara değildi. Doğru kişiye gitti.'"
+      },
+      "mekanlar": [
+        "toplanti-odasi",
+        "ofis"
+      ],
+      "karakterler": [
+        "emre",
+        "halil",
+        "cevdet",
+        "tolga",
+        "sevgi"
+      ],
+      "ipuclari": [],
+      "durum": "ozet"
+    }
+  ],
+  "final": "Bütün sırlar 10. bölümde kapanır: kimin yazdığı, numaranın neden Emre'de olduğu, anahtarın çekmeceye nasıl girdiği, D-14'ün ne olduğu, yangının gerçek nedeni, bursun kaynağı, koridordaki kişinin kim olduğu ve 'babana söyleme' uyarısının nedeni.",
+  "sureklilikKurallari": [
+    "Emre her bölümde aynı yüz, saç ve kıyafetle görünür (kütüphane: emre).",
+    "Telefon numarası her bölümde aynı maskeyle gösterilir: 0 5•• ••• 41 07.",
+    "İlk mesajın saati 22.47'dir; aynı geceyi anlatan bölümlerde saat ileri gider, geri gitmez.",
+    "Anahtarın etiketi mavi, yazısı D-14'tür.",
+    "Doğaüstü hiçbir açıklama kullanılmaz; her olayın somut bir nedeni vardır.",
+    "Gerçek şirket, kişi ya da marka adı kullanılmaz."
+  ]
+}

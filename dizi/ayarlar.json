@@ -1,0 +1,26 @@
+{
+  "otomasyon": {
+    "acik": false,
+    "saatDilimi": "Europe/Istanbul",
+    "saatler": ["12:30", "20:30"],
+    "gunlukBolum": 2,
+    "not": "Kapalıyken zamanlanmış görev saniyeler içinde biter ve hiçbir şey üretmez. Yalnızca kanal sahibi bir test bölümünü onayladıktan sonra, onun isteğiyle açılır."
+  },
+  "aktifDizi": "yanlis-numara",
+  "seslendirme": {
+    "mod": "manuel",
+    "anlatici": "Atakan (ElevenLabs, kanal sahibinin hesabı)",
+    "otomatik": {
+      "durum": "kapalı",
+      "gerekenler": ["ELEVENLABS_API_KEY", "ELEVENLABS_VOICE_ID"],
+      "not": "Otomatik mod ElevenLabs API erişimi ister; bu ücretli bir özelliktir ve kanal sahibinin onayı olmadan açılmaz. Henüz denenmedi."
+    }
+  },
+  "yazar": {
+    "saglayici": "yok",
+    "not": "Yeni hikâye ve bölüm planları şu an bir Claude Code oturumunda yazılıyor. Sohbetten bağımsız yazım için seçenekler ve maliyetleri dizi/README.md dosyasında."
+  },
+  "secimModu": false,
+  "ucretliServisler": false,
+  "instagramPaylasimi": false
+}

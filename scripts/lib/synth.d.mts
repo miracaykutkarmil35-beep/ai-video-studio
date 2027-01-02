@@ -187,6 +187,19 @@ export function createSynth(options: { duration: number }): {
     panTo?: number;
     seed?: number;
   }): void;
+  buzz(o: { at: number; gain: number; bursts?: number; pan?: number }): void;
+  keys(o: {
+    from: number;
+    to: number;
+    gain: number;
+    seed?: number;
+    rate?: number;
+    pan?: number;
+  }): void;
+  drawer(o: { at: number; gain: number; length?: number; pan?: number }): void;
+  lights(o: { at: number; gain: number; pan?: number }): void;
+  room(o: { from: number; to: number; gain: number; seed?: number }): void;
+  jingle(o: { at: number; gain: number; pan?: number }): void;
   write(
     file: string,
     o?: { gain?: number; fadeOut?: number; reverbMix?: number },

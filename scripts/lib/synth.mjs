@@ -961,6 +961,164 @@ export const createSynth = ({ duration }) => {
   };
 
   /** Mixes down through the reverb and a soft limiter and writes a WAV. */
+  // --- Everyday sounds for the drama studio -------------------------------------
+
+  /** A phone vibrating on a desk: short rattling bursts. */
+  const buzz = ({ at, gain, bursts = 2, pan = -0.2 }) => {
+    const rand = mulberry32(31);
+    for (let b = 0; b < bursts; b++) {
+      const start = Math.floor((at + b * 0.42) * SR);
+      const length = 0.26;
+      for (let i = 0; i < length * SR; i++) {
+        const t = i / SR;
+        const edge = Math.min(1, t / 0.012) * Math.min(1, (length - t) / 0.04);
+        const motor = Math.sin(2 * Math.PI * 172 * t);
+        const rattle =
+          Math.sign(motor) * 0.25 + (rand() * 2 - 1) * 0.12 * Math.abs(motor);
+        emit(
+          start + i,
+          (motor * 0.6 + rattle + Math.sin(2 * Math.PI * 344 * t) * 0.25) *
+            edge *
+            gain,
+          pan,
+          0.2,
+        );
+      }
+    }
+  };
+
+  /** Typing: irregular soft key presses between two moments. */
+  const keys = ({ from, to, gain, seed = 41, rate = 6.5, pan = 0.1 }) => {
+    const rand = mulberry32(seed);
+    let at = from;
+    let n = 0;
+    while (at < to) {
+      const start = Math.floor(at * SR);
+      const body = 900 + rand() * 700;
+      const level = gain * (0.6 + rand() * 0.4);
+      let last = 0;
+      for (let i = 0; i < 0.045 * SR; i++) {
+        const t = i / SR;
+        const white = rand() * 2 - 1;
+        const high = white - last;
+        last = white;
+        emit(
+          start + i,
+          (high * 0.5 * Math.exp(-t / 0.004) +
+            Math.sin(2 * Math.PI * body * t) * 0.5 * Math.exp(-t / 0.012)) *
+            level,
+          pan + (rand() - 0.5) * 0.3,
+          0.18,
+        );
+      }
+      // Words come in bursts: a few quick keys, then a breath.
+      n++;
+      at += (n % 5 === 0 ? 0.32 : 0.09) + rand() / rate;
+    }
+  };
+
+  /** A desk drawer pulled open: runners sliding, then the stop. */
+  const drawer = ({ at, gain, length = 0.7, pan = 0.15 }) => {
+    const rand = mulberry32(53);
+    const start = Math.floor(at * SR);
+    let low = 0;
+    let mid = 0;
+    for (let i = 0; i < length * SR; i++) {
+      const t = i / SR;
+      const white = rand() * 2 - 1;
+      low += 0.05 * (white - low);
+      mid += 0.35 * (white - mid);
+      const env = smooth(t / 0.08) * (1 - smooth((t - length + 0.12) / 0.12));
+      const rumble = Math.sin(2 * Math.PI * (70 + 25 * (t / length)) * t) * 0.25;
+      emit(start + i, (low * 2.4 + (mid - low) * 0.35 + rumble) * env * gain, pan, 0.25);
+    }
+    thump({ at: at + length, from: 150, to: 60, decay: 0.06, gain: gain * 1.1, wet: 0.25 });
+  };
+
+  /** Ceiling lights switched on by a sensor: relay click, tubes catching. */
+  const lights = ({ at, gain, pan = 0.3 }) => {
+    const rand = mulberry32(67);
+    [0, 0.09, 0.21].forEach((offset, n) => {
+      const start = Math.floor((at + offset) * SR);
+      let last = 0;
+      for (let i = 0; i < 0.05 * SR; i++) {
+        const t = i / SR;
+        const white = rand() * 2 - 1;
+        const high = white - last;
+        last = white;
+        emit(
+          start + i,
+          (high * Math.exp(-t / 0.003) +
+            Math.sin(2 * Math.PI * (2400 - n * 500) * t) * Math.exp(-t / 0.01) * 0.6) *
+            gain *
+            (n === 0 ? 1 : 0.55),
+          pan,
+          0.5,
+        );
+      }
+    });
+    // The hum of the tubes, fading into the room.
+    const start = Math.floor((at + 0.1) * SR);
+    for (let i = 0; i < 2.4 * SR; i++) {
+      const t = i / SR;
+      const env = smooth(t / 0.3) * (1 - smooth((t - 1.2) / 1.2));
+      emit(
+        start + i,
+        (Math.sin(2 * Math.PI * 100 * t) * 0.5 + Math.sin(2 * Math.PI * 200 * t + 0.4) * 0.3 +
+          Math.sin(2 * Math.PI * 400 * t + 1.3) * 0.12) *
+          env *
+          gain *
+          0.35,
+        pan,
+        0.4,
+      );
+    }
+  };
+
+  /** The air of an empty room: ventilation and a faint mains hum. */
+  const room = ({ from, to, gain, seed = 71 }) => {
+    const rand = mulberry32(seed);
+    const start = Math.floor(from * SR);
+    const count = Math.floor((to - from) * SR);
+    let low = 0;
+    let lower = 0;
+    for (let i = 0; i < count && start + i < N; i++) {
+      const t = i / SR;
+      const white = rand() * 2 - 1;
+      low += 0.012 * (white - low);
+      lower += 0.02 * (low - lower);
+      const env = smooth(t / 1.2) * smooth((to - from - t) / 1.2);
+      const value =
+        (lower * 26 + Math.sin(2 * Math.PI * 50 * t) * 0.05 + Math.sin(2 * Math.PI * 100 * t) * 0.03) *
+        env *
+        gain;
+      emit(start + i, value, Math.sin(t * 0.13) * 0.3, 0.15);
+    }
+  };
+
+  /** A small metal object lifted: a bright double ring. */
+  const jingle = ({ at, gain, pan = 0.1 }) => {
+    [
+      [0, 3100],
+      [0.05, 4250],
+      [0.16, 3600],
+    ].forEach(([offset, f]) => {
+      const start = Math.floor((at + offset) * SR);
+      for (let i = 0; i < 0.35 * SR; i++) {
+        const t = i / SR;
+        emit(
+          start + i,
+          (Math.sin(2 * Math.PI * f * t) + 0.5 * Math.sin(2 * Math.PI * f * 1.51 * t)) *
+            Math.exp(-t / 0.07) *
+            gain *
+            0.5,
+          pan,
+          0.5,
+        );
+      }
+    });
+  };
+
   const write = (file, { gain = 1, fadeOut = 0.7, reverbMix = 0.9 } = {}) => {
     const out = resolve(file);
     const wetL = reverb(
@@ -1044,6 +1202,12 @@ export const createSynth = ({ duration }) => {
     machine,
     steps,
     train,
+    buzz,
+    keys,
+    drawer,
+    lights,
+    room,
+    jingle,
     write,
   };
 };

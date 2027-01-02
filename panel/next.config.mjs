@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const config = {
   poweredByHeader: false,
+  // A narration recording is uploaded through a server action. One minute of
+  // MP3 is about 1 MB; Vercel itself refuses request bodies over 4.5 MB.
+  experimental: { serverActions: { bodySizeLimit: "5mb" } },
   // Keep the panel out of search engines and other sites' frames.
   async headers() {
     return [

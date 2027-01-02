@@ -1,0 +1,42 @@
+{
+  "id": "halil",
+  "name": "Halil Aksoy",
+  "body": {
+    "gender": 1.0,
+    "age": 0.78,
+    "muscle": 0.55,
+    "weight": 0.58,
+    "height": 0.66,
+    "proportions": 0.6,
+    "african": 0.05,
+    "asian": 0.15,
+    "caucasian": 0.8
+  },
+  "skin": {
+    "texture": "old_caucasian_male"
+  },
+  "eyes": {
+    "colour": "brown",
+    "brows": "eyebrow003",
+    "lashes": "eyelashes01"
+  },
+  "hair": {
+    "style": "short01",
+    "colour": "#a9a7a3",
+    "recolour": true
+  },
+  "clothes": [
+    {
+      "item": "male_casualsuit05",
+      "parts": {
+        "ust": {
+          "plain": "#8b8e94"
+        },
+        "alt": {
+          "tint": "#4a4d57"
+        }
+      }
+    },
+    "shoes03"
+  ]
+}

@@ -23,11 +23,13 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.552",
+    "three": "^0.188.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.552",
     "@types/react": "19.3.0",
+    "@types/three": "^0.188.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
@@ -45,7 +47,7 @@
     "score:what-if-200": "node scripts/generate-what-if-200-score.mjs",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src scripts/studio && tsc",
+    "lint": "eslint src scripts/studio scripts/dizi && tsc",
     "studio:produce": "tsx scripts/studio/produce.ts",
     "studio:narrate": "python scripts/studio/narrate.py",
     "studio:conform": "tsx scripts/studio/conform.ts",
@@ -57,6 +59,11 @@
     "studio:frames": "tsx scripts/studio/frames.ts",
     "studio:slot": "tsx scripts/studio/run-slot.ts",
     "studio:test": "tsx scripts/studio/test-automation.ts",
+    "dizi:conform": "tsx scripts/dizi/conform.ts",
+    "dizi:ses": "tsx scripts/dizi/ses.ts",
+    "dizi:uret": "tsx scripts/dizi/uret.ts",
+    "dizi:kontrol": "tsx scripts/dizi/kontrol.ts",
+    "dizi:sira": "tsx scripts/dizi/sira.ts",
     "panel": "npm --prefix panel run dev"
   },
   "allowScripts": {

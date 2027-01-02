@@ -1,0 +1,18 @@
+{
+  "id": "tolga",
+  "name": "Tolga Karaca",
+  "height": 2.004,
+  "eyeHeight": 1.883,
+  "pieces": [
+    "tolga.govde",
+    "tolga.high-poly",
+    "tolga.eyebrow002",
+    "tolga.eyelashes01",
+    "tolga.teeth_base",
+    "tolga.tongue01",
+    "tolga.short04",
+    "tolga.male_casualsuit01",
+    "tolga.shoes03"
+  ],
+  "triangles": 47518
+}

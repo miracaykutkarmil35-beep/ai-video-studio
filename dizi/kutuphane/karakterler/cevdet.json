@@ -1,0 +1,42 @@
+{
+  "id": "cevdet",
+  "name": "Cevdet Karaca",
+  "body": {
+    "gender": 1.0,
+    "age": 0.8,
+    "muscle": 0.45,
+    "weight": 0.74,
+    "height": 0.58,
+    "proportions": 0.5,
+    "african": 0.05,
+    "asian": 0.1,
+    "caucasian": 0.85
+  },
+  "skin": {
+    "texture": "old_caucasian_male"
+  },
+  "eyes": {
+    "colour": "grey",
+    "brows": "eyebrow005",
+    "lashes": "eyelashes01"
+  },
+  "hair": {
+    "style": "short04",
+    "colour": "#b5b3af",
+    "recolour": true
+  },
+  "clothes": [
+    {
+      "item": "male_elegantsuit01",
+      "parts": {
+        "ust": {
+          "tint": "#4b5060"
+        },
+        "alt": {
+          "tint": "#4b5060"
+        }
+      }
+    },
+    "shoes02"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "nermin",
+  "name": "Nermin Aksoy",
+  "body": {
+    "gender": 0.0,
+    "age": 0.72,
+    "muscle": 0.4,
+    "weight": 0.58,
+    "height": 0.45,
+    "proportions": 0.5,
+    "african": 0.05,
+    "asian": 0.15,
+    "caucasian": 0.8
+  },
+  "skin": {
+    "texture": "middleage_caucasian_female"
+  },
+  "eyes": {
+    "colour": "brown",
+    "brows": "eyebrow007",
+    "lashes": "eyelashes02"
+  },
+  "hair": {
+    "style": "ponytail01",
+    "colour": "#6e5244",
+    "recolour": true
+  },
+  "clothes": [
+    {
+      "item": "female_casualsuit01",
+      "parts": {
+        "ust": {
+          "plain": "#8a3a46"
+        },
+        "alt": {
+          "tint": "#4a4a56"
+        }
+      }
+    },
+    "shoes01"
+  ]
+}

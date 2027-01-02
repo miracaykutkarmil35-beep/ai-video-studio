@@ -1,0 +1,133 @@
+{
+  "id": "yanlis-numara-b01",
+  "dizi": "yanlis-numara",
+  "bolum": 1,
+  "baslik": "Babamın Adıyla Gelen Mesaj",
+  "durum": "ses-bekliyor",
+  "zamanlama": "tahmini",
+  "seslendirme": {
+    "mod": "manuel",
+    "durum": "bekleniyor"
+  },
+  "gecmis": [
+    {
+      "at": "2027-01-02T14:41:04.266Z",
+      "olay": "uretim-basladi",
+      "ayrinti": "animasyon taslağı (seslendirmesiz)"
+    },
+    {
+      "at": "2027-01-02T14:41:49.755Z",
+      "olay": "taslak-hazir",
+      "ayrinti": "13 geçti, 2 uyarı"
+    }
+  ],
+  "video": {
+    "dosya": "renders/dizi/yanlis-numara/bolum-01.mp4",
+    "megabayt": 16.5,
+    "sure": 53.67,
+    "taslak": true,
+    "uretildi": "2027-01-02T14:41:49.755Z"
+  },
+  "kapak": {
+    "dosya": "renders/dizi/yanlis-numara/bolum-01-kapak.jpg"
+  },
+  "kontrol": {
+    "sonuc": "uyari",
+    "gecti": 13,
+    "uyari": 2,
+    "kaldi": 0,
+    "maddeler": [
+      {
+        "id": "cekim-sayisi",
+        "baslik": "Çekim sayısı",
+        "sonuc": "gecti",
+        "ayrinti": "13 çekim (hedef 8-15)."
+      },
+      {
+        "id": "cekim-suresi",
+        "baslik": "Çekim süreleri",
+        "sonuc": "gecti",
+        "ayrinti": "En kısa 2.0 sn, en uzun 7.7 sn."
+      },
+      {
+        "id": "kanca",
+        "baslik": "İlk üç saniye",
+        "sonuc": "gecti",
+        "ayrinti": "Anlatım 0.35. saniyede başlıyor; ilk çekim 2.0 sn. Açılış yazısı ya da logo yok."
+      },
+      {
+        "id": "bitis",
+        "baslik": "Bölüm sonu",
+        "sonuc": "gecti",
+        "ayrinti": "Hikâye kitabındaki bitiş: beklenmedik varlık. Son söz filmin bitiminden 2.4 sn önce."
+      },
+      {
+        "id": "sureklilik",
+        "baslik": "Karakter ve mekân sürekliliği",
+        "sonuc": "gecti",
+        "ayrinti": "Oyuncular (emre) ve mekânlar (ofis) kütüphaneden; model dosyaları her bölümde aynı."
+      },
+      {
+        "id": "telefon",
+        "baslik": "Telefon numarası",
+        "sonuc": "gecti",
+        "ayrinti": "Ekrandaki numara: 0 5•• ••• 41 07."
+      },
+      {
+        "id": "altyazi",
+        "baslik": "Altyazı zamanlaması",
+        "sonuc": "uyari",
+        "ayrinti": "99 kelime, TAHMİNİ zamanlarla. Seslendirme yüklenince kayıttan ölçülecek."
+      },
+      {
+        "id": "seslendirme",
+        "baslik": "Seslendirme",
+        "sonuc": "uyari",
+        "ayrinti": "Seslendirme kaydı yok. Bu dosya bir animasyon taslağıdır; tamamlanmış sayılmaz."
+      },
+      {
+        "id": "bicim",
+        "baslik": "Biçim",
+        "sonuc": "gecti",
+        "ayrinti": "h264 1080x1920, 30/1 kare/sn, yuv420p; 16.5 MB."
+      },
+      {
+        "id": "sure",
+        "baslik": "Süre",
+        "sonuc": "gecti",
+        "ayrinti": "53.67 sn (hedef 45-60; plan 53.66)."
+      },
+      {
+        "id": "kare",
+        "baslik": "Kare sayısı",
+        "sonuc": "gecti",
+        "ayrinti": "1610 kare (beklenen 1610)."
+      },
+      {
+        "id": "oynatma",
+        "baslik": "Oynatılabilirlik",
+        "sonuc": "gecti",
+        "ayrinti": "Dosya baştan sona hatasız çözülüyor."
+      },
+      {
+        "id": "siyah",
+        "baslik": "Siyah kare",
+        "sonuc": "gecti",
+        "ayrinti": "Filmin içinde siyah bölüm yok."
+      },
+      {
+        "id": "donma",
+        "baslik": "Donmuş görüntü",
+        "sonuc": "gecti",
+        "ayrinti": "1,5 saniyeden uzun hareketsiz görüntü yok."
+      },
+      {
+        "id": "ses",
+        "baslik": "Ses düzeyi",
+        "sonuc": "gecti",
+        "ayrinti": "aac, -14.7 LUFS, tepe -3.8 dB."
+      }
+    ],
+    "foy": "renders/dizi/yanlis-numara/bolum-01-kontrol.jpg"
+  }
+}

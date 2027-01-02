@@ -19,6 +19,12 @@ const ICONS: Record<string, React.ReactNode> = {
       <path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" />
     </>
   ),
+  series: (
+    <>
+      <rect x="3.5" y="6" width="17" height="12" rx="2.5" />
+      <path d="M8 21h8M12 18v3M10 10l4 2-4 2z" />
+    </>
+  ),
   more: (
     <>
       <circle cx="6" cy="12" r="1.4" />
@@ -40,6 +46,12 @@ const TABS = [
     label: "Videolar",
     icon: "videos",
     match: (p: string) => p.startsWith("/videolar"),
+  },
+  {
+    href: "/dizi",
+    label: "Dizi",
+    icon: "series",
+    match: (p: string) => p.startsWith("/dizi"),
   },
   {
     href: "/takvim",

@@ -1,0 +1,18 @@
+{
+  "id": "emre",
+  "name": "Emre Aksoy",
+  "height": 1.793,
+  "eyeHeight": 1.682,
+  "pieces": [
+    "emre.govde",
+    "emre.high-poly",
+    "emre.eyebrow001",
+    "emre.eyelashes01",
+    "emre.teeth_base",
+    "emre.tongue01",
+    "emre.short02",
+    "emre.male_casualsuit03",
+    "emre.shoes03"
+  ],
+  "triangles": 38256
+}

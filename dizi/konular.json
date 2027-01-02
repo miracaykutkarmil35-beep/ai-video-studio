@@ -1,0 +1,500 @@
+{
+  "aciklama": "Özgün dizi fikirleri. Her fikir on bölümlük bir hikâyeye açılabilecek tek cümlelik bir çatışmadır; doğaüstü öğe içermez.",
+  "konular": [
+    {
+      "id": "yanlis-numara",
+      "baslik": "Yanlış Numaradan Gelen Mesaj",
+      "tur": "is",
+      "fikir": "Genç bir ofis çalışanına babasının adıyla yazan tanımadık bir numara, onun bilmediği bir aile sırrının kapısını açar.",
+      "kanca": "Gece on bire çeyrek vardı. Tanımadığım bir numara, bana babamın adıyla yazdı.",
+      "durum": "uretimde",
+      "dizi": "yanlis-numara"
+    },
+    {
+      "id": "babaannemin-defteri",
+      "baslik": "Babaannemin Defteri",
+      "tur": "aile",
+      "fikir": "Vefat eden babaannenin bakkal defterinde, mahalledeki herkesin borcu silinmiş; yalnızca bir isim hariç: torununun nişanlısı.",
+      "kanca": "Babaannemin veresiye defterinde tek bir borç silinmemişti. Nişanlımın borcu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "son-gun",
+      "baslik": "Son Gün",
+      "tur": "is",
+      "fikir": "İstifa ettiği gün masasını toplayan bir çalışan, çekmecesinde kendi adına açılmış ama hiç görmediği bir kredi dosyası bulur.",
+      "kanca": "İşten ayrıldığım gün, adıma çekilmiş bir kredinin dosyasını buldum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "karsi-balkon",
+      "baslik": "Karşı Balkon",
+      "tur": "mahalle",
+      "fikir": "Karşı apartmandaki yaşlı kadın her akşam aynı saatte balkon ışığını üç kez yakıp söndürür; bir akşam ışık hiç yanmaz.",
+      "kanca": "Karşı komşum her akşam bana ışıkla selam verirdi. O akşam ışık yanmadı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "ortak-hesap",
+      "baslik": "Ortak Hesap",
+      "tur": "para",
+      "fikir": "Yeni evli bir çift ortak hesap açar; ilk ay sonunda hesaptan her cuma aynı tutar, tanımadıkları bir isme gitmektedir.",
+      "kanca": "Eşimle ortak hesabımızdan her cuma para çıkıyordu. İkimiz de göndermiyorduk.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "yedek-anahtar",
+      "baslik": "Yedek Anahtar",
+      "tur": "guven",
+      "fikir": "Kiracı, ev sahibinin verdiği yedek anahtarın aslında üst kattaki boş daireyi de açtığını fark eder.",
+      "kanca": "Ev sahibimin verdiği yedek anahtar, yalnızca benim kapımı açmıyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "dugun-videosu",
+      "baslik": "Düğün Videosu",
+      "tur": "aile",
+      "fikir": "Yirmi beşinci evlilik yıl dönümü için eski düğün kaseti dijitale çevrilir; görüntüde annenin kimseye anlatmadığı bir misafir vardır.",
+      "kanca": "Annemle babamın düğün videosunda, annemin gözünü ayıramadığı bir adam vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "vardiya-listesi",
+      "baslik": "Vardiya Listesi",
+      "tur": "is",
+      "fikir": "Hastanede gece vardiyası listesini hazırlayan hemşire, listede üç aydır maaş alan ama hiç görmediği bir isim bulur.",
+      "kanca": "Üç aydır nöbet listesinde bir isim vardı. O kişiyi hiçbirimiz görmemiştik.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "kayip-ilani",
+      "baslik": "Kayıp İlanı",
+      "tur": "mahalle",
+      "fikir": "Mahalledeki direklere asılan kayıp kedi ilanındaki telefon numarası, ilanı asanın değil, yıllar önce taşınan bir komşunundur.",
+      "kanca": "Kayıp kedi ilanındaki numarayı aradım. Açan kişi, on yıl önce bu sokaktan kaçmıştı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "altin-gunu",
+      "baslik": "Altın Günü",
+      "tur": "para",
+      "fikir": "Altın gününde biriken para üçüncü ayda eksik çıkar; kasayı tutan kadın herkesin en güvendiği kişidir.",
+      "kanca": "On iki kadın, on iki altın. Üçüncü ay kutuyu açtığımızda dokuz tane vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "eski-telefon",
+      "baslik": "Eski Telefon",
+      "tur": "sir",
+      "fikir": "İkinci el alınan telefonda silinmemiş tek bir ses kaydı vardır ve kayıtta alıcının kendi sokağının adı geçmektedir.",
+      "kanca": "İkinci el aldığım telefonda bir ses kaydı kalmıştı. Kayıtta benim sokağımı tarif ediyorlardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "tapu",
+      "baslik": "Tapu",
+      "tur": "aile",
+      "fikir": "Baba vefat edince ortaya çıkan tapuda, kimsenin bilmediği dördüncü bir mirasçının adı yazar.",
+      "kanca": "Babamın tapusunda üç kardeşin adı olmalıydı. Dört isim vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "referans",
+      "baslik": "Referans",
+      "tur": "is",
+      "fikir": "Yeni işe başlayan biri, kendisi için mükemmel bir referans mektubu yazıldığını öğrenir; yazan kişi hiç çalışmadığı bir şirkettir.",
+      "kanca": "İşe alındım, çünkü referansım çok iyiydi. O referansı kimin yazdığını bilmiyordum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "apartman-aidati",
+      "baslik": "Apartman Aidatı",
+      "tur": "mahalle",
+      "fikir": "Yeni yönetici eski defterleri incelerken, on yıldır ödenen asansör bakım ücretinin var olmayan bir firmaya gittiğini görür.",
+      "kanca": "Apartmanımız on yıldır asansör bakımı için para ödüyordu. O firma hiç var olmamıştı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "emanet-zarf",
+      "baslik": "Emanet Zarf",
+      "tur": "para",
+      "fikir": "Yurt dışına giden arkadaşın bıraktığı emanet zarf, bir yıl sonra açıldığında içinden para değil, bir borç senedi çıkar.",
+      "kanca": "Arkadaşım bana kapalı bir zarf emanet etti. İçinde benim imzam vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "konum-paylasimi",
+      "baslik": "Konum Paylaşımı",
+      "tur": "guven",
+      "fikir": "Anne, kızının telefonundaki konum paylaşımının iki kişiyle açık olduğunu görür; ikincisini kimse tanımıyor.",
+      "kanca": "Kızımın konumunu iki kişi görüyordu. Biri bendim.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "nufus-kaydi",
+      "baslik": "Nüfus Kaydı",
+      "tur": "aile",
+      "fikir": "Pasaport için nüfus kaydı çıkaran genç kadın, kendisinden iki yaş büyük, kayıtlı ama hiç anılmamış bir kardeşi olduğunu öğrenir.",
+      "kanca": "Nüfus kaydımda bir kardeşim görünüyordu. Evde adı bir kez bile geçmemişti.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "yanlis-ek",
+      "baslik": "Yanlış Ek",
+      "tur": "is",
+      "fikir": "Müdürün tüm şirkete gönderdiği e-postaya yanlış dosya eklenmiştir: işten çıkarılacakların listesi.",
+      "kanca": "Müdürümüz herkese bir dosya gönderdi. Dosya yanlıştı. Listede adım vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "kargo",
+      "baslik": "Kargo",
+      "tur": "mahalle",
+      "fikir": "Bir ay boyunca her salı aynı daireye gelen kargolar, kapıda bırakılıp akşam kaybolmaktadır; dairede kimse oturmuyor.",
+      "kanca": "Karşı daireye her salı kargo geliyordu. O dairede iki yıldır kimse oturmuyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "kefil",
+      "baslik": "Kefil",
+      "tur": "para",
+      "fikir": "Emekli öğretmen, eski öğrencisine kefil olur; öğrenci ortadan kaybolur ama borcu her ay birisi düzenli olarak öder.",
+      "kanca": "Kefil olduğum öğrencim kayboldu. Borcunu ise her ay biri ödüyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "nikah-sahidi",
+      "baslik": "Nikâh Şahidi",
+      "tur": "sir",
+      "fikir": "Boşanma davasında hâkim nikâh şahidini çağırır; şahit, geline yıllardır sakladığı bir şeyi söylemek zorunda kalır.",
+      "kanca": "Nikâh şahidimiz mahkemede tek cümle söyledi. On yıllık evliliğim o an değişti.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "karne",
+      "baslik": "Karne",
+      "tur": "aile",
+      "fikir": "Taşınırken bulunan eski karnede, veli imzası annenin ya da babanın değil, hiç tanımadıkları bir kadının imzasıdır.",
+      "kanca": "İlkokul karnemde veli imzası vardı. İmza annemin değildi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "gece-bekcisi",
+      "baslik": "Gece Bekçisi",
+      "tur": "is",
+      "fikir": "Fabrikanın gece bekçisi, kamera kayıtlarında her gece aynı saatte kendisini hatırlamadığı bir odaya girerken görür.",
+      "kanca": "Kamera kayıtlarını izledim. Her gece üçte bir odaya giriyordum. Nedenini hatırlamıyordum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "muhtar-secimi",
+      "baslik": "Muhtar Seçimi",
+      "tur": "mahalle",
+      "fikir": "Mahallenin sevilen muhtarı seçimden çekilir; gerekçesi, adayın kendisine bıraktığı tek satırlık bir nottur.",
+      "kanca": "Yirmi yıllık muhtarımız bir not yüzünden seçimden çekildi. Notu ben buldum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "surpriz-miras",
+      "baslik": "Sürpriz Miras",
+      "tur": "para",
+      "fikir": "Hiç tanımadığı bir adamdan kalan küçük miras için notere çağrılan garson, adamın her gün çay içtiği müşterisi olduğunu öğrenir.",
+      "kanca": "Tanımadığım biri bana miras bırakmış. Meğer her sabah çayını ben götürüyormuşum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "dadi",
+      "baslik": "Dadı",
+      "tur": "guven",
+      "fikir": "Çocuğun yeni dadısı mükemmeldir; ta ki çocuk, dadının kendisine annesinin çocukluk lakabıyla seslendiğini söyleyene kadar.",
+      "kanca": "Kızım, dadısının ona 'Pamuk' dediğini söyledi. O lakabı yalnızca annem bilirdi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "hastane-bilekligi",
+      "baslik": "Hastane Bilekliği",
+      "tur": "aile",
+      "fikir": "Babanın cüzdanında otuz yıllık bir yenidoğan bilekliği çıkar; üstündeki soyadı ailenin soyadı değildir.",
+      "kanca": "Babamın cüzdanında bir bebek bilekliği saklıydı. Üstünde başka bir soyadı yazıyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "staj-defteri",
+      "baslik": "Staj Defteri",
+      "tur": "is",
+      "fikir": "Şirketin en başarılı projesinin fikri, on yıl önce işten çıkarılan bir stajyerin defterinde kelimesi kelimesine yazılıdır.",
+      "kanca": "Şirketin ödüllü projesini, on yıl önce kovulan bir stajyerin defterinde buldum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "terzi",
+      "baslik": "Terzi",
+      "tur": "mahalle",
+      "fikir": "Mahalle terzisinin dükkânında yıllardır alınmayan bir gelinlik asılıdır; bir gün gelinliğin sahibi çıkagelir.",
+      "kanca": "Terzinin vitrininde on beş yıldır aynı gelinlik duruyordu. Bir sabah sahibi geldi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "ek-kart",
+      "baslik": "Ek Kart",
+      "tur": "para",
+      "fikir": "Kredi kartı ekstresinde her ay bir çiçekçi harcaması vardır; kart sahibinin eşi hiç çiçek almamıştır.",
+      "kanca": "Eşimin kartından her ay çiçek alınıyordu. Bana bir kez bile çiçek gelmedi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "ogretmenin-mektubu",
+      "baslik": "Öğretmenin Mektubu",
+      "tur": "sir",
+      "fikir": "Emekli olan sınıf öğretmeni, otuz yıl önceki öğrencilerine birer mektup bırakır; bir mektupta özür vardır.",
+      "kanca": "Öğretmenimiz hepimize mektup bırakmıştı. Benimkinde yalnızca 'Affet' yazıyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "bayram-sofrasi",
+      "baslik": "Bayram Sofrası",
+      "tur": "aile",
+      "fikir": "Yıllardır küs iki kardeş bayramda aynı sofraya oturur; küslüğün nedeni olan borç senedini evin gelini bulmuştur.",
+      "kanca": "Amcamla babam yirmi yıldır konuşmuyordu. Nedenini bir çekmecede buldum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "mulakat",
+      "baslik": "Mülakat",
+      "tur": "is",
+      "fikir": "İş görüşmesine giden kadın, karşısındaki mülakatçının lise yıllarında okuldan ayrılmasına neden olan kişi olduğunu fark eder.",
+      "kanca": "Mülakatta karşıma oturan kadın beni tanımadı. Ben onu hiç unutmamıştım.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "bakkal-veresiye",
+      "baslik": "Bakkal Veresiye",
+      "tur": "mahalle",
+      "fikir": "Bakkal dükkânını devrederken veresiye defterini de devreder; yeni sahibi, defterdeki en büyük borcun kendi babasına ait olduğunu görür.",
+      "kanca": "Dükkânı devraldım. Veresiye defterindeki en büyük borç babamındı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "piyango",
+      "baslik": "Piyango",
+      "tur": "para",
+      "fikir": "Ortak alınan piyango biletine ikramiye çıkar; bileti saklayan arkadaş ertesi gün telefonlarını açmaz.",
+      "kanca": "Dört arkadaş bir bilet aldık. Bilet kazandı. Bileti tutan arkadaşımız kayboldu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "surucu-kursu",
+      "baslik": "Sürücü Kursu",
+      "tur": "guven",
+      "fikir": "Sürücü kursu hocası, öğrencisinin her dersin sonunda aynı sokağa gitmek istediğini fark eder; o sokakta hocanın eski evi vardır.",
+      "kanca": "Öğrencim her derste aynı sokağa sürmek istedi. O sokakta eskiden ben otururdum.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "sunnet-fotografi",
+      "baslik": "Sünnet Fotoğrafı",
+      "tur": "aile",
+      "fikir": "Aile albümündeki bir fotoğraftan birisi makasla özenle kesilip çıkarılmıştır; kesilen kişinin kolundaki saat bugün dedenin kolundadır.",
+      "kanca": "Albümdeki fotoğraftan biri kesilmişti. Kolundaki saat ise hâlâ dedemdeydi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "servis-soforu",
+      "baslik": "Servis Şoförü",
+      "tur": "is",
+      "fikir": "Personel servisi şoförü, yıllardır en arka koltukta unutulan eşyaları bir kutuda biriktirir; kutuda bir gün bir yüzük ve bir not belirir.",
+      "kanca": "Serviste unutulan eşyaları saklarım. O sabah bir yüzük buldum. Yanında adım yazıyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "site-grubu",
+      "baslik": "Site Grubu",
+      "tur": "mahalle",
+      "fikir": "Site mesaj grubuna yanlışlıkla atılan bir ekran görüntüsü, yöneticinin bir komşu hakkında yazdıklarını ortaya çıkarır.",
+      "kanca": "Site grubuna yanlış bir ekran görüntüsü düştü. İçinde benim adım geçiyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "borc-harc",
+      "baslik": "Borç Harç",
+      "tur": "para",
+      "fikir": "Düğün için borç alan damat, borcu veren kişinin kayınpederi olduğunu düğünden bir gün önce öğrenir.",
+      "kanca": "Düğünüm için borç aldım. Parayı verenin kim olduğunu nikâhtan bir gün önce öğrendim.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "yazlik",
+      "baslik": "Yazlık",
+      "tur": "sir",
+      "fikir": "Ailenin yıllardır kiraya verdiği yazlığa ilk kez giden kız, evin bir odasının kendi çocukluk odası gibi döşendiğini görür.",
+      "kanca": "Kiracının yıllardır oturduğu yazlığımızda bir oda, benim çocukluk odamın aynısıydı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "kan-grubu",
+      "baslik": "Kan Grubu",
+      "tur": "aile",
+      "fikir": "Babasına kan vermek isteyen oğul, kan grubunun tutmadığını öğrenir; hemşire dosyaya bakıp susar.",
+      "kanca": "Babama kan verecektim. Hemşire dosyaya baktı ve bir daha gözüme bakmadı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "terfi",
+      "baslik": "Terfi",
+      "tur": "is",
+      "fikir": "İki yakın arkadaş aynı terfi için yarışır; birinin dosyasına, diğerinin bilgisayarından gönderilmiş bir şikâyet eklenmiştir.",
+      "kanca": "Terfiyi kaybettim. Hakkımdaki şikâyet en yakın arkadaşımın bilgisayarından gitmişti.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "otopark",
+      "baslik": "Otopark",
+      "tur": "mahalle",
+      "fikir": "Apartman otoparkında aylardır aynı yerde duran sahipsiz arabanın içinde, her hafta değişen taze bir gazete vardır.",
+      "kanca": "Otoparktaki terk edilmiş arabanın ön koltuğunda her hafta yeni bir gazete oluyordu.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "sigorta-policesi",
+      "baslik": "Sigorta Poliçesi",
+      "tur": "para",
+      "fikir": "Eşinin adına yapılmış hayat sigortasını fark eden kadın, poliçenin lehtarının kendisi olmadığını görür.",
+      "kanca": "Eşimin hayat sigortası vardı. Parayı alacak kişi ben değildim.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "en-yakin-arkadas",
+      "baslik": "En Yakın Arkadaş",
+      "tur": "guven",
+      "fikir": "Kadın, en yakın arkadaşının on yıldır her doğum gününde ona aynı cümleyi yazdığını fark eder; cümle bir özür gibidir.",
+      "kanca": "Arkadaşım on yıldır doğum günümde aynı cümleyi yazıyordu. Bu yıl anlamını çözdüm.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "ev-sahibi",
+      "baslik": "Ev Sahibi",
+      "tur": "aile",
+      "fikir": "Yıllardır aynı evde kiracı olan aile, ev sahibinin aslında dedelerinin sattığı evi geri almalarını bekleyen akrabaları olduğunu öğrenir.",
+      "kanca": "Otuz yıldır kirada oturduğumuz ev, meğer bir zamanlar dedeminmiş.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "kasa-sayimi",
+      "baslik": "Kasa Sayımı",
+      "tur": "is",
+      "fikir": "Market kasiyeri gün sonu sayımında kasasının her gün tam elli lira fazla çıktığını fark eder; eksik değil, fazla.",
+      "kanca": "Kasam her akşam elli lira fazla çıkıyordu. Eksik çıksa daha az korkardım.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "cami-avlusu",
+      "baslik": "Cami Avlusu",
+      "tur": "mahalle",
+      "fikir": "Her cuma avluya bırakılan isimsiz yardım kolileri kesilince, mahalleli koliyi bırakanın kim olduğunu aramaya başlar.",
+      "kanca": "Mahalleye her cuma isimsiz koliler gelirdi. Bir cuma gelmedi. Kimin bıraktığını o zaman merak ettik.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "eski-ortak",
+      "baslik": "Eski Ortak",
+      "tur": "para",
+      "fikir": "Babasının iflas eden dükkânını yeniden açan genç, ilk müşterisinin babasını batıran eski ortak olduğunu öğrenir.",
+      "kanca": "Babamın batan dükkânını yeniden açtım. İlk müşterim, onu batıran adamdı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "sinif-bulusmasi",
+      "baslik": "Sınıf Buluşması",
+      "tur": "sir",
+      "fikir": "Yirmi yıl sonra yapılan lise buluşmasına, davet edilmeyen ama herkesin borçlu olduğu bir kişi gelir.",
+      "kanca": "Lise buluşmamıza davet etmediğimiz biri geldi. Hepimizin ondan sakladığı bir şey vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "gelin-bohcasi",
+      "baslik": "Gelin Bohçası",
+      "tur": "aile",
+      "fikir": "Anneannenin sandığından çıkan bohçada, annenin hiç evlenmediği bir adamın adına işlenmiş bir mendil vardır.",
+      "kanca": "Anneannemin sandığında bir mendil vardı. Üstüne babamın adı işlenmemişti.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "emeklilik-hediyesi",
+      "baslik": "Emeklilik Hediyesi",
+      "tur": "is",
+      "fikir": "Emekli olan ustaya verilen saat kutusunun altından, yıllar önce kaybolan fabrika anahtarı çıkar.",
+      "kanca": "Ustamıza emeklilik hediyesi saat aldık. Kutunun altından otuz yıllık bir anahtar çıktı.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "yol-arkadasi",
+      "baslik": "Yol Arkadaşı",
+      "tur": "guven",
+      "fikir": "Şehirler arası paylaşımlı yolculukta şoför, yolcusunun gideceği adresin kendi baba evi olduğunu fark eder.",
+      "kanca": "Yolcum adresi söyledi. Gittiği ev, benim doğduğum evdi.",
+      "durum": "havuzda",
+      "dizi": null
+    },
+    {
+      "id": "balkon-cicekleri",
+      "baslik": "Balkon Çiçekleri",
+      "tur": "mahalle",
+      "fikir": "Yaşlı komşu hastaneye yatınca çiçeklerini sulayan genç, saksının altında kendi adına yazılmış bir zarf bulur.",
+      "kanca": "Komşumun çiçeklerini suluyordum. Saksının altında adıma yazılmış bir zarf vardı.",
+      "durum": "havuzda",
+      "dizi": null
+    }
+  ]
+}

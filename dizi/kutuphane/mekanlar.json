@@ -1,0 +1,19 @@
+{
+  "mekanlar": [
+    {
+      "id": "ofis",
+      "ad": "Açık ofis (gece)",
+      "durum": "hazir",
+      "tanim": "Şehir manzaralı cam cepheli açık ofis: sekiz çalışma masası, cam bölme, sensörlü ışıklı koridor. Baş karakterin masası, çekmeceli keson, monitör, masa lambası.",
+      "kaynak": "src/dizi/engine/sets/ofis.ts",
+      "isaretler": ["masa-yani", "masa-ayakta", "masa-arkasi", "koridor-kapi", "pencere"],
+      "hareketliParcalar": ["çekmece", "koridor ışıkları", "tavan ışığı", "duvar saati", "ofis koltuğu"],
+      "lisans": "Özgün. Geometri ve dokular kodla üretilir; indirilen dosya yok."
+    },
+    { "id": "ev-mutfak", "ad": "Aile mutfağı", "durum": "planlandi", "tanim": "Küçük, sıcak ışıklı apartman mutfağı; dört kişilik masa.", "kaynak": null },
+    { "id": "esya-deposu", "ad": "Eşya deposu koridoru", "durum": "planlandi", "tanim": "Numaralı metal kapıların dizildiği uzun koridor.", "kaynak": null },
+    { "id": "patron-odasi", "ad": "Patron odası", "durum": "planlandi", "tanim": "Ahşap masa, deri koltuk, duvarda eski fotoğraflar.", "kaynak": null },
+    { "id": "cay-bahcesi", "ad": "Sahil çay bahçesi", "durum": "planlandi", "tanim": "Gündüz, deniz kenarı, küçük masalar.", "kaynak": null },
+    { "id": "toplanti-odasi", "ad": "Camlı toplantı odası", "durum": "planlandi", "tanim": "Uzun masalı, koridordan içi görünen oda.", "kaynak": null }
+  ]
+}

@@ -1,0 +1,2022 @@
+{
+  "id": "yanlis-numara-b01",
+  "dizi": "yanlis-numara",
+  "bolum": 1,
+  "baslik": "Babamın Adıyla Gelen Mesaj",
+  "fps": 30,
+  "sure": 53.664,
+  "cast": [
+    {
+      "id": "emre",
+      "karakter": "emre"
+    }
+  ],
+  "anlatim": [
+    {
+      "id": "n01",
+      "text": "Gece on bire çeyrek vardı. Tanımadığım bir numara, bana babamın adıyla yazdı.",
+      "emphasis": [
+        "babamın"
+      ],
+      "gap": 0.45,
+      "start": 0.35,
+      "end": 5.818,
+      "words": [
+        {
+          "word": "Gece",
+          "start": 0.35,
+          "end": 0.688
+        },
+        {
+          "word": "on",
+          "start": 0.688,
+          "end": 0.89
+        },
+        {
+          "word": "bire",
+          "start": 0.89,
+          "end": 1.228
+        },
+        {
+          "word": "çeyrek",
+          "start": 1.228,
+          "end": 1.7
+        },
+        {
+          "word": "vardı.",
+          "start": 1.7,
+          "end": 2.24
+        },
+        {
+          "word": "Tanımadığım",
+          "start": 2.24,
+          "end": 3.05
+        },
+        {
+          "word": "bir",
+          "start": 3.05,
+          "end": 3.32
+        },
+        {
+          "word": "numara,",
+          "start": 3.32,
+          "end": 3.928
+        },
+        {
+          "word": "bana",
+          "start": 3.928,
+          "end": 4.265
+        },
+        {
+          "word": "babamın",
+          "start": 4.265,
+          "end": 4.805
+        },
+        {
+          "word": "adıyla",
+          "start": 4.805,
+          "end": 5.278
+        },
+        {
+          "word": "yazdı.",
+          "start": 5.278,
+          "end": 5.818
+        }
+      ]
+    },
+    {
+      "id": "n02",
+      "text": "Ofiste benden başka kimse kalmamıştı. Ay sonu raporunu bitirmeye çalışıyordum.",
+      "gap": 0.45,
+      "start": 6.268,
+      "end": 11.727,
+      "words": [
+        {
+          "word": "Ofiste",
+          "start": 6.268,
+          "end": 6.74
+        },
+        {
+          "word": "benden",
+          "start": 6.74,
+          "end": 7.211
+        },
+        {
+          "word": "başka",
+          "start": 7.211,
+          "end": 7.616
+        },
+        {
+          "word": "kimse",
+          "start": 7.616,
+          "end": 8.02
+        },
+        {
+          "word": "kalmamıştı.",
+          "start": 8.02,
+          "end": 8.896
+        },
+        {
+          "word": "Ay",
+          "start": 8.896,
+          "end": 9.099
+        },
+        {
+          "word": "sonu",
+          "start": 9.099,
+          "end": 9.436
+        },
+        {
+          "word": "raporunu",
+          "start": 9.436,
+          "end": 10.042
+        },
+        {
+          "word": "bitirmeye",
+          "start": 10.042,
+          "end": 10.716
+        },
+        {
+          "word": "çalışıyordum.",
+          "start": 10.716,
+          "end": 11.727
+        }
+      ]
+    },
+    {
+      "id": "n03",
+      "text": "Mesaj kısaydı: Halil Bey, mavi dosya hâlâ sizde mi?",
+      "emphasis": [
+        "mavi"
+      ],
+      "gap": 0.5,
+      "start": 12.177,
+      "end": 15.945,
+      "words": [
+        {
+          "word": "Mesaj",
+          "start": 12.177,
+          "end": 12.588
+        },
+        {
+          "word": "kısaydı:",
+          "start": 12.588,
+          "end": 13.273
+        },
+        {
+          "word": "Halil",
+          "start": 13.273,
+          "end": 13.684
+        },
+        {
+          "word": "Bey,",
+          "start": 13.684,
+          "end": 14.095
+        },
+        {
+          "word": "mavi",
+          "start": 14.095,
+          "end": 14.438
+        },
+        {
+          "word": "dosya",
+          "start": 14.438,
+          "end": 14.849
+        },
+        {
+          "word": "hâlâ",
+          "start": 14.849,
+          "end": 15.192
+        },
+        {
+          "word": "sizde",
+          "start": 15.192,
+          "end": 15.603
+        },
+        {
+          "word": "mi?",
+          "start": 15.603,
+          "end": 15.945
+        }
+      ]
+    },
+    {
+      "id": "n04",
+      "text": "Halil, babamın adı. Ben de yanlış numara yazıp geçtim.",
+      "gap": 0.45,
+      "start": 16.445,
+      "end": 20.505,
+      "words": [
+        {
+          "word": "Halil,",
+          "start": 16.445,
+          "end": 17.005
+        },
+        {
+          "word": "babamın",
+          "start": 17.005,
+          "end": 17.565
+        },
+        {
+          "word": "adı.",
+          "start": 17.565,
+          "end": 17.985
+        },
+        {
+          "word": "Ben",
+          "start": 17.985,
+          "end": 18.265
+        },
+        {
+          "word": "de",
+          "start": 18.265,
+          "end": 18.475
+        },
+        {
+          "word": "yanlış",
+          "start": 18.475,
+          "end": 18.965
+        },
+        {
+          "word": "numara",
+          "start": 18.965,
+          "end": 19.455
+        },
+        {
+          "word": "yazıp",
+          "start": 19.455,
+          "end": 19.875
+        },
+        {
+          "word": "geçtim.",
+          "start": 19.875,
+          "end": 20.505
+        }
+      ]
+    },
+    {
+      "id": "n05",
+      "text": "Özür diledi. Sonra bir mesaj daha geldi: Ama sen Emre'sin, değil mi?",
+      "emphasis": [
+        "Emre'sin,"
+      ],
+      "gap": 0.55,
+      "start": 20.955,
+      "end": 26.009,
+      "words": [
+        {
+          "word": "Özür",
+          "start": 20.955,
+          "end": 21.306
+        },
+        {
+          "word": "diledi.",
+          "start": 21.306,
+          "end": 21.937
+        },
+        {
+          "word": "Sonra",
+          "start": 21.937,
+          "end": 22.359
+        },
+        {
+          "word": "bir",
+          "start": 22.359,
+          "end": 22.639
+        },
+        {
+          "word": "mesaj",
+          "start": 22.639,
+          "end": 23.061
+        },
+        {
+          "word": "daha",
+          "start": 23.061,
+          "end": 23.411
+        },
+        {
+          "word": "geldi:",
+          "start": 23.411,
+          "end": 23.973
+        },
+        {
+          "word": "Ama",
+          "start": 23.973,
+          "end": 24.254
+        },
+        {
+          "word": "sen",
+          "start": 24.254,
+          "end": 24.535
+        },
+        {
+          "word": "Emre'sin,",
+          "start": 24.535,
+          "end": 25.237
+        },
+        {
+          "word": "değil",
+          "start": 25.237,
+          "end": 25.658
+        },
+        {
+          "word": "mi?",
+          "start": 25.658,
+          "end": 26.009
+        }
+      ]
+    },
+    {
+      "id": "n06",
+      "text": "Adımı nereden biliyordu?",
+      "gap": 0.6,
+      "start": 26.559,
+      "end": 28.408,
+      "words": [
+        {
+          "word": "Adımı",
+          "start": 26.559,
+          "end": 26.985
+        },
+        {
+          "word": "nereden",
+          "start": 26.985,
+          "end": 27.555
+        },
+        {
+          "word": "biliyordu?",
+          "start": 27.555,
+          "end": 28.408
+        }
+      ]
+    },
+    {
+      "id": "n07",
+      "text": "Cevap yazamadan yenisi düştü: Oturduğun masanın sol çekmecesine bak.",
+      "emphasis": [
+        "çekmecesine"
+      ],
+      "gap": 0.6,
+      "start": 29.008,
+      "end": 33.753,
+      "words": [
+        {
+          "word": "Cevap",
+          "start": 29.008,
+          "end": 29.409
+        },
+        {
+          "word": "yazamadan",
+          "start": 29.409,
+          "end": 30.077
+        },
+        {
+          "word": "yenisi",
+          "start": 30.077,
+          "end": 30.545
+        },
+        {
+          "word": "düştü:",
+          "start": 30.545,
+          "end": 31.08
+        },
+        {
+          "word": "Oturduğun",
+          "start": 31.08,
+          "end": 31.748
+        },
+        {
+          "word": "masanın",
+          "start": 31.748,
+          "end": 32.283
+        },
+        {
+          "word": "sol",
+          "start": 32.283,
+          "end": 32.55
+        },
+        {
+          "word": "çekmecesine",
+          "start": 32.55,
+          "end": 33.352
+        },
+        {
+          "word": "bak.",
+          "start": 33.352,
+          "end": 33.753
+        }
+      ]
+    },
+    {
+      "id": "n08",
+      "text": "Çekmecenin dibinde, daha önce hiç görmediğim bir anahtar vardı. Üstünde tek bir yazı: D on dört.",
+      "spoken": "Çekmecenin dibinde, daha önce hiç görmediğim bir anahtar vardı. Üstünde tek bir yazı: De on dört.",
+      "emphasis": [
+        "anahtar"
+      ],
+      "gap": 0.55,
+      "start": 34.353,
+      "end": 41.168,
+      "words": [
+        {
+          "word": "Çekmecenin",
+          "start": 34.353,
+          "end": 35.096
+        },
+        {
+          "word": "dibinde,",
+          "start": 35.096,
+          "end": 35.77
+        },
+        {
+          "word": "daha",
+          "start": 35.77,
+          "end": 36.108
+        },
+        {
+          "word": "önce",
+          "start": 36.108,
+          "end": 36.445
+        },
+        {
+          "word": "hiç",
+          "start": 36.445,
+          "end": 36.715
+        },
+        {
+          "word": "görmediğim",
+          "start": 36.715,
+          "end": 37.457
+        },
+        {
+          "word": "bir",
+          "start": 37.457,
+          "end": 37.727
+        },
+        {
+          "word": "anahtar",
+          "start": 37.727,
+          "end": 38.267
+        },
+        {
+          "word": "vardı.",
+          "start": 38.267,
+          "end": 38.807
+        },
+        {
+          "word": "Üstünde",
+          "start": 38.807,
+          "end": 39.346
+        },
+        {
+          "word": "tek",
+          "start": 39.346,
+          "end": 39.616
+        },
+        {
+          "word": "bir",
+          "start": 39.616,
+          "end": 39.886
+        },
+        {
+          "word": "yazı:",
+          "start": 39.886,
+          "end": 40.358
+        },
+        {
+          "word": "D",
+          "start": 40.358,
+          "end": 40.493
+        },
+        {
+          "word": "on",
+          "start": 40.493,
+          "end": 40.696
+        },
+        {
+          "word": "dört.",
+          "start": 40.696,
+          "end": 41.168
+        }
+      ]
+    },
+    {
+      "id": "n09",
+      "text": "Son mesaj şuydu: Babana, anahtarı bulduğunu söyleme.",
+      "emphasis": [
+        "söyleme."
+      ],
+      "gap": 0.6,
+      "start": 41.718,
+      "end": 45.697,
+      "words": [
+        {
+          "word": "Son",
+          "start": 41.718,
+          "end": 42.002
+        },
+        {
+          "word": "mesaj",
+          "start": 42.002,
+          "end": 42.429
+        },
+        {
+          "word": "şuydu:",
+          "start": 42.429,
+          "end": 42.997
+        },
+        {
+          "word": "Babana,",
+          "start": 42.997,
+          "end": 43.637
+        },
+        {
+          "word": "anahtarı",
+          "start": 43.637,
+          "end": 44.276
+        },
+        {
+          "word": "bulduğunu",
+          "start": 44.276,
+          "end": 44.987
+        },
+        {
+          "word": "söyleme.",
+          "start": 44.987,
+          "end": 45.697
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "text": "Tam o anda koridorun sensörlü ışığı yandı. Yani bu katta yalnız değildim.",
+      "emphasis": [
+        "yalnız"
+      ],
+      "start": 46.297,
+      "end": 51.264,
+      "words": [
+        {
+          "word": "Tam",
+          "start": 46.297,
+          "end": 46.559
+        },
+        {
+          "word": "o",
+          "start": 46.559,
+          "end": 46.69
+        },
+        {
+          "word": "anda",
+          "start": 46.69,
+          "end": 47.016
+        },
+        {
+          "word": "koridorun",
+          "start": 47.016,
+          "end": 47.67
+        },
+        {
+          "word": "sensörlü",
+          "start": 47.67,
+          "end": 48.258
+        },
+        {
+          "word": "ışığı",
+          "start": 48.258,
+          "end": 48.65
+        },
+        {
+          "word": "yandı.",
+          "start": 48.65,
+          "end": 49.173
+        },
+        {
+          "word": "Yani",
+          "start": 49.173,
+          "end": 49.499
+        },
+        {
+          "word": "bu",
+          "start": 49.499,
+          "end": 49.695
+        },
+        {
+          "word": "katta",
+          "start": 49.695,
+          "end": 50.087
+        },
+        {
+          "word": "yalnız",
+          "start": 50.087,
+          "end": 50.545
+        },
+        {
+          "word": "değildim.",
+          "start": 50.545,
+          "end": 51.264
+        }
+      ]
+    }
+  ],
+  "telefon": {
+    "sender": "0 5•• ••• 41 07",
+    "clock": "22:47",
+    "messages": [
+      {
+        "from": "them",
+        "text": "Halil Bey, mavi dosya hâlâ sizde mi?",
+        "at": 0.55
+      },
+      {
+        "from": "me",
+        "text": "Yanlış numara.",
+        "at": 20.605
+      },
+      {
+        "from": "them",
+        "text": "Özür dilerim.",
+        "at": 21.205
+      },
+      {
+        "from": "them",
+        "text": "Ama sen Emre'sin, değil mi?",
+        "at": 23.973
+      },
+      {
+        "from": "them",
+        "text": "Oturduğun masanın sol çekmecesine bak.",
+        "at": 30.93
+      },
+      {
+        "from": "them",
+        "text": "Babana, anahtarı bulduğunu söyleme.",
+        "at": 42.897
+      }
+    ],
+    "typing": [
+      [
+        22.055,
+        23.973
+      ],
+      [
+        29.208,
+        30.93
+      ],
+      [
+        41.818,
+        42.897
+      ]
+    ],
+    "draft": [
+      {
+        "from": 17.985,
+        "to": 20.605,
+        "text": "Yanlış numara."
+      }
+    ]
+  },
+  "etiketler": {
+    "anahtar": "D-14"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "not": "Kanca: masadaki telefonun ekranı yanar, bildirim düşer.",
+      "set": "ofis",
+      "start": 0,
+      "ekran": "kilit",
+      "camera": {
+        "sallanti": 0.25,
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.57,
+              1.2,
+              0.1
+            ],
+            "at": [
+              -0.52,
+              0.75,
+              0.41
+            ],
+            "fov": 30
+          },
+          {
+            "t": 3.2,
+            "pos": [
+              -0.55,
+              1.1,
+              0.17
+            ],
+            "at": [
+              -0.52,
+              0.75,
+              0.41
+            ],
+            "fov": 30
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "klavye",
+              "sag": "klavye",
+              "bak": "anchor:monitor",
+              "yuz": "odakli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "not": "Yüz: ekrana bakarken gözü telefona kayar.",
+      "set": "ofis",
+      "start": 1.99,
+      "ekran": "kilit",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.8,
+              1.18,
+              1.1
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.02,
+                0
+              ]
+            },
+            "fov": 20
+          },
+          {
+            "t": 3.5,
+            "pos": [
+              -0.72,
+              1.18,
+              1.04
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.02,
+                0
+              ]
+            },
+            "fov": 20
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "klavye",
+              "sag": "klavye",
+              "bak": "anchor:monitor",
+              "yuz": "odakli"
+            },
+            {
+              "t": 1.5,
+              "sure": 0.45,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "klavye",
+              "sag": "masa",
+              "bak": "anchor:telefon",
+              "basPayi": 0.3,
+              "yuz": "dusunceli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "not": "Geniş plan: boş ofiste tek başına.",
+      "set": "ofis",
+      "start": 6.118,
+      "ekran": "kilit",
+      "camera": {
+        "sallanti": 0.2,
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -3.5,
+              1.75,
+              3.5
+            ],
+            "at": [
+              0.1,
+              1.02,
+              0.1
+            ],
+            "fov": 34
+          },
+          {
+            "t": 6,
+            "pos": [
+              -2.9,
+              1.62,
+              3.25
+            ],
+            "at": [
+              0.1,
+              1.02,
+              0.1
+            ],
+            "fov": 34
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "klavye",
+              "sag": "masa",
+              "bak": "anchor:telefon",
+              "basPayi": 0.3,
+              "yuz": "dusunceli"
+            },
+            {
+              "t": 1.4,
+              "sure": 0.7,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "klavye",
+              "sag": "klavye",
+              "bak": "anchor:monitor",
+              "yuz": "odakli"
+            },
+            {
+              "t": 5.709,
+              "sure": 0.8,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.14
+              },
+              "sol": "masa",
+              "sag": {
+                "uzan": "anchor:telefon"
+              },
+              "bak": "anchor:telefon",
+              "basPayi": 0.7,
+              "yuz": "dusunceli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "not": "Omuz üstü: telefonu alır, mesajı okur.",
+      "set": "ofis",
+      "start": 12.077,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.46,
+              1.43,
+              -0.3
+            ],
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0.05,
+                0.06,
+                0
+              ]
+            },
+            "fov": 38
+          },
+          {
+            "t": 4,
+            "pos": [
+              -0.42,
+              1.4,
+              -0.22
+            ],
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0.05,
+                0.06,
+                0
+              ]
+            },
+            "fov": 34
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          },
+          {
+            "t": 0.1,
+            "yer": "emre.sag"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.14
+              },
+              "sol": "masa",
+              "sag": {
+                "uzan": "anchor:telefon"
+              },
+              "bak": "anchor:telefon",
+              "basPayi": 0.7,
+              "yuz": "dusunceli"
+            },
+            {
+              "t": 0.9,
+              "sure": 0.8,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": "prop:telefon",
+              "basPayi": 0.85,
+              "yuz": "dusunceli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "not": "Yüz: telefonun ışığında, yazarken.",
+      "set": "ofis",
+      "start": 16.345,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              0.55,
+              1.02,
+              0.66
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.07,
+                0
+              ]
+            },
+            "fov": 30
+          },
+          {
+            "t": 3,
+            "pos": [
+              0.5,
+              1.03,
+              0.62
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.07,
+                0
+              ]
+            },
+            "fov": 30
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "emre.sag"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": "prop:telefon",
+              "basPayi": 0.85,
+              "yuz": "dusunceli"
+            },
+            {
+              "t": 1.64,
+              "sure": 0.4,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon-yaz",
+              "bak": "prop:telefon",
+              "basPayi": 0.85,
+              "yuz": "notr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "not": "Öznel: ekranda yazışma; özür, sonra adını söyleyen mesaj.",
+      "set": "ofis",
+      "start": 18.375,
+      "ekran": "sohbet",
+      "camera": {
+        "sallanti": 0.5,
+        "keys": [
+          {
+            "t": 0,
+            "pos": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                0,
+                0.03
+              ]
+            },
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0,
+                -0.045,
+                0
+              ]
+            },
+            "fov": 38
+          },
+          {
+            "t": 7,
+            "pos": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.03,
+                0.07
+              ]
+            },
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0,
+                -0.045,
+                0
+              ]
+            },
+            "fov": 35
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "emre.sag"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon-yaz",
+              "bak": "prop:telefon",
+              "basPayi": 0.85
+            },
+            {
+              "t": 2.43,
+              "sure": 0.3,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": "prop:telefon",
+              "basPayi": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "not": "Yüz: şaşkınlık; başını kaldırıp etrafa bakar.",
+      "set": "ofis",
+      "start": 26.109,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.62,
+              1.25,
+              1.02
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.02,
+                0
+              ]
+            },
+            "fov": 19
+          },
+          {
+            "t": 3,
+            "pos": [
+              -0.55,
+              1.25,
+              0.94
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.02,
+                0
+              ]
+            },
+            "fov": 19
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "emre.sag"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": "prop:telefon",
+              "basPayi": 0.85,
+              "yuz": "notr"
+            },
+            {
+              "t": 0.7,
+              "sure": 0.5,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": -0.02
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": [
+                -0.5,
+                1.3,
+                3.5
+              ],
+              "basPayi": 0.9,
+              "yuz": "saskin"
+            },
+            {
+              "t": 1.9,
+              "sure": 0.6,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": -0.02
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": [
+                2.2,
+                1.35,
+                2.2
+              ],
+              "basPayi": 0.75,
+              "yuz": "endiseli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "not": "Öznel: yeni mesaj, çekmeceyi işaret ediyor.",
+      "set": "ofis",
+      "start": 28.908,
+      "ekran": "sohbet",
+      "camera": {
+        "sallanti": 0.5,
+        "keys": [
+          {
+            "t": 0,
+            "pos": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.02,
+                0.05
+              ]
+            },
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0,
+                -0.045,
+                0
+              ]
+            },
+            "fov": 38
+          },
+          {
+            "t": 5,
+            "pos": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.04,
+                0.09
+              ]
+            },
+            "at": {
+              "ref": "prop:telefon",
+              "add": [
+                0,
+                -0.045,
+                0
+              ]
+            },
+            "fov": 35
+          }
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "emre.sag"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "telefon",
+              "bak": "prop:telefon",
+              "basPayi": 0.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "not": "Alt açı: sol çekmeceyi açar, içine uzanır.",
+      "set": "ofis",
+      "start": 33.903,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              1.35,
+              0.78,
+              -0.45
+            ],
+            "at": {
+              "ref": "anchor:cekmece",
+              "add": [
+                -0.1,
+                0.08,
+                0.1
+              ]
+            },
+            "fov": 36
+          },
+          {
+            "t": 4,
+            "pos": [
+              1.2,
+              0.74,
+              -0.38
+            ],
+            "at": {
+              "ref": "anchor:cekmece",
+              "add": [
+                -0.1,
+                0.1,
+                0.1
+              ]
+            },
+            "fov": 34
+          }
+        ]
+      },
+      "durum": {
+        "cekmece": [
+          [
+            0.75,
+            0
+          ],
+          [
+            1.6,
+            1
+          ]
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ],
+        "anahtar": [
+          {
+            "t": 0,
+            "yer": "anahtar"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "masa",
+              "sag": "masa",
+              "bak": "anchor:cekmece",
+              "basPayi": 0.7,
+              "yuz": "endiseli"
+            },
+            {
+              "t": 0.75,
+              "sure": 0.7,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.2
+              },
+              "govde": [
+                0.35,
+                0.12,
+                -0.16
+              ],
+              "sol": {
+                "uzan": "anchor:cekmece"
+              },
+              "sag": "masa",
+              "bak": "anchor:cekmece",
+              "basPayi": 0.8,
+              "yuz": "endiseli"
+            },
+            {
+              "t": 1.6,
+              "sure": 0.85,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.12
+              },
+              "govde": [
+                0.35,
+                0.1,
+                -0.14
+              ],
+              "sol": {
+                "uzan": "anchor:cekmece"
+              },
+              "sag": "masa",
+              "bak": "anchor:cekmece-ici",
+              "basPayi": 0.8,
+              "yuz": "endiseli"
+            },
+            {
+              "t": 2.7,
+              "sure": 0.8,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.22
+              },
+              "govde": [
+                0.38,
+                0.14,
+                -0.18
+              ],
+              "sol": {
+                "uzan": "anchor:cekmece-ici"
+              },
+              "sag": "masa",
+              "bak": "anchor:cekmece-ici",
+              "basPayi": 0.85,
+              "yuz": "saskin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "not": "Ayrıntı: elindeki anahtar ve etiketi, D-14.",
+      "set": "ofis",
+      "start": 37.527,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": {
+              "ref": "prop:anahtar",
+              "add": [
+                0.12,
+                0,
+                0.46
+              ]
+            },
+            "at": {
+              "ref": "prop:anahtar",
+              "add": [
+                0,
+                0,
+                0
+              ]
+            },
+            "fov": 20
+          },
+          {
+            "t": 5,
+            "pos": {
+              "ref": "prop:anahtar",
+              "add": [
+                0.09,
+                0,
+                0.38
+              ]
+            },
+            "at": {
+              "ref": "prop:anahtar",
+              "add": [
+                0,
+                0,
+                0
+              ]
+            },
+            "fov": 20
+          }
+        ]
+      },
+      "durum": {
+        "cekmece": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ],
+        "anahtar": [
+          {
+            "t": 0,
+            "yer": "emre.sol"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.04
+              },
+              "sol": "goster",
+              "sag": "masa",
+              "bak": "prop:anahtar",
+              "basPayi": 0.8,
+              "yuz": "dusunceli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "not": "Masadaki telefon: son mesaj.",
+      "set": "ofis",
+      "start": 41.568,
+      "ekran": "sohbet",
+      "camera": {
+        "sallanti": 0.25,
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.56,
+              1.14,
+              0.13
+            ],
+            "at": [
+              -0.52,
+              0.75,
+              0.41
+            ],
+            "fov": 30
+          },
+          {
+            "t": 4,
+            "pos": [
+              -0.55,
+              1.06,
+              0.19
+            ],
+            "at": [
+              -0.52,
+              0.75,
+              0.41
+            ],
+            "fov": 30
+          }
+        ]
+      },
+      "durum": {
+        "cekmece": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ],
+        "anahtar": [
+          {
+            "t": 0,
+            "yer": "emre.sol"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "goster",
+              "sag": "masa",
+              "bak": "anchor:telefon",
+              "basPayi": 0.8,
+              "yuz": "endiseli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "not": "Omuz üstü: koridorun ışıkları yanar.",
+      "set": "ofis",
+      "start": 46.097,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              0.3,
+              1.5,
+              -1.05
+            ],
+            "at": [
+              -0.45,
+              1.3,
+              5.6
+            ],
+            "fov": 42
+          },
+          {
+            "t": 4,
+            "pos": [
+              0.26,
+              1.48,
+              -0.9
+            ],
+            "at": [
+              -0.45,
+              1.3,
+              5.6
+            ],
+            "fov": 42
+          }
+        ]
+      },
+      "durum": {
+        "cekmece": [
+          [
+            0,
+            1
+          ]
+        ],
+        "koridor": [
+          [
+            2.161,
+            0
+          ],
+          [
+            2.341,
+            1
+          ]
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ],
+        "anahtar": [
+          {
+            "t": 0,
+            "yer": "emre.sol"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": 0.1
+              },
+              "sol": "goster",
+              "sag": "masa",
+              "bak": "anchor:telefon",
+              "basPayi": 0.8,
+              "yuz": "endiseli"
+            },
+            {
+              "t": 2.911,
+              "sure": 0.45,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": -0.03
+              },
+              "sol": "goster",
+              "sag": "masa",
+              "bak": "anchor:koridor",
+              "basPayi": 0.95,
+              "yuz": "saskin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "not": "Son: yüzü koridordan gelen ışıkta; yavaşça ayağa kalkar.",
+      "set": "ofis",
+      "start": 48.973,
+      "ekran": "sohbet",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "pos": [
+              -0.78,
+              1.27,
+              1.1
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.03,
+                0
+              ]
+            },
+            "fov": 23
+          },
+          {
+            "t": 5,
+            "pos": [
+              -0.75,
+              1.36,
+              1.25
+            ],
+            "at": {
+              "ref": "emre.bas",
+              "add": [
+                0,
+                -0.06,
+                0
+              ]
+            },
+            "fov": 23
+          }
+        ]
+      },
+      "durum": {
+        "cekmece": [
+          [
+            0,
+            1
+          ]
+        ],
+        "koridor": [
+          [
+            0,
+            1
+          ]
+        ],
+        "koltuk": [
+          [
+            0.9,
+            0
+          ],
+          [
+            2.4,
+            1
+          ]
+        ]
+      },
+      "props": {
+        "telefon": [
+          {
+            "t": 0,
+            "yer": "telefon"
+          }
+        ],
+        "anahtar": [
+          {
+            "t": 0,
+            "yer": "emre.sol"
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "keys": [
+            {
+              "t": 0,
+              "durus": {
+                "tur": "otur",
+                "koltuk": "masa",
+                "egil": -0.03
+              },
+              "sol": "goster",
+              "sag": "masa",
+              "bak": "anchor:koridor",
+              "basPayi": 0.95,
+              "yuz": "saskin"
+            },
+            {
+              "t": 2.6,
+              "sure": 1.7,
+              "durus": {
+                "tur": "ayakta",
+                "isaret": "masa-ayakta",
+                "agirlik": 0
+              },
+              "sol": "goster",
+              "sag": "serbest",
+              "bak": "anchor:koridor",
+              "basPayi": 0.95,
+              "yuz": "gergin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "muzik": {
+    "ruh": "gerilim",
+    "doruk": 48.973
+  },
+  "sesler": [
+    {
+      "at": 0.3,
+      "ses": "titresim"
+    },
+    {
+      "at": 0.55,
+      "ses": "bildirim"
+    },
+    {
+      "at": 6.468,
+      "ses": "klavye",
+      "sure": 4.6,
+      "seviye": 0.7
+    },
+    {
+      "at": 17.985,
+      "ses": "klavye",
+      "sure": 1.6,
+      "seviye": 0.45
+    },
+    {
+      "at": 21.205,
+      "ses": "bildirim",
+      "seviye": 0.8
+    },
+    {
+      "at": 23.973,
+      "ses": "bildirim"
+    },
+    {
+      "at": 30.93,
+      "ses": "bildirim"
+    },
+    {
+      "at": 30.98,
+      "ses": "titresim",
+      "seviye": 0.6
+    },
+    {
+      "at": 34.653,
+      "ses": "cekmece",
+      "sure": 0.8
+    },
+    {
+      "at": 37.827,
+      "ses": "anahtar"
+    },
+    {
+      "at": 42.897,
+      "ses": "bildirim"
+    },
+    {
+      "at": 48.258,
+      "ses": "isik"
+    },
+    {
+      "at": 48.758,
+      "ses": "kalp",
+      "sure": 5.5
+    }
+  ],
+  "kapanis": {
+    "at": 51.764,
+    "metin": "Devamı 2. bölümde"
+  },
+  "kapak": {
+    "at": 28.908,
+    "baslik": "Yanlış numara değildi",
+    "ust": "1. BÖLÜM"
+  },
+  "aciklama": "Gece mesaisinde gelen tek bir mesaj: “Halil Bey, mavi dosya hâlâ sizde mi?” Halil, Emre'nin babasının adı. Peki mesajı yazan, Emre'nin oturduğu masadaki çekmeceyi nereden biliyor?\n\n2. bölüm yarın. Sence anahtar neyi açıyor? Yoruma yaz.\n\n#dizi #kısadizi #animasyon #gerilim #yanlışnumara #hikaye #reels",
+  "zamanlama": "tahmini"
+}

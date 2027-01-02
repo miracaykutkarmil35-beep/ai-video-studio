@@ -1,0 +1,1486 @@
+{
+ "id": "yanlis-numara-b01",
+ "dizi": "yanlis-numara",
+ "bolum": 1,
+ "baslik": "Babamın Adıyla Gelen Mesaj",
+ "fps": 30,
+ "sure": "@n10.end+2.4",
+ "cast": [
+  {
+   "id": "emre",
+   "karakter": "emre"
+  }
+ ],
+ "anlatim": [
+  {
+   "id": "n01",
+   "text": "Gece on bire çeyrek vardı. Tanımadığım bir numara, bana babamın adıyla yazdı.",
+   "emphasis": [
+    "babamın"
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "n02",
+   "text": "Ofiste benden başka kimse kalmamıştı. Ay sonu raporunu bitirmeye çalışıyordum.",
+   "gap": 0.45
+  },
+  {
+   "id": "n03",
+   "text": "Mesaj kısaydı: Halil Bey, mavi dosya hâlâ sizde mi?",
+   "emphasis": [
+    "mavi"
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "n04",
+   "text": "Halil, babamın adı. Ben de yanlış numara yazıp geçtim.",
+   "gap": 0.45
+  },
+  {
+   "id": "n05",
+   "text": "Özür diledi. Sonra bir mesaj daha geldi: Ama sen Emre'sin, değil mi?",
+   "emphasis": [
+    "Emre'sin,"
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "n06",
+   "text": "Adımı nereden biliyordu?",
+   "gap": 0.6
+  },
+  {
+   "id": "n07",
+   "text": "Cevap yazamadan yenisi düştü: Oturduğun masanın sol çekmecesine bak.",
+   "emphasis": [
+    "çekmecesine"
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "n08",
+   "text": "Çekmecenin dibinde, daha önce hiç görmediğim bir anahtar vardı. Üstünde tek bir yazı: D on dört.",
+   "spoken": "Çekmecenin dibinde, daha önce hiç görmediğim bir anahtar vardı. Üstünde tek bir yazı: De on dört.",
+   "emphasis": [
+    "anahtar"
+   ],
+   "gap": 0.55
+  },
+  {
+   "id": "n09",
+   "text": "Son mesaj şuydu: Babana, anahtarı bulduğunu söyleme.",
+   "emphasis": [
+    "söyleme."
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "n10",
+   "text": "Tam o anda koridorun sensörlü ışığı yandı. Yani bu katta yalnız değildim.",
+   "emphasis": [
+    "yalnız"
+   ]
+  }
+ ],
+ "telefon": {
+  "sender": "0 5•• ••• 41 07",
+  "clock": "22:47",
+  "messages": [
+   {
+    "from": "them",
+    "text": "Halil Bey, mavi dosya hâlâ sizde mi?",
+    "at": 0.55
+   },
+   {
+    "from": "me",
+    "text": "Yanlış numara.",
+    "at": "@n04.end+0.1"
+   },
+   {
+    "from": "them",
+    "text": "Özür dilerim.",
+    "at": "@n05+0.25"
+   },
+   {
+    "from": "them",
+    "text": "Ama sen Emre'sin, değil mi?",
+    "at": "@n05:ama"
+   },
+   {
+    "from": "them",
+    "text": "Oturduğun masanın sol çekmecesine bak.",
+    "at": "@n07:oturduğun-0.15"
+   },
+   {
+    "from": "them",
+    "text": "Babana, anahtarı bulduğunu söyleme.",
+    "at": "@n09:babana-0.1"
+   }
+  ],
+  "typing": [
+   [
+    "@n05+1.1",
+    "@n05:ama"
+   ],
+   [
+    "@n07+0.2",
+    "@n07:oturduğun-0.15"
+   ],
+   [
+    "@n09+0.1",
+    "@n09:babana-0.1"
+   ]
+  ],
+  "draft": [
+   {
+    "from": "@n04:ben",
+    "to": "@n04.end+0.1",
+    "text": "Yanlış numara."
+   }
+  ]
+ },
+ "etiketler": {
+  "anahtar": "D-14"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "not": "Kanca: masadaki telefonun ekranı yanar, bildirim düşer.",
+   "set": "ofis",
+   "start": 0,
+   "ekran": "kilit",
+   "camera": {
+    "sallanti": 0.25,
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.57,
+       1.2,
+       0.1
+      ],
+      "at": [
+       -0.52,
+       0.75,
+       0.41
+      ],
+      "fov": 30
+     },
+     {
+      "t": 3.2,
+      "pos": [
+       -0.55,
+       1.1,
+       0.17
+      ],
+      "at": [
+       -0.52,
+       0.75,
+       0.41
+      ],
+      "fov": 30
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "klavye",
+       "sag": "klavye",
+       "bak": "anchor:monitor",
+       "yuz": "odakli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "not": "Yüz: ekrana bakarken gözü telefona kayar.",
+   "set": "ofis",
+   "start": "@n01:tanımadığım-0.25",
+   "ekran": "kilit",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.8,
+       1.18,
+       1.1
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.02,
+        0
+       ]
+      },
+      "fov": 20
+     },
+     {
+      "t": 3.5,
+      "pos": [
+       -0.72,
+       1.18,
+       1.04
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.02,
+        0
+       ]
+      },
+      "fov": 20
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "klavye",
+       "sag": "klavye",
+       "bak": "anchor:monitor",
+       "yuz": "odakli"
+      },
+      {
+       "t": 1.5,
+       "sure": 0.45,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "klavye",
+       "sag": "masa",
+       "bak": "anchor:telefon",
+       "basPayi": 0.3,
+       "yuz": "dusunceli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "not": "Geniş plan: boş ofiste tek başına.",
+   "set": "ofis",
+   "start": "@n02-0.15",
+   "ekran": "kilit",
+   "camera": {
+    "sallanti": 0.2,
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -3.5,
+       1.75,
+       3.5
+      ],
+      "at": [
+       0.1,
+       1.02,
+       0.1
+      ],
+      "fov": 34
+     },
+     {
+      "t": 6,
+      "pos": [
+       -2.9,
+       1.62,
+       3.25
+      ],
+      "at": [
+       0.1,
+       1.02,
+       0.1
+      ],
+      "fov": 34
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "klavye",
+       "sag": "masa",
+       "bak": "anchor:telefon",
+       "basPayi": 0.3,
+       "yuz": "dusunceli"
+      },
+      {
+       "t": 1.4,
+       "sure": 0.7,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "klavye",
+       "sag": "klavye",
+       "bak": "anchor:monitor",
+       "yuz": "odakli"
+      },
+      {
+       "t": "@n02.end+0.1",
+       "sure": 0.8,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.14
+       },
+       "sol": "masa",
+       "sag": {
+        "uzan": "anchor:telefon"
+       },
+       "bak": "anchor:telefon",
+       "basPayi": 0.7,
+       "yuz": "dusunceli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "not": "Omuz üstü: telefonu alır, mesajı okur.",
+   "set": "ofis",
+   "start": "@n03-0.1",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.46,
+       1.43,
+       -0.3
+      ],
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0.05,
+        0.06,
+        0
+       ]
+      },
+      "fov": 38
+     },
+     {
+      "t": 4,
+      "pos": [
+       -0.42,
+       1.4,
+       -0.22
+      ],
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0.05,
+        0.06,
+        0
+       ]
+      },
+      "fov": 34
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     },
+     {
+      "t": 0.1,
+      "yer": "emre.sag"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.14
+       },
+       "sol": "masa",
+       "sag": {
+        "uzan": "anchor:telefon"
+       },
+       "bak": "anchor:telefon",
+       "basPayi": 0.7,
+       "yuz": "dusunceli"
+      },
+      {
+       "t": 0.9,
+       "sure": 0.8,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": "prop:telefon",
+       "basPayi": 0.85,
+       "yuz": "dusunceli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "not": "Yüz: telefonun ışığında, yazarken.",
+   "set": "ofis",
+   "start": "@n04-0.1",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       0.55,
+       1.02,
+       0.66
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.07,
+        0
+       ]
+      },
+      "fov": 30
+     },
+     {
+      "t": 3,
+      "pos": [
+       0.5,
+       1.03,
+       0.62
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.07,
+        0
+       ]
+      },
+      "fov": 30
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "emre.sag"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": "prop:telefon",
+       "basPayi": 0.85,
+       "yuz": "dusunceli"
+      },
+      {
+       "t": "@n04:ben",
+       "sure": 0.4,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon-yaz",
+       "bak": "prop:telefon",
+       "basPayi": 0.85,
+       "yuz": "notr"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "not": "Öznel: ekranda yazışma; özür, sonra adını söyleyen mesaj.",
+   "set": "ofis",
+   "start": "@n04:yanlış-0.1",
+   "ekran": "sohbet",
+   "camera": {
+    "sallanti": 0.5,
+    "keys": [
+     {
+      "t": 0,
+      "pos": {
+       "ref": "emre.bas",
+       "add": [
+        0.0,
+        0.0,
+        0.03
+       ]
+      },
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0,
+        -0.045,
+        0
+       ]
+      },
+      "fov": 38
+     },
+     {
+      "t": 7,
+      "pos": {
+       "ref": "emre.bas",
+       "add": [
+        0.0,
+        -0.03,
+        0.07
+       ]
+      },
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0,
+        -0.045,
+        0
+       ]
+      },
+      "fov": 35
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "emre.sag"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon-yaz",
+       "bak": "prop:telefon",
+       "basPayi": 0.85
+      },
+      {
+       "t": "@n04.end+0.3",
+       "sure": 0.3,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": "prop:telefon",
+       "basPayi": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "not": "Yüz: şaşkınlık; başını kaldırıp etrafa bakar.",
+   "set": "ofis",
+   "start": "@n05.end+0.1",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.62,
+       1.25,
+       1.02
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.02,
+        0
+       ]
+      },
+      "fov": 19
+     },
+     {
+      "t": 3,
+      "pos": [
+       -0.55,
+       1.25,
+       0.94
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.02,
+        0
+       ]
+      },
+      "fov": 19
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "emre.sag"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": "prop:telefon",
+       "basPayi": 0.85,
+       "yuz": "notr"
+      },
+      {
+       "t": 0.7,
+       "sure": 0.5,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": -0.02
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": [
+        -0.5,
+        1.3,
+        3.5
+       ],
+       "basPayi": 0.9,
+       "yuz": "saskin"
+      },
+      {
+       "t": 1.9,
+       "sure": 0.6,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": -0.02
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": [
+        2.2,
+        1.35,
+        2.2
+       ],
+       "basPayi": 0.75,
+       "yuz": "endiseli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "not": "Öznel: yeni mesaj, çekmeceyi işaret ediyor.",
+   "set": "ofis",
+   "start": "@n07-0.1",
+   "ekran": "sohbet",
+   "camera": {
+    "sallanti": 0.5,
+    "keys": [
+     {
+      "t": 0,
+      "pos": {
+       "ref": "emre.bas",
+       "add": [
+        0.0,
+        -0.02,
+        0.05
+       ]
+      },
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0,
+        -0.045,
+        0
+       ]
+      },
+      "fov": 38
+     },
+     {
+      "t": 5,
+      "pos": {
+       "ref": "emre.bas",
+       "add": [
+        0.0,
+        -0.04,
+        0.09
+       ]
+      },
+      "at": {
+       "ref": "prop:telefon",
+       "add": [
+        0,
+        -0.045,
+        0
+       ]
+      },
+      "fov": 35
+     }
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "emre.sag"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "telefon",
+       "bak": "prop:telefon",
+       "basPayi": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "not": "Alt açı: sol çekmeceyi açar, içine uzanır.",
+   "set": "ofis",
+   "start": "@n07.end+0.15",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       1.35,
+       0.78,
+       -0.45
+      ],
+      "at": {
+       "ref": "anchor:cekmece",
+       "add": [
+        -0.1,
+        0.08,
+        0.1
+       ]
+      },
+      "fov": 36
+     },
+     {
+      "t": 4,
+      "pos": [
+       1.2,
+       0.74,
+       -0.38
+      ],
+      "at": {
+       "ref": "anchor:cekmece",
+       "add": [
+        -0.1,
+        0.1,
+        0.1
+       ]
+      },
+      "fov": 34
+     }
+    ]
+   },
+   "durum": {
+    "cekmece": [
+     [
+      0.75,
+      0
+     ],
+     [
+      1.6,
+      1
+     ]
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ],
+    "anahtar": [
+     {
+      "t": 0,
+      "yer": "anahtar"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "masa",
+       "sag": "masa",
+       "bak": "anchor:cekmece",
+       "basPayi": 0.7,
+       "yuz": "endiseli"
+      },
+      {
+       "t": 0.75,
+       "sure": 0.7,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.2
+       },
+       "govde": [
+        0.35,
+        0.12,
+        -0.16
+       ],
+       "sol": {
+        "uzan": "anchor:cekmece"
+       },
+       "sag": "masa",
+       "bak": "anchor:cekmece",
+       "basPayi": 0.8,
+       "yuz": "endiseli"
+      },
+      {
+       "t": 1.6,
+       "sure": 0.85,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.12
+       },
+       "govde": [
+        0.35,
+        0.1,
+        -0.14
+       ],
+       "sol": {
+        "uzan": "anchor:cekmece"
+       },
+       "sag": "masa",
+       "bak": "anchor:cekmece-ici",
+       "basPayi": 0.8,
+       "yuz": "endiseli"
+      },
+      {
+       "t": 2.7,
+       "sure": 0.8,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.22
+       },
+       "govde": [
+        0.38,
+        0.14,
+        -0.18
+       ],
+       "sol": {
+        "uzan": "anchor:cekmece-ici"
+       },
+       "sag": "masa",
+       "bak": "anchor:cekmece-ici",
+       "basPayi": 0.85,
+       "yuz": "saskin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "not": "Ayrıntı: elindeki anahtar ve etiketi, D-14.",
+   "set": "ofis",
+   "start": "@n08:anahtar-0.2",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": {
+       "ref": "prop:anahtar",
+       "add": [
+        0.12,
+        0.0,
+        0.46
+       ]
+      },
+      "at": {
+       "ref": "prop:anahtar",
+       "add": [
+        0,
+        0.0,
+        0
+       ]
+      },
+      "fov": 20
+     },
+     {
+      "t": 5,
+      "pos": {
+       "ref": "prop:anahtar",
+       "add": [
+        0.09,
+        0.0,
+        0.38
+       ]
+      },
+      "at": {
+       "ref": "prop:anahtar",
+       "add": [
+        0,
+        0.0,
+        0
+       ]
+      },
+      "fov": 20
+     }
+    ]
+   },
+   "durum": {
+    "cekmece": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ],
+    "anahtar": [
+     {
+      "t": 0,
+      "yer": "emre.sol"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.04
+       },
+       "sol": "goster",
+       "sag": "masa",
+       "bak": "prop:anahtar",
+       "basPayi": 0.8,
+       "yuz": "dusunceli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "not": "Masadaki telefon: son mesaj.",
+   "set": "ofis",
+   "start": "@n09-0.15",
+   "ekran": "sohbet",
+   "camera": {
+    "sallanti": 0.25,
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.56,
+       1.14,
+       0.13
+      ],
+      "at": [
+       -0.52,
+       0.75,
+       0.41
+      ],
+      "fov": 30
+     },
+     {
+      "t": 4,
+      "pos": [
+       -0.55,
+       1.06,
+       0.19
+      ],
+      "at": [
+       -0.52,
+       0.75,
+       0.41
+      ],
+      "fov": 30
+     }
+    ]
+   },
+   "durum": {
+    "cekmece": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ],
+    "anahtar": [
+     {
+      "t": 0,
+      "yer": "emre.sol"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "goster",
+       "sag": "masa",
+       "bak": "anchor:telefon",
+       "basPayi": 0.8,
+       "yuz": "endiseli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "not": "Omuz üstü: koridorun ışıkları yanar.",
+   "set": "ofis",
+   "start": "@n10-0.2",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       0.3,
+       1.5,
+       -1.05
+      ],
+      "at": [
+       -0.45,
+       1.3,
+       5.6
+      ],
+      "fov": 42
+     },
+     {
+      "t": 4,
+      "pos": [
+       0.26,
+       1.48,
+       -0.9
+      ],
+      "at": [
+       -0.45,
+       1.3,
+       5.6
+      ],
+      "fov": 42
+     }
+    ]
+   },
+   "durum": {
+    "cekmece": [
+     [
+      0,
+      1
+     ]
+    ],
+    "koridor": [
+     [
+      "@n10:ışığı",
+      0
+     ],
+     [
+      "@n10:ışığı+0.18",
+      1
+     ]
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ],
+    "anahtar": [
+     {
+      "t": 0,
+      "yer": "emre.sol"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": 0.1
+       },
+       "sol": "goster",
+       "sag": "masa",
+       "bak": "anchor:telefon",
+       "basPayi": 0.8,
+       "yuz": "endiseli"
+      },
+      {
+       "t": "@n10:ışığı+0.75",
+       "sure": 0.45,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": -0.03
+       },
+       "sol": "goster",
+       "sag": "masa",
+       "bak": "anchor:koridor",
+       "basPayi": 0.95,
+       "yuz": "saskin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "not": "Son: yüzü koridordan gelen ışıkta; yavaşça ayağa kalkar.",
+   "set": "ofis",
+   "start": "@n10:yani-0.2",
+   "ekran": "sohbet",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.78,
+       1.27,
+       1.1
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.03,
+        0
+       ]
+      },
+      "fov": 23
+     },
+     {
+      "t": 5,
+      "pos": [
+       -0.75,
+       1.36,
+       1.25
+      ],
+      "at": {
+       "ref": "emre.bas",
+       "add": [
+        0,
+        -0.06,
+        0
+       ]
+      },
+      "fov": 23
+     }
+    ]
+   },
+   "durum": {
+    "cekmece": [
+     [
+      0,
+      1
+     ]
+    ],
+    "koridor": [
+     [
+      0,
+      1
+     ]
+    ],
+    "koltuk": [
+     [
+      0.9,
+      0
+     ],
+     [
+      2.4,
+      1
+     ]
+    ]
+   },
+   "props": {
+    "telefon": [
+     {
+      "t": 0,
+      "yer": "telefon"
+     }
+    ],
+    "anahtar": [
+     {
+      "t": 0,
+      "yer": "emre.sol"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "id": "emre",
+     "keys": [
+      {
+       "t": 0,
+       "durus": {
+        "tur": "otur",
+        "koltuk": "masa",
+        "egil": -0.03
+       },
+       "sol": "goster",
+       "sag": "masa",
+       "bak": "anchor:koridor",
+       "basPayi": 0.95,
+       "yuz": "saskin"
+      },
+      {
+       "t": 2.6,
+       "sure": 1.7,
+       "durus": {
+        "tur": "ayakta",
+        "isaret": "masa-ayakta",
+        "agirlik": 0
+       },
+       "sol": "goster",
+       "sag": "serbest",
+       "bak": "anchor:koridor",
+       "basPayi": 0.95,
+       "yuz": "gergin"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "muzik": {
+  "ruh": "gerilim",
+  "doruk": "@n10:yani-0.2"
+ },
+ "sesler": [
+  {
+   "at": 0.3,
+   "ses": "titresim"
+  },
+  {
+   "at": 0.55,
+   "ses": "bildirim"
+  },
+  {
+   "at": "@n02+0.2",
+   "ses": "klavye",
+   "sure": 4.6,
+   "seviye": 0.7
+  },
+  {
+   "at": "@n04:ben",
+   "ses": "klavye",
+   "sure": 1.6,
+   "seviye": 0.45
+  },
+  {
+   "at": "@n05+0.25",
+   "ses": "bildirim",
+   "seviye": 0.8
+  },
+  {
+   "at": "@n05:ama",
+   "ses": "bildirim"
+  },
+  {
+   "at": "@n07:oturduğun-0.15",
+   "ses": "bildirim"
+  },
+  {
+   "at": "@n07:oturduğun-0.1",
+   "ses": "titresim",
+   "seviye": 0.6
+  },
+  {
+   "at": "@n07.end+0.9",
+   "ses": "cekmece",
+   "sure": 0.8
+  },
+  {
+   "at": "@n08:anahtar+0.1",
+   "ses": "anahtar"
+  },
+  {
+   "at": "@n09:babana-0.1",
+   "ses": "bildirim"
+  },
+  {
+   "at": "@n10:ışığı",
+   "ses": "isik"
+  },
+  {
+   "at": "@n10:ışığı+0.5",
+   "ses": "kalp",
+   "sure": 5.5
+  }
+ ],
+ "kapanis": {
+  "at": "@n10.end+0.5",
+  "metin": "Devamı 2. bölümde"
+ },
+ "kapak": {
+  "at": "@n06.end+0.5",
+  "baslik": "Yanlış numara değildi",
+  "ust": "1. BÖLÜM"
+ },
+ "aciklama": "Gece mesaisinde gelen tek bir mesaj: “Halil Bey, mavi dosya hâlâ sizde mi?” Halil, Emre'nin babasının adı. Peki mesajı yazan, Emre'nin oturduğu masadaki çekmeceyi nereden biliyor?\n\n2. bölüm yarın. Sence anahtar neyi açıyor? Yoruma yaz.\n\n#dizi #kısadizi #animasyon #gerilim #yanlışnumara #hikaye #reels"
+}

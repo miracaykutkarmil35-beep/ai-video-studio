@@ -1,0 +1,117 @@
+# Production worker for the 3D drama studio.
+#
+# Two ways in:
+#   - from the panel (workflow_dispatch): the owner uploaded a narration
+#     recording for an episode, or asked for an animation draft;
+#   - on the schedule: scripts/dizi/sira.ts decides. While
+#     dizi/ayarlar.json -> otomasyon.acik is false (the default) a scheduled
+#     run ends in seconds and renders nothing.
+#
+# Rendering takes about 40 minutes on a four-core runner (software WebGL, no
+# GPU). The film goes to a release; only records are committed. Nothing is
+# posted to Instagram.
+#
+# Not yet run on GitHub: it was written against the same steps that were run
+# in the development container.
+name: Dizi
+
+on:
+  schedule:
+    # 12:30 and 20:30 Europe/Istanbul (UTC+3, no daylight saving).
+    - cron: "30 9,17 * * *"
+  workflow_dispatch:
+    inputs:
+      dizi:
+        description: "Dizi kimliği (ör. yanlis-numara)"
+        required: true
+      bolum:
+        description: "Bölüm numarası"
+        required: true
+      taslak:
+        description: "Seslendirmesiz animasyon taslağı (true/false)"
+        required: false
+        default: "false"
+
+concurrency:
+  group: dizi-production
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: What is there to produce?
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          DIZI: ${{ inputs.dizi }}
+          BOLUM: ${{ inputs.bolum }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            # Inputs are checked before they reach a command line.
+            if ! [[ "$DIZI" =~ ^[a-z0-9][a-z0-9-]{0,60}$ && "$BOLUM" =~ ^[0-9]{1,2}$ ]]; then
+              echo "Geçersiz dizi ya da bölüm" >&2
+              exit 1
+            fi
+            echo "karar=uret" >> "$GITHUB_OUTPUT"
+            echo "dizi=$DIZI" >> "$GITHUB_OUTPUT"
+            echo "bolum=$BOLUM" >> "$GITHUB_OUTPUT"
+          else
+            npx tsx scripts/dizi/sira.ts --isaretle
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.karar == 'uret'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/studio/requirements.txt
+      - name: Tools
+        if: steps.plan.outputs.karar == 'uret'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python -m venv .venv && .venv/bin/pip install -q -r scripts/studio/requirements.txt
+          npx remotion browser ensure
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.karar == 'uret'
+        with:
+          path: .cache/whisper-small
+          key: sherpa-whisper-small
+
+      # The recording is listened to, never altered: this only measures when
+      # each line and word is spoken.
+      - name: Measure the narration
+        if: steps.plan.outputs.karar == 'uret' && inputs.taslak != 'true'
+        run: .venv/bin/python scripts/dizi/sesle.py "${{ steps.plan.outputs.dizi }}" "${{ steps.plan.outputs.bolum }}"
+
+      - name: Produce
+        id: produce
+        if: steps.plan.outputs.karar == 'uret'
+        run: npx tsx scripts/dizi/uret.ts "${{ steps.plan.outputs.dizi }}" "${{ steps.plan.outputs.bolum }}" ${{ inputs.taslak == 'true' && '--taslak' || '' }}
+
+      - name: Upload the film for review
+        if: steps.produce.outcome == 'success'
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: npx tsx scripts/dizi/yayinla.ts "${{ steps.plan.outputs.dizi }}" "${{ steps.plan.outputs.bolum }}"
+
+      - name: Commit records
+        if: always() && steps.plan.outputs.karar == 'uret'
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "studio-bot@users.noreply.github.com"
+          git add dizi
+          git diff --cached --quiet || (git commit -m "Dizi: ${{ steps.plan.outputs.dizi }} ${{ steps.plan.outputs.bolum }}. bölüm - ${{ steps.produce.outcome || 'durdu' }}" && git pull --rebase && git push)
