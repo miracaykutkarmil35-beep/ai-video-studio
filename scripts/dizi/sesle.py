@@ -44,15 +44,16 @@ LEAD = 0.35
 TAIL = 2.4
 
 
-def cut_points(samples: np.ndarray, rate: int, texts: list[str]) -> list[tuple[float, float]] | None:
-    """(start, end) of every line in the recording, cut at the narrator's own
-    pauses. None when the pauses do not line up with the lines."""
+def cut_points(samples: np.ndarray, rate: int, texts: list[str]):
+    """Where the recording is cut into the plan's lines, at the narrator's own
+    pauses: (first, cuts, last, gaps), each cut being the pause (start, end)
+    between two lines. None when the pauses do not line up with the lines."""
     total = len(samples) / rate
     voiced = np.nonzero(levels(samples, rate) > 0.012)[0]
     first = max(0.0, voiced[0] * 0.01 - 0.02)
     last = min(total, voiced[-1] * 0.01 + 0.25)
     if len(texts) == 1:
-        return [(first, last)]
+        return first, [], last, []
     weights = [sum(weight(w) for w in t.split()) for t in texts]
     gaps = [g for g in pauses(samples, rate, minimum=0.14) if g[0] > first and g[1] < last]
     spoken = last - first
@@ -68,8 +69,46 @@ def cut_points(samples: np.ndarray, rate: int, texts: list[str]) -> list[tuple[f
         if abs((best[0] + best[1]) / 2 - expected) > max(2.5, spoken * 0.08):
             return None
         cuts.append(best)
+    return first, cuts, last, gaps
+
+
+def spans(first: float, cuts: list, last: float) -> list[tuple[float, float]]:
     edges = [first] + [c for cut in cuts for c in cut] + [last]
-    return [(edges[i * 2], edges[i * 2 + 1]) for i in range(len(texts))]
+    return [(edges[i * 2], edges[i * 2 + 1]) for i in range(len(cuts) + 1)]
+
+
+def settle(recogniser, samples, rate, texts, first, cuts, last, gaps) -> list:
+    """Moves a cut to the neighbouring pause when the words heard on its two
+    sides fit the plan better there. A narrator may pause longer after a
+    colon inside a line than between two lines; the first guess, which goes
+    by the length of the pause, then cuts one pause too late or too early."""
+    heard: dict[tuple[float, float], str] = {}
+
+    def miss(index: int, span: tuple[float, float]) -> int:
+        if span not in heard:
+            piece = samples[int(span[0] * rate) : int(span[1] * rate)]
+            heard[span] = transcribe(recogniser, piece, rate)
+        return edit_distance(normalise(heard[span]), normalise(texts[index]))
+
+    cuts = list(cuts)
+    for index in range(len(cuts)):
+        def cost(candidate) -> int:
+            trial = cuts[:index] + [candidate] + cuts[index + 1 :]
+            parts = spans(first, trial, last)
+            return miss(index, parts[index]) + miss(index + 1, parts[index + 1])
+
+        current = cost(cuts[index])
+        if current <= 0.1 * len(normalise(texts[index] + texts[index + 1])):
+            continue
+        low = cuts[index - 1][1] if index else first
+        high = cuts[index + 1][0] if index + 1 < len(cuts) else last
+        place = gaps.index(cuts[index])
+        for other in (place - 1, place + 1):
+            if 0 <= other < len(gaps) and low < gaps[other][0] and gaps[other][1] < high:
+                trial = cost(gaps[other])
+                if trial < current:
+                    current, cuts[index] = trial, gaps[other]
+    return cuts
 
 
 def main() -> None:
@@ -94,14 +133,17 @@ def main() -> None:
     samples, rate = read_wav(decoded)
     lines = plan["anlatim"]
     texts = [line.get("spoken") or line["text"] for line in lines]
-    cuts = cut_points(samples, rate, texts)
-    if cuts is None:
+    found = cut_points(samples, rate, texts)
+    if found is None:
         raise SystemExit(
             "Kayıttaki duraklamalar plandaki satırlarla eşleşmiyor. "
             "Plandaki metin, kayıtta söylenen metinle aynı olmalı."
         )
 
     recogniser = make_recogniser()
+    first, between, last, gaps = found
+    between = settle(recogniser, samples, rate, texts, first, between, last, gaps)
+    cuts = spans(first, between, last)
     offset = LEAD - cuts[0][0]
     out, problems = [], []
     for line, text, (begin, end) in zip(lines, texts, cuts):

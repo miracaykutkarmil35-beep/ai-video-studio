@@ -189,7 +189,7 @@ const EpisodePage = async ({
         <>
           <Section
             title="Seslendirme metni"
-            note={`${words} kelime. ElevenLabs'te Atakan sesiyle tek parça okutun; kaydı hızlandırmadan, olduğu gibi yükleyin.`}
+            note={`${words} kelime. ElevenLabs'te dizinin sesiyle (Dizi → Ayarlar) tek parça okutun; kaydı hızlandırmadan, olduğu gibi yükleyin.`}
           >
             <div className="card">
               {source.anlatim.map((line) => (

@@ -3,11 +3,13 @@
   "dizi": "yanlis-numara",
   "bolum": 1,
   "baslik": "Babamın Adıyla Gelen Mesaj",
-  "durum": "ses-bekliyor",
-  "zamanlama": "tahmini",
+  "durum": "uretiliyor",
+  "zamanlama": "olculen",
   "seslendirme": {
-    "mod": "manuel",
-    "durum": "bekleniyor"
+    "mod": "otomatik",
+    "durum": "yuklendi",
+    "dosya": "dizi/diziler/yanlis-numara/ses/bolum-01.mp3",
+    "yuklendi": "2027-01-02T15:21:12.181Z"
   },
   "gecmis": [
     {
@@ -19,6 +21,16 @@
       "at": "2027-01-02T14:41:49.755Z",
       "olay": "taslak-hazir",
       "ayrinti": "13 geçti, 2 uyarı"
+    },
+    {
+      "at": "2027-01-02T15:21:12.181Z",
+      "olay": "seslendirme-uretildi",
+      "ayrinti": "ElevenLabs Liam, 660 karakter; kanal sahibinin hesabından, olduğu gibi yerleştirildi"
+    },
+    {
+      "at": "2027-01-02T15:33:38.196Z",
+      "olay": "uretim-basladi",
+      "ayrinti": "seslendirme kaydıyla"
     }
   ],
   "video": {

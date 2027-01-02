@@ -12,11 +12,11 @@
   "aktifDizi": "yanlis-numara",
   "seslendirme": {
     "mod": "manuel",
-    "anlatici": "Atakan (ElevenLabs, kanal sahibinin hesabı)",
+    "anlatici": "Liam (ElevenLabs standart sesi, kanal sahibinin hesabı)",
     "otomatik": {
       "durum": "kapalı",
-      "sesKimligi": "",
-      "sesAdi": "",
+      "sesKimligi": "TX3LPaxmHKxFdv7VOQHJ",
+      "sesAdi": "Liam",
       "model": "eleven_multilingual_v2",
       "kararlilik": 0.5,
       "benzerlik": 0.75,

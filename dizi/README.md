@@ -36,7 +36,7 @@ kendi planı, kendi kalite kontrolü vardır.
    ses ipuçları, kapak ve paylaşım metni. Görüntü değişimleri kelimelere
    bağlanır (`"@n05:kelime"`).
 3. **Seslendirme (manuel mod).** Panelde bölümün sayfasından metni
-   kopyalarsınız, ElevenLabs'te (Atakan) okutursunuz, MP3'ü aynı sayfadan
+   kopyalarsınız, ElevenLabs'te dizinin sesiyle (şu an Liam) okutursunuz, MP3'ü aynı sayfadan
    yüklersiniz. Kayıt `dizi/diziler/<dizi>/ses/bolum-NN.mp3` olarak saklanır.
 4. **Ölçüm.** `scripts/dizi/sesle.py` kaydı dinler: her satırın ve her
    kelimenin söylendiği anı ölçer, kaydın plandaki metni söylediğini konuşma
@@ -86,10 +86,10 @@ onaylanamaz. Anlatıcının yerine başka bir ses konmaz.
 - Otomatik kalite kontrol: çekim sayısı ve süreleri, ilk üç saniye, bitiş,
   süreklilik (telefon numarası, saat, etiket), altyazı taşması, biçim
   (1080×1920, 30 kare/sn, H.264 + AAC), süre, siyah kare, donma, ses seviyesi.
-- Seslendirme ölçümü (`sesle.py`): bir **deneme okumasıyla** (yerel Piper sesi,
-  filmde kullanılmadı) sınandı; on satırın tamamını buldu ve bütün görüntü
-  ipuçları ölçülen zamanlara yerleşti. Gerçek ElevenLabs kaydıyla henüz
-  denenmedi, çünkü henüz kayıt yüklenmedi.
+- Seslendirme ölçümü (`sesle.py`): 1. bölümün ElevenLabs kaydıyla çalıştı; on
+  satırın tamamını buldu. Anlatıcı satır içinde (iki noktadan sonra) satır
+  arasından daha uzun durakladığında kesim bir duraklama kayıyordu; betik
+  artık duyduğu kelimelere bakıp kesimi doğru duraklamaya taşıyor.
 - Panel: bütün dizi sayfaları derleniyor ve yerel depoya bağlı bir panelde,
   telefon boyutunda bir tarayıcıyla denendi: giriş, on altı sayfa, MP3 yükleme
   (MP3 olmayan dosya reddediliyor), metin düzenleme (görüntünün bağlı olduğu
@@ -125,12 +125,14 @@ olup olmadığına kanal sahibi karar verir.
 
 ## Denenmemiş yollar
 
-- **ElevenLabs otomatik modu** (`scripts/dizi/seslendir.ts`). Yazıldı;
-  ElevenLabs'in yayımladığı API tanımına göre kuruldu ve anahtarsız/yanlış
-  anahtarlı durumlarda doğru biçimde durduğu görüldü. Gerçek bir anahtarla
-  henüz ses üretilmedi. Varsayılan olarak kapalıdır (`seslendirme.mod:
-  "manuel"`).
-
+- **ElevenLabs otomatik modunun işçideki hâli.** `scripts/dizi/seslendir.ts`
+  bu ortamda kanal sahibinin anahtarıyla denendi: örnek okumalar ve
+  1. bölümün tamamı (Liam) üretildi. Denenmeyen kısım, bölümü doğrudan kayıt
+  olarak yerleştiren yol: anahtarda “Kullanıcı: Okuma” izni olmadığı için
+  kalan kredi okunamadı ve betik bu durumda bölüm üretmeyi reddediyor.
+  1. bölümün kaydı örnek yolundan üretilip elle yerleştirildi. Ücretsiz planda
+  kütüphane sesleri (ör. Atakan) API üzerinden kullanılamıyor; yalnızca
+  ElevenLabs'in standart sesleri çalışıyor.
 - `.github/workflows/dizi.yml` GitHub üzerinde hiç çalıştırılmadı. İçindeki
   adımların her biri geliştirme ortamında elle çalıştırıldı, ama iş akışının
   kendisi (kurulum, sürüme yükleme, kayıtların işlenmesi) denenmedi.

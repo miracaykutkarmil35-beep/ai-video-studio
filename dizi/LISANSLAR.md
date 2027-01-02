@@ -14,7 +14,7 @@ geldiğini kaydeder. Yeni bir varlık eklendiğinde buraya yazılır.
 | Telefon ekranı (mesajlaşma arayüzü) | Bu depo — `src/dizi/engine/phone.ts` | Özgün | Gerçek bir uygulamanın arayüzü, adı ya da simgesi kullanılmaz. |
 | Müzik ve ses efektleri | Bu depo — `scripts/dizi/ses.ts`, `scripts/lib/synth.mjs` | Özgün | Tamamı kodla sentezlenir; kayıt ya da örnek (sample) kullanılmaz. |
 | Yazı tipi: Inter | rsms.me/inter | SIL Open Font License 1.1 | `public/fonts/InterVariable.woff2` |
-| Anlatıcı sesi | Kanal sahibinin ElevenLabs hesabından aldığı kayıt | Kanal sahibinin lisansı | Kayıt olduğu gibi kullanılır. Otomatik seslendirme kapalıdır. |
+| Anlatıcı sesi | ElevenLabs standart sesi “Liam” (model: eleven_multilingual_v2), kanal sahibinin hesabından üretildi | Kanal sahibinin ElevenLabs planına bağlı | Hesap 2 Ocak 2027'de **ücretsiz plandaydı**: ElevenLabs ücretsiz planda ticari kullanıma izin vermez ve atıf ister. Gelir amaçlı paylaşım için ücretli plan gerekir. Kayıt olduğu gibi kullanılır. |
 
 ## Yalnızca üretim aracı olarak kullanılanlar (filmle birlikte dağıtılmaz)
 
