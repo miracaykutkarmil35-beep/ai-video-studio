@@ -94,9 +94,19 @@ const main = async () => {
   // the narrator pauses where the picture expects a pause.
   const text = lines.map((l) => l.spoken ?? l.text).join("\n\n");
 
-  const sub = (await (await call("/v1/user/subscription")).json()) as Subscription;
-  const left = sub.character_limit - sub.character_count;
-  if (left < text.length) {
+  // A short sample may run with a key that cannot read the account; an
+  // episode may not: without the remaining credits there is no way to know
+  // that the text fits the plan.
+  let sub: Subscription | null = null;
+  try {
+    sub = (await (await call("/v1/user/subscription")).json()) as Subscription;
+  } catch (error) {
+    if (!sample) {
+      return `Hesabın kalan kredisi okunamadı (anahtarda "Kullanıcı: Okuma" izni olmalı): ${(error as Error).message}`;
+    }
+  }
+  const left = sub ? sub.character_limit - sub.character_count : null;
+  if (left !== null && left < text.length) {
     return `ElevenLabs kredisi yetmiyor: metin ${text.length} karakter, kalan ${left}. Üretim durduruldu; ek kredi satın alınmadı.`;
   }
 
@@ -113,8 +123,9 @@ const main = async () => {
   const target = sample ? path.resolve(sample) : paths.recording;
   mkdirSync(path.dirname(target), { recursive: true });
   writeFileSync(target, audio);
+  const account = sub && left !== null ? `${sub.tier} planı, kalan ${left - text.length} kredi` : "kalan kredi okunamadı";
   console.log(
-    `${text.length} karakter okundu (${sub.tier} planı, kalan ${left - text.length} kredi): ${sample ? target : relative(target)}, ${(audio.length / 1e6).toFixed(2)} MB`,
+    `${text.length} karakter okundu (${account}): ${sample ? target : relative(target)}, ${(audio.length / 1e6).toFixed(2)} MB`,
   );
   if (!sample) {
     const record = loadRecord(dizi, bolum, plan.baslik);
